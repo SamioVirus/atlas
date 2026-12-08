@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Historic Map Scans</name>
+    <Placemark id="map-fra-mauro-1459">
+      <name>Fra Mauro World Map (1459)</name>
+      <description>Finest monument of medieval and early-Renaissance cartography. Depicts the Old World oriented south-up with breathtaking detail. | Historical Significance: Culmination of medieval cartography before the Age of Discovery | Status: historical | Source: Museo Galileo / Biblioteca Marciana (1459)</description>
+      <Point>
+        <coordinates>12.33,45.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-waldseemuller-1507">
+      <name>Universalis Cosmographia (1507)</name>
+      <description>Landmark 12-sheet woodcut wall map known as America Birth Certificate — the first map to label the New World as America. | Historical Significance: First map depicting separate American continent and Pacific Ocean | Status: historical | Source: Library of Congress (1507)</description>
+      <Point>
+        <coordinates>7,48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-mercator-1569">
+      <name>Nova et Aucta Orbis Terrae Descriptio (1569)</name>
+      <description>Revolutionary 18-sheet world map introducing the conformal Mercator projection for maritime navigation. | Historical Significance: Invention of the conformal Mercator projection for marine navigation | Status: historical | Source: Basel University Library / David Rumsey Map Collection (1569)</description>
+      <Point>
+        <coordinates>7.58,47.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-ortelius-1570">
+      <name>Typus Orbis Terrarum (1570)</name>
+      <description>Opening world map of the first modern geographic atlas (Theatrum Orbis Terrarum). | Historical Significance: Foundational map of the first commercial modern world atlas | Status: historical | Source: Library of Congress (1570)</description>
+      <Point>
+        <coordinates>4.4,51.22,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-ricci-1602">
+      <name>Kunyu Wanguo Quantu (1602)</name>
+      <description>Monumental 6-panel woodblock map created in Beijing by Jesuit Matteo Ricci and Chinese scholars Li Zhizao and Zhang Wentao. | Historical Significance: First synthesis of European cartography and Chinese geographical records | Status: historical | Source: Library of Congress / James Ford Bell Library (1602)</description>
+      <Point>
+        <coordinates>116.4,39.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-blaeu-1635">
+      <name>Nova Totius Terrarum Orbis Geographica (1635)</name>
+      <description>Masterpiece of Dutch Golden Age cartographic art by Willem Blaeu, official hydrographer to the Dutch East India Company (VOC). | Historical Significance: Exemplar of Dutch maritime supremacy and VOC navigational charting | Status: historical | Source: David Rumsey Historical Map Collection (1635)</description>
+      <Point>
+        <coordinates>4.9,52.37,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-hondius-1630">
+      <name>Nova Totius Terrarum Orbis Tabula (1630)</name>
+      <description>Double-hemisphere world map by Henricus Hondius, among the first to record Dutch discoveries along northern Australia. | Historical Significance: Early depiction of Australian continent and double-hemisphere standard | Status: historical | Source: Library of Congress (1630)</description>
+      <Point>
+        <coordinates>4.89,52.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-arrowsmith-1790">
+      <name>Map of the World on a Globular Projection (1790)</name>
+      <description>Enlightenment world map incorporating the complete Pacific exploration tracks and soundings of Captain James Cook. | Historical Significance: Accurate Pacific basin cartography following Cook voyages | Status: historical | Source: David Rumsey Historical Map Collection (1790)</description>
+      <Point>
+        <coordinates>-0.12,51.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-mitchell-1847">
+      <name>Map of the World on Mercator Projection (1847)</name>
+      <description>Comprehensive 19th-century wall map by S. Augustus Mitchell, depicting steamship routes, overland caravan trails, and national borders before the US Civil War. | Historical Significance: Detailed snapshot of 19th-century trade networks and steam routes | Status: historical | Source: Library of Congress (1847)</description>
+      <Point>
+        <coordinates>-75.16,39.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="map-johnston-1893">
+      <name>World Ocean Currents &amp; Submarine Telegraph Cables (1893)</name>
+      <description>Landmark Victorian chart from the Royal Atlas, mapping the pioneering British and international submarine telegraph cable network linking London across all oceans. | Historical Significance: Victorian precursor to modern undersea fiber optic telecom infrastructure | Status: historical | Source: David Rumsey Historical Map Collection (1893)</description>
+      <Point>
+        <coordinates>-3.18,55.95,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

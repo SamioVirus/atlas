@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Geopolitical Digital Infrastructure (Cables, Landings, Terrestrial, IXPs, Data, Satellite)</name>
+    <Placemark id="marea">
+      <name>MAREA Submarine Cable System</name>
+      <description>Ultra-high-capacity 6,600 km transatlantic subsea system connecting Virginia Beach directly to Bilbao (Spain), providing the first major southern transatlantic route bypassing New York / London. | Capacity: 200 Tbps initial design capacity (8 fiber pairs) | Status: operational | Source: TeleGeography / Telxius (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-75.97,36.85,0 -65,37.5,0 -45,39,0 -25,42,0 -10,44,0 -2.99,43.38,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="dunant">
+      <name>Dunant Submarine Cable</name>
+      <description>6,400 km transatlantic subsea cable connecting Virginia Beach directly to the French Atlantic coast, utilizing 12-pair Space-Division Multiplexing (SDM). | Capacity: 250 Tbps design capacity (12 fiber pairs, SDM technology) | Status: operational | Source: TeleGeography / SubCom / Google Cloud (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-75.97,36.85,0 -62,39,0 -40,42.5,0 -20,45,0 -1.94,46.72,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="amitie">
+      <name>Amitié Submarine Cable</name>
+      <description>6,800 km 16-fiber pair transatlantic cable connecting Massachusetts to the UK and France, featuring reconfigurable optical add-drop multiplexers (ROADMs). | Capacity: 320 Tbps design capacity (16 fiber pairs) | Status: operational | Source: Orange / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-70.95,42.46,0 -55,44,0 -35,48,0 -15,50,0 -4.54,50.83,0 -1.16,44.87,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="grace-hopper">
+      <name>Grace Hopper Subsea Cable</name>
+      <description>6,250 km transatlantic cable equipped with advanced optical fiber switching connecting New York directly to the UK and Northern Spain. | Capacity: 350 Tbps design capacity (16 fiber pairs) | Status: operational | Source: Google Cloud / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-72.94,40.76,0 -55,42,0 -35,46,0 -15,49,0 -4.54,50.83,0 -3,43.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="two-africa">
+      <name>2Africa Submarine Cable System</name>
+      <description>45,000 km subsea cable system circumnavigating the entire African continent and connecting 33 countries across Africa, Europe, the Middle East, and South Asia. | Capacity: Up to 180 Tbps design capacity (16 fiber pairs SDM) | Status: operational | Source: 2Africa Consortium / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-4.54,50.83,0 -9.33,38.68,0 -6,35,0 5.37,43.3,0 8.93,44.4,0 14,37,0 28,33,0 32.8,28.5,0 34.5,27.5,0 38.5,22,0 43.15,11.6,0 40,0,0 39.67,-4.05,0 39.29,-6.82,0 35,-18,0 32.58,-25.97,0 31.75,-28.95,0 25,-35,0 18.15,-33.34,0 13.23,-8.84,0 12.35,-5.93,0 9.45,0.39,0 3.38,6.45,0 -0.19,5.56,0 -4.03,5.33,0 -17.47,14.69,0 -10,25,0 -7,33,0 45,15,0 50,20,0 56.33,25.13,0 67.01,24.86,0 72.88,19.08,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="equiano">
+      <name>Equiano Subsea Cable</name>
+      <description>15,000 km high-capacity West African subsea cable connecting Portugal directly to South Africa with intermediate landings in Togo, Nigeria, and Namibia. | Capacity: 144 Tbps design capacity (12 fiber pairs SDM) | Status: operational | Source: Google Cloud / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-9.1,38.44,0 -15,25,0 -20,10,0 -10,2,0 1.22,6.13,0 3.38,6.45,0 8,0,0 10,-10,0 14.53,-22.68,0 15,-30,0 18.44,-33.72,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="seamewe-5">
+      <name>SEA-ME-WE 5 (South East Asia–Middle East–Western Europe 5)</name>
+      <description>20,000 km Eurasian intercontinental optical backbone linking Singapore to Western Europe via the Malacca Strait, Indian Ocean, Red Sea, and Mediterranean. | Capacity: 24 Tbps design capacity (100Gbps DWDM technology) | Status: operational | Source: SEA-ME-WE 5 Consortium / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>103.64,1.3,0 100,4,0 90,6,0 80.55,5.95,0 67.01,24.86,0 59,22.5,0 56.33,25.13,0 48,13,0 43.15,11.6,0 40,18,0 38,22,0 32.8,28.5,0 29.8,31.2,0 24,35.5,0 15.1,37.5,0 9,40,0 5.93,43.12,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="seamewe-6">
+      <name>SEA-ME-WE 6</name>
+      <description>21,700 km ultra-high-capacity submarine system connecting Singapore to Marseille through South Asia and the Middle East, delivering over 126 Tbps. | Capacity: 126 Tbps design capacity (10 fiber pairs, high-capacity SDM) | Status: under_construction | Source: SEA-ME-WE 6 Consortium / SubCom (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>103.64,1.3,0 98,3.5,0 88,10,0 80.27,13.08,0 79.86,6.93,0 72.88,19.08,0 67.01,24.86,0 58.5,23.6,0 48,13,0 43.15,11.6,0 38,22,0 32.8,28.5,0 32.3,31.25,0 24,35.5,0 14,38,0 8.93,44.4,0 5.37,43.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="aae-1">
+      <name>Asia-Africa-Europe 1 (AAE-1)</name>
+      <description>25,000 km submarine cable system connecting Hong Kong and Southeast Asia directly to Europe via the Indian Ocean, Red Sea, and Mediterranean, with an overland Thailand bypass corridor. | Capacity: 40 Tbps design capacity (5 fiber pairs) | Status: operational | Source: AAE-1 Consortium / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>114.22,22.21,0 109,15,0 107.08,10.35,0 103.64,1.3,0 100.5,7,0 95,10,0 72.88,19.08,0 67.01,24.86,0 58.6,23.55,0 56.33,25.13,0 48,13,0 43.15,11.6,0 38,22,0 32.8,28.5,0 29.8,31.2,0 24,35.5,0 16.87,41.13,0 5.37,43.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="peace-cable">
+      <name>PEACE Cable (Pakistan &amp; East Africa Connecting Europe)</name>
+      <description>15,000 km privately invested open cable system connecting Pakistan (Gwadar/Karachi), East Africa, and the Red Sea to Marseille, forming the maritime segment of the Digital Silk Road. | Capacity: 96 Tbps design capacity (200G per wavelength, 6 fiber pairs) | Status: operational | Source: PEACE Cable Network / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>62.33,25.12,0 67.01,24.86,0 58,18,0 48,12,0 39.67,-4.05,0 43.15,11.6,0 38,22,0 32.8,28.5,0 29.8,31.2,0 24,35,0 14.36,35.96,0 5.37,43.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ellalink">
+      <name>EllaLink Submarine Cable</name>
+      <description>6,200 km direct subsea cable linking Sines (Portugal) directly to Fortaleza (Brazil), providing the first direct transatlantic optical connection between Europe and South America bypassing North America. | Capacity: 100 Tbps design capacity (4 fiber pairs) | Status: operational | Source: EllaLink / European Commission GÉANT (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-8.87,37.95,0 -16.9,32.65,0 -15.4,28,0 -23.5,14.9,0 -38.52,-3.73,0 -46.63,-23.55,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="sacs">
+      <name>South Atlantic Cable System (SACS)</name>
+      <description>6,165 km direct trans-South Atlantic subsea cable connecting Luanda (Angola) directly to Fortaleza (Brazil), establishing the first direct southern hemispheric digital bridge between Africa and South America. | Capacity: 40 Tbps design capacity (4 fiber pairs) | Status: operational | Source: Angola Cables / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>13.15,-9.18,0 0,-8,0 -20,-6,0 -38.52,-3.73,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="faster">
+      <name>FASTER Transpacific Cable System</name>
+      <description>11,629 km transpacific high-speed subsea cable connecting Oregon directly to Japan and Taiwan, delivering high-throughput transpacific cloud transit across the Pacific basin. | Capacity: 60 Tbps design capacity (6 fiber pairs, 100Gbps DWDM) | Status: operational | Source: NEC / Google Cloud / TeleGeography (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-124.41,43.12,0 -145,45,0 -170,47,0 -180,47,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,47,0 180,47,0 165,45,0 145,40,0 139.96,34.96,0 121.43,25.18,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="jupiter">
+      <name>Jupiter Submarine Cable System</name>
+      <description>14,000 km transpacific subsea cable system linking California to Japan and the Philippines with ROADM wavelength switching and low latency. | Capacity: 60 Tbps design capacity (5 fiber pairs) | Status: operational | Source: SubCom / NTT / TeleGeography (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-118.4,33.86,0 -140,33,0 -170,34,0 -180,35,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,35,0 180,35,0 160,35,0 139.9,35,0 122.95,14.12,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="echo-apricot">
+      <name>Echo &amp; Apricot Transpacific Systems</name>
+      <description>First direct subsea systems linking the US West Coast to Singapore and Indonesia via the Java Sea and Philippine Sea, deliberately bypassing the contested South China Sea. | Capacity: Apricot: 190 Tbps; Echo: &gt;100 Tbps (12-16 fiber pairs) | Status: under_construction | Source: Keppel / Google Cloud / Meta / TeleGeography (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-124.16,40.8,0 -150,30,0 -180,20,0 -180,20,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,20,0 144.75,13.44,0 124.84,1.48,0 106.9,-6.1,0 103.64,1.3,0 121.56,15.76,0 121.82,24.85,0 139.9,35,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="curie">
+      <name>Curie Submarine Cable</name>
+      <description>10,500 km private subsea cable connecting Los Angeles directly to Chile and Panama, serving as the Pacific optical spine for South America. | Capacity: 72 Tbps design capacity (4 fiber pairs) | Status: operational | Source: Google Cloud / SubCom / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-118.4,33.86,0 -110,20,0 -95,10,0 -79.55,8.95,0 -80,-10,0 -75,-25,0 -71.62,-33.05,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="firmina">
+      <name>Firmina Submarine Cable</name>
+      <description>14,000 km open subsea cable connecting the US East Coast to Argentina, Brazil, and Uruguay, capable of running entirely from a single-end power source in case of power feed faults. | Capacity: 12 fiber pairs high-density SDM | Status: operational | Source: Google Cloud / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-78.88,33.69,0 -70,25,0 -55,10,0 -40,-5,0 -46.41,-24.01,0 -54.95,-34.96,0 -56.7,-36.53,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="medusa">
+      <name>Medusa Submarine Cable System</name>
+      <description>8,700 km Mediterranean subsea cable system directly connecting North Africa (Morocco, Algeria, Tunisia, Egypt) to Southern European hubs (Lisbon, Barcelona, Marseille, Genoa). | Capacity: 480 Tbps total design capacity (24 fiber pairs, 20 Tbps per pair) | Status: under_construction | Source: Medusa Subsea / European Investment Bank / AFR-IX (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-9.33,38.68,0 -6,36,0 2.17,41.38,0 5.37,43.3,0 8.93,44.4,0 3.05,36.75,0 7.76,36.9,0 9.87,37.27,0 12.58,37.65,0 24,35,0 32.3,31.25,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="blue-raman">
+      <name>Blue-Raman Cable System</name>
+      <description>Eurasian digital route split into two subsea segments (Blue in Mediterranean, Raman in Red Sea/Indian Ocean) connected by a terrestrial fiber land bridge across Israel and Jordan, providing the first major subsea route completely bypassing Egypt and the Suez Isthmus. | Capacity: 16 fiber pairs high-capacity SDM | Status: operational | Source: Sparkle / Google Cloud / Omantel (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>8.93,44.4,0 15,38,0 24,35.5,0 34.78,32.08,0 35,29.5,0 35.69,27.35,0 38,22,0 54.09,17.01,0 58.5,23.6,0 72.88,19.08,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="southern-cross-next">
+      <name>Southern Cross NEXT</name>
+      <description>15,840 km transpacific subsea cable providing direct ultra-high-capacity connectivity between Australia, New Zealand, Fiji, and the United States. | Capacity: 72 Tbps design capacity (4 fiber pairs) | Status: operational | Source: Southern Cross Cables / SubCom (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>151.26,-33.76,0 165,-35,0 174.77,-36.78,0 178.44,-18.14,0 180,-16.37,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,-16.37,0 -170,-5,0 -140,15,0 -118.4,33.86,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="oac">
+      <name>Oman Australia Cable (OAC)</name>
+      <description>9,800 km express subsea cable connecting Perth (Australia) directly to Oman across the Indian Ocean, creating the first direct Australia-to-Middle East/Europe route that completely avoids the congested and shallow Malacca Strait. | Capacity: 39 Tbps design capacity (3 fiber pairs) | Status: operational | Source: SUBCO / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>115.75,-31.95,0 96.89,-12.16,0 75,0,0 58.5,23.6,0 54.09,17.01,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="tonga-cable">
+      <name>Tonga Cable System (Single-Cable Island Vulnerability)</name>
+      <description>827 km submarine cable linking the Kingdom of Tonga to Fiji. Its severance during the January 2022 Hunga Tonga volcanic eruption severed the entire nation from global internet communications for five weeks. | Capacity: Up to 10 Gbps upgraded design capacity | Status: operational | Source: World Bank / Tonga Cable Ltd / ITU (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>178.44,-18.14,0 180,-18.61,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,-18.61,0 -177,-19.5,0 -175.2,-21.14,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="greenland-connect">
+      <name>Greenland Connect &amp; North Subsea Cable</name>
+      <description>4,798 km subsea cable linking Greenland directly to Canada (Newfoundland) and Iceland, serving as the sole high-capacity digital connection for Arctic Greenland. | Capacity: Multi-gigabit subsea optical transit | Status: operational | Source: Tusass A/S / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-53.22,48.2,0 -45,55,0 -46.04,60.72,0 -51.72,64.18,0 -52.9,65.4,0 -52.86,68.7,0 -35,62,0 -20.4,63.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="iris-farice">
+      <name>IRIS &amp; FARICE-1 Subsea System (Iceland Connectivity)</name>
+      <description>North Atlantic subsea cable network providing high-speed optical redundancy linking Iceland&apos;s geothermal-powered data center sector to the UK, Ireland, and mainland Europe. | Capacity: IRIS: 145 Tbps (6 fiber pairs); FARICE-1: 11 Tbps | Status: operational | Source: Farice hf / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-21.38,63.85,0 -18,60,0 -14,56,0 -9.05,53.27,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="svalbard-cable">
+      <name>Svalbard Undersea Cable System</name>
+      <description>1,400 km dual subsea fiber optic cables linking the Arctic archipelago of Svalbard to mainland Norway, carrying satellite telemetry data from KSAT SvalSat polar antennas to global space agencies. | Capacity: Dual optical cables; multi-gigabit continuous telemetry stream | Status: operational | Source: Space Norway / Norwegian Ministry of Justice and Public Security (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>16.54,68.8,0 17,71,0 16,74,0 15.5,77,0 15.63,78.22,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="alba-1">
+      <name>ALBA-1 Submarine Cable System</name>
+      <description>1,600 km subsea fiber optic cable linking Cuba to Venezuela and Jamaica, deployed to circumvent the United States economic embargo and establish Cuba&apos;s first physical fiber-optic connection. | Capacity: 640 Gbps design capacity | Status: operational | Source: ETECSA / ITU / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-75.7,19.96,0 -76.5,18,0 -77.1,18.4,0 -70,14,0 -66.93,10.6,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="c-lion1">
+      <name>C-Lion1 Baltic Subsea Cable</name>
+      <description>1,173 km high-capacity submarine fiber cable running along the bed of the Baltic Sea connecting Helsinki directly to Germany (Rostock), bypassing terrestrial transit routes across Eastern Europe. | Capacity: 144 Tbps design capacity (8 fiber pairs) | Status: operational | Source: Cinia / Traficom (Finnish Transport and Communications Agency) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>24.94,60.15,0 23,59.5,0 20,57,0 17,55.5,0 14,54.5,0 12.13,54.15,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="far-north-fiber">
+      <name>Far North Fiber / Polar Connect</name>
+      <description>15,000 km planned trans-Arctic submarine fiber system connecting Europe (Nordics, Ireland) to Japan and East Asia via the Northwest Passage, cutting Europe-Asia latency by ~30%. | Capacity: Up to 12 fiber pairs, &gt;150 Tbps design capacity | Status: planned | Source: Cinia / ARTERIA Networks / Far North Fiber (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>139.9,35,0 150,48,0 170,60,0 180,61.83,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,61.83,0 -165.4,64.5,0 -148.5,70.4,0 -133.7,68.3,0 -105,69.1,0 -80,72,0 -51.7,64.1,0 -21.9,64.1,0 15,68,0 -9.2,54.2,0 24.9,60.1,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="cls-marseille">
+      <name>Marseille Cable Landing &amp; Interconnection Hub</name>
+      <description>Premier Mediterranean digital gateway for Continental Europe, hosting 16+ intercontinental submarine cable systems terminating in fortified landing stations and hyper-connected colocation campuses. | Capacity: Terminates 16+ subsea systems; &gt;500 Tbps aggregate design capacity | Status: operational | Source: Digital Realty / ARCEP / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>5.37,43.3,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-singapore">
+      <name>Singapore Subsea Landing Cluster (Tuas &amp; Changi)</name>
+      <description>Asia-Pacific&apos;s highest-density submarine cable landing hub, hosting 25+ international subsea systems across eastern (Changi/Tanah Merah) and western (Tuas/Jurong) landing clusters. | Capacity: Terminates 25+ subsea cable systems; &gt;800 Tbps aggregate design capacity | Status: operational | Source: Infocomm Media Development Authority (IMDA) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>103.85,1.29,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-alexandria-suez">
+      <name>Alexandria &amp; Suez Isthmus Landing Cluster</name>
+      <description>World&apos;s most critical international digital transit chokepoint: coastal landing clusters on the Mediterranean (Alexandria, Abu Talat, Port Said) and Red Sea (Suez, Zafarana, Ras Ghareb) linked across Egypt by terrestrial fiber corridors. | Capacity: Transits ~17% of all global international internet bandwidth | Status: operational | Source: Telecom Egypt / TeleGeography / National Telecom Regulatory Authority (NTRA) (2024)</description>
+      <Point>
+        <coordinates>29.92,31.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-mumbai">
+      <name>Mumbai Subsea Landing Hub</name>
+      <description>Primary international digital gateway for the Indian subcontinent, hosting over a dozen subsea systems at Versova, Prabhadevi, and Navi Mumbai. | Capacity: Terminates 12+ subsea systems; primary landing point for Indian international bandwidth | Status: operational | Source: Telecom Regulatory Authority of India (TRAI) / Tata Communications (2024)</description>
+      <Point>
+        <coordinates>72.88,19.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-fujairah">
+      <name>Fujairah International Landing Station</name>
+      <description>Strategic submarine landing terminal situated on the Gulf of Oman outside the Strait of Hormuz, providing international carriers with direct access to the UAE without entering the Persian Gulf. | Capacity: Terminates 10+ major subsea systems outside Hormuz | Status: operational | Source: e&amp; / TDRA UAE / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>56.33,25.13,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-djibouti">
+      <name>Djibouti City Subsea Landing Chokepoint</name>
+      <description>Strategic digital landing hub located at the Bab-el-Mandeb Strait, where over 10 intercontinental subsea cables land to connect the Horn of Africa and East Africa with Europe and Asia. | Capacity: Terminates 10+ subsea cables; exclusive oceanic access point for landlocked Ethiopia (&gt;120M people) | Status: operational | Source: Djibouti Telecom / ITU / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>43.15,11.6,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-lisbon-sines">
+      <name>Lisbon &amp; Sines Atlantic Landing Hub</name>
+      <description>Europe&apos;s premier south-western Atlantic subsea landing cluster, terminating transatlantic systems from South America, West Africa, and the Mediterranean. | Capacity: Terminates 8+ major intercontinental systems | Status: operational | Source: ANACOM (Portugal) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-9.33,38.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-bude-cornwall">
+      <name>Cornwall &amp; Bude Transatlantic Landing Cluster</name>
+      <description>Historic and modern landing cluster on the tip of Cornwall where North American transatlantic cables enter the United Kingdom. | Capacity: Terminates 7+ high-capacity transatlantic cables | Status: operational | Source: Ofcom / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-4.54,50.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-virginia-beach">
+      <name>Virginia Beach Landing Station Hub</name>
+      <description>Premier modern subsea cable landing hub on the US East Coast, providing direct optical transit directly into Northern Virginia (Ashburn Data Center Alley). | Capacity: Terminates &gt;600 Tbps aggregate transatlantic and Latin American bandwidth | Status: operational | Source: Virginia Beach Economic Development / FCC / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-75.97,36.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-ny-nj">
+      <name>New York &amp; New Jersey Landing Cluster</name>
+      <description>Historic transatlantic subsea landing cluster serving the New York financial district and East Coast metro networks. | Capacity: Terminates 8+ transatlantic and South American subsea systems | Status: operational | Source: FCC / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-74.05,40.15,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-miami">
+      <name>Miami &amp; Boca Raton Landing Cluster</name>
+      <description>Primary international subsea landing gateway linking the United States to Latin America, the Caribbean, and Central America. | Capacity: Terminates 12+ submarine systems linking the Americas | Status: operational | Source: FCC / Equinix / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-80.19,25.76,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-los-angeles">
+      <name>Los Angeles Transpacific Landing Cluster</name>
+      <description>Major transpacific subsea landing cluster on the Southern California coast, connecting the US to Asia-Pacific, Latin America, and Oceania. | Capacity: Terminates 8+ transpacific and South American Pacific systems | Status: operational | Source: FCC / CoreSite / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-118.25,34.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-tokyo-bay">
+      <name>Tokyo Bay Subsea Landing Cluster (Chikura &amp; Shima)</name>
+      <description>East Asia&apos;s central transpacific digital gateway, hosting over 15 major subsea cable systems terminating along the Boso and Shima peninsulas. | Capacity: Terminates 15+ subsea systems; &gt;600 Tbps aggregate design capacity | Status: operational | Source: Ministry of Internal Affairs and Communications (MIC Japan) / NTT (2024)</description>
+      <Point>
+        <coordinates>139.96,34.96,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-hong-kong">
+      <name>Hong Kong Subsea Landing Hub (Tseung Kwan O &amp; Deep Water Bay)</name>
+      <description>Major South China international digital gateway, terminating over 12 subsea cable systems connecting mainland China and Southeast Asia to global networks. | Capacity: Terminates 12+ subsea systems; major gateway into Greater China | Status: operational | Source: Office of the Communications Authority (OFCA Hong Kong) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>114.27,22.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-fortaleza">
+      <name>Fortaleza Subsea Landing Hub (Praia do Futuro)</name>
+      <description>South America&apos;s primary Atlantic landing gateway, terminating 16+ international and domestic submarine cable systems connecting Brazil to North America, Europe, and Africa. | Capacity: Terminates 16+ subsea systems; #1 South American submarine landing hub | Status: operational | Source: ANATEL (Brazil) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>-38.52,-3.73,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-mombasa">
+      <name>Mombasa Subsea Landing Corridor</name>
+      <description>East Africa&apos;s premier oceanic landing gateway, hosting 6+ submarine cables and feeding terrestrial fiber backbones into landlocked Uganda, Rwanda, Burundi, and South Sudan. | Capacity: Terminates 6+ subsea systems; primary international bandwidth gateway for East Africa | Status: operational | Source: Communications Authority of Kenya (CA) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>39.67,-4.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-cape-town">
+      <name>Cape Town &amp; Melkbosstrand Subsea Hub</name>
+      <description>Southern Africa&apos;s oceanic terminus, where Atlantic and Indian Ocean submarine cable systems converge around the Cape Peninsula. | Capacity: Terminates 6+ intercontinental subsea systems | Status: operational | Source: ICASA (South Africa) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>18.42,-33.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-guam">
+      <name>Guam Strategic Subsea Hub (Piti &amp; Tanguisson)</name>
+      <description>Vital transpacific subsea nexus and US military telecommunications hub in the Western Pacific, terminating 12+ transpacific and regional subsea systems. | Capacity: Terminates 12+ transpacific systems; central Pacific optical switching hub | Status: operational | Source: FCC / GTA TeleGuam / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>144.75,13.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-batumi">
+      <name>Batumi &amp; Poti Black Sea Landing Gateway</name>
+      <description>Strategic Black Sea submarine landing hub in Georgia terminating the Caucasus Cable System and Black Sea Fiber Optic Cable, linking Europe to the South Caucasus and Central Asia. | Capacity: Terminates key trans-Black Sea optical pipelines | Status: operational | Source: Georgian National Communications Commission (ComCom) / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>41.64,41.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cls-sydney">
+      <name>Sydney Subsea Landing Cluster (Alexandria &amp; Brookvale)</name>
+      <description>Australia&apos;s primary international telecommunications gateway, hosting 8+ transpacific and regional submarine cable systems connecting Australasia to North America and Asia. | Capacity: Terminates &gt;300 Tbps aggregate design capacity | Status: operational | Source: ACMA / TeleGeography (2024)</description>
+      <Point>
+        <coordinates>151.21,-33.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ter-trans-egypt">
+      <name>Trans-Egypt Terrestrial Fiber Corridor</name>
+      <description>Crucial 200 km terrestrial multi-duct fiber highway traversing Egypt between the Mediterranean Sea (Alexandria/Port Said) and the Red Sea (Suez/Zafarana), carrying over 17% of all intercontinental internet traffic. | Capacity: Multi-duct routes carrying &gt;15 international subsea cable cross-connects | Status: operational | Source: Telecom Egypt / NTRA / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>29.92,31.2,0 31.23,30.04,0 32.3,31.25,0 32.55,29.97,0 32.8,28.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-tea-silkroad">
+      <name>Trans-Europe-Asia Terrestrial Fiber (TEA / Transit Silk Road)</name>
+      <description>11,000 km transcontinental terrestrial optical backbone connecting Frankfurt across Eastern Europe, Russia, and Kazakhstan to Beijing and Shanghai, providing the lowest latency terrestrial route between Europe and China. | Capacity: Over 8 Tbps upgraded DWDM capacity | Status: operational | Source: China Telecom / Rostelecom / ITU (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>8.68,50.11,0 21.01,52.23,0 27.56,53.9,0 37.61,55.75,0 61.4,55.15,0 71.43,51.16,0 80.25,44.15,0 87.61,43.82,0 116.4,39.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-east-africa-northern">
+      <name>East African Northern Terrestrial Corridor</name>
+      <description>Cross-border terrestrial fiber backbone running from the subsea cable landing hub at Mombasa through Nairobi, Kampala (Uganda), Kigali (Rwanda), and Bujumbura (Burundi) to Goma/Bukavu in the eastern DR Congo. | Capacity: Multi-terabit high-capacity cross-border terrestrial fiber | Status: operational | Source: Liquid Intelligent Technologies / ITU / East African Community (EAC) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>39.67,-4.05,0 36.82,-1.29,0 34.75,0.05,0 32.58,0.31,0 30.06,-1.94,0 29.36,-3.38,0 29.22,-1.67,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-sadc-backbone">
+      <name>SADC Southern African Terrestrial Backbone</name>
+      <description>Regional cross-border terrestrial optical network linking the Johannesburg/Cape Town data center core through Gaborone (Botswana), Harare (Zimbabwe), Lusaka (Zambia), and Windhoek (Namibia). | Capacity: Multi-terabit regional mesh network | Status: operational | Source: SADC Telecommunications Committee / Liquid Intelligent Technologies (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>18.42,-33.92,0 28.04,-26.2,0 25.92,-24.65,0 31.05,-17.82,0 28.28,-15.42,0 17.08,-22.56,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-tasim-central-asia">
+      <name>Trans-Eurasian Information Super Highway (TASIM / Digital Silk Road)</name>
+      <description>Trans-Caspian and Central Asian terrestrial fiber corridor running from Baku (Azerbaijan) across the Caspian Sea to Turkmenbashi, Tashkent (Uzbekistan), Almaty (Kazakhstan), and Bishkek (Kyrgyzstan) to Khorgos and Urumqi (China). | Capacity: Multi-terabit trans-Caspian optical link | Status: operational | Source: AzerTelecom / Kazakhtelecom / UN ESCAP (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>49.86,40.4,0 52.97,40,0 58.38,37.95,0 69.24,41.3,0 76.85,43.22,0 74.59,42.87,0 80.41,44.22,0 87.61,43.82,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-trans-andean">
+      <name>Trans-Andean Terrestrial Fiber Highway</name>
+      <description>High-altitude optical fiber highway crossing the Andes mountain range through the Cristo Redentor tunnel and southern passes, connecting Pacific cable landings in Valparaíso/Santiago (Chile) directly to Atlantic networks in Buenos Aires (Argentina). | Capacity: Multi-terabit low-latency trans-continental link (&gt;100 Gbps channels) | Status: operational | Source: Silica Networks / SUBTEL (Chile) / ENACOM (Argentina) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-71.62,-33.05,0 -70.66,-33.45,0 -70.08,-32.82,0 -68.84,-32.89,0 -64.18,-31.42,0 -58.38,-34.6,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-bolivia-pacific-exit">
+      <name>Bolivia Pacific Terrestrial Fiber Exit</name>
+      <description>Cross-border terrestrial fiber corridor connecting landlocked Bolivia from La Paz through Desaguadero to the Peruvian Pacific port of Ilo and Chilean port of Arica, providing sovereign direct access to Pacific submarine cables. | Capacity: Over 100 Gbps dedicated sovereign exit capacity | Status: operational | Source: ENTEL Bolivia / ATT Bolivia (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-68.15,-16.5,0 -69.04,-16.57,0 -71.34,-17.64,0 -70.32,-18.48,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ter-gulf-network">
+      <name>GCC Interconnection &amp; Saudi Terrestrial Grid</name>
+      <description>Integrated cross-border terrestrial fiber backbone running across all six Gulf Cooperation Council states from Kuwait through Riyadh, Manama, Doha, Abu Dhabi, and Dubai to Muscat. | Capacity: Multi-terabit mesh grid with &gt;100 Gbps cross-border interconnections | Status: operational | Source: center3 / GCCIA / TeleGeography (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>47.98,29.37,0 50.1,26.43,0 50.58,26.22,0 51.53,25.28,0 46.71,24.71,0 54.37,24.45,0 55.27,25.2,0 58.5,23.6,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ixp-de-cix-frankfurt">
+      <name>DE-CIX Frankfurt Internet Exchange</name>
+      <description>World&apos;s leading carrier-neutral Internet Exchange Point by connected autonomous networks, with peak throughput exceeding 17 Terabits per second. | Status: operational | Source: DE-CIX / Euro-IX / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>8.68,50.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-ams-ix-amsterdam">
+      <name>AMS-IX Amsterdam</name>
+      <description>One of the world&apos;s oldest and largest non-profit Internet Exchange Points, providing high-capacity peering for over 880 international networks with peak traffic above 11 Tbps. | Status: operational | Source: AMS-IX / Euro-IX / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>4.9,52.37,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-ix-br-sao-paulo">
+      <name>IX.br São Paulo (PTT Metro)</name>
+      <description>World&apos;s largest Internet Exchange Point by aggregate peak traffic and participant count, transiting over 32 Terabits per second across more than 2,500 connected autonomous networks. | Status: operational | Source: IX.br / NIC.br / CGI.br (2024)</description>
+      <Point>
+        <coordinates>-46.63,-23.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-equinix-ashburn">
+      <name>Equinix Ashburn Internet Exchange</name>
+      <description>Highest-density peering and interconnection point in North America, situated in the heart of Loudoun County&apos;s &quot;Data Center Alley&quot;. | Status: operational | Source: Equinix / PeeringDB / Packet Clearing House (2024)</description>
+      <Point>
+        <coordinates>-77.48,39.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-linx-london">
+      <name>LINX London (London Internet Exchange)</name>
+      <description>Historic UK mutually owned peering exchange connecting over 850 member ASNs across London and Slough carrier hotels, with peak traffic exceeding 8.5 Tbps. | Status: operational | Source: LINX / Euro-IX / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>-0.12,51.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-sgix-singapore">
+      <name>Singapore Internet Exchange (SGIX / Equinix Singapore IX)</name>
+      <description>Asia-Pacific&apos;s primary carrier-neutral internet peering interchange, transiting over 3.5 Tbps across hundreds of regional ISPs, content networks, and Asian cloud carriers. | Status: operational | Source: SGIX / IMDA Singapore / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>103.85,1.29,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-napafrica-johannesburg">
+      <name>NAPAfrica Johannesburg</name>
+      <description>Africa&apos;s largest Internet Exchange Point, transiting over 4.5 Terabits per second across more than 600 connected networks, serving as the digital interconnection backbone for Sub-Saharan Africa. | Status: operational | Source: NAPAfrica / Teraco / Euro-IX (2024)</description>
+      <Point>
+        <coordinates>28.14,-26.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-hkix-hong-kong">
+      <name>Hong Kong Internet Exchange (HKIX)</name>
+      <description>Premier Asia-Pacific Internet Exchange Point operated by the Chinese University of Hong Kong (CUHK), exchanging over 3.0 Tbps across more than 380 connected autonomous systems. | Status: operational | Source: HKIX / CUHK / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>114.2,22.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-jpnap-tokyo">
+      <name>JPNAP / BBIX Tokyo</name>
+      <description>Japan&apos;s primary commercial Internet Exchange Points (JPNAP operated by INTERNET MULTIFEED and BBIX operated by SoftBank), collectively handling over 7 Tbps of transpacific and regional peering. | Status: operational | Source: JPNAP / BBIX / PeeringDB (2024)</description>
+      <Point>
+        <coordinates>139.76,35.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ixp-uae-ix-dubai">
+      <name>UAE-IX Dubai</name>
+      <description>Middle East&apos;s premier carrier-neutral Internet Exchange Point, operated by DE-CIX at datamena, interconnecting regional Gulf telecom operators with international content networks. | Status: operational | Source: DE-CIX / datamena / TDRA (2024)</description>
+      <Point>
+        <coordinates>55.27,25.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-northern-virginia">
+      <name>Northern Virginia Data Center Alley (Ashburn)</name>
+      <description>World&apos;s largest concentration of mission-critical data center capacity, hosting over 300 major enterprise and cloud facilities encompassing more than 3,000 Megawatts of operational power capacity. | Capacity: &gt;3,000 MW operational IT power; &gt;300 hyperscale facilities | Status: operational | Source: Loudoun County Economic Development / Dominion Energy / Cushman &amp; Wakefield (2024)</description>
+      <Point>
+        <coordinates>-77.48,39.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-flap-d-frankfurt">
+      <name>Frankfurt Data Center Hub (FLAP-D Core)</name>
+      <description>Continental Europe&apos;s largest cloud and colocation computing market, hosting over 750 MW of power capacity driven by DE-CIX peering and European central banking networks. | Capacity: &gt;750 MW operational IT load; &gt;70 major facilities | Status: operational | Source: German Data Center Association (GDA) / Cushman &amp; Wakefield (2024)</description>
+      <Point>
+        <coordinates>8.68,50.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-flap-d-dublin">
+      <name>Dublin Hyperscale Cloud Cluster</name>
+      <description>Major European hyperscale cloud capital, hosting European headquarters and megascale computing clusters for AWS, Microsoft, Google, and Meta, with over 1,000 MW of connected power. | Capacity: &gt;1,000 MW grid-connected capacity; &gt;55 hyperscale data centers | Status: operational | Source: EirGrid / Central Statistics Office Ireland (CSO) / Bitpower (2024)</description>
+      <Point>
+        <coordinates>-6.26,53.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-silicon-valley">
+      <name>Silicon Valley Data Center Hub (Santa Clara)</name>
+      <description>Core technology innovation and AI computing center in the San Francisco Bay Area, hosting over 50 major carrier-neutral and enterprise facilities exceeding 450 MW of power. | Capacity: &gt;450 MW operational IT load; &gt;50 major facilities | Status: operational | Source: City of Santa Clara Silicon Valley Power / Cushman &amp; Wakefield (2024)</description>
+      <Point>
+        <coordinates>-121.95,37.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-tokyo-inzai">
+      <name>Greater Tokyo Data Center Hub (Inzai Hub)</name>
+      <description>East Asia&apos;s largest hyperscale data center park located in Inzai City, Chiba Prefecture, hosting over 600 MW of power capacity on geologically stable ground outside flood zones. | Capacity: &gt;600 MW operational IT capacity; &gt;40 large-scale campuses | Status: operational | Source: Chiba Prefectural Government / Ministry of Economy, Trade and Industry (METI) (2024)</description>
+      <Point>
+        <coordinates>140.14,35.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-singapore-jurong">
+      <name>Singapore Data Center Park &amp; Jurong Hub</name>
+      <description>Southeast Asia&apos;s dominant cloud and financial data center cluster, operating over 1,000 MW of high-density computing capacity across carrier-neutral and cloud-dedicated campuses. | Capacity: &gt;1,000 MW total capacity; &gt;60 major facilities | Status: operational | Source: Economic Development Board (EDB) / IMDA Singapore (2024)</description>
+      <Point>
+        <coordinates>103.7,1.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-guian-beijing">
+      <name>China &quot;Eastern Data, Western Computing&quot; Megacenters (Guian &amp; Beijing)</name>
+      <description>State-planned strategic national computing megacenters operating under China&apos;s &quot;Eastern Data, Western Computing&quot; national strategy, housing massive green-powered data banks and AI training superclusters in Guizhou and Greater Beijing. | Capacity: &gt;1,500 MW combined operational capacity across Guian mega-cluster | Status: operational | Source: National Development and Reform Commission (NDRC) / Cyberspace Administration of China (CAC) (2024)</description>
+      <Point>
+        <coordinates>106.52,26.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-sao-paulo-campinas">
+      <name>São Paulo &amp; Campinas Data Center Metro</name>
+      <description>The undisputed digital engine of South America, hosting &gt;65% of Latin America&apos;s hyperscale cloud infrastructure and financial compute nodes across Barueri, Tamboré, and Campinas. | Capacity: &gt;600 MW operational IT load with &gt;1.2 GW under active pipeline expansion | Status: operational | Source: DatacenterDynamics (DCD) / ABRAFIX (2024)</description>
+      <Point>
+        <coordinates>-46.63,-23.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dc-johannesburg-cape-town">
+      <name>Johannesburg &amp; Cape Town Cloud Metro</name>
+      <description>The paramount cloud connectivity and computing hub for the African continent, hosting the majority of Sub-Saharan Africa&apos;s hyperscaler availability zones and enterprise colocation data centers. | Capacity: &gt;350 MW combined operational capacity across Midrand, Isando, and Cape Town campuses | Status: operational | Source: Teraco / Xalam Analytics (2024)</description>
+      <Point>
+        <coordinates>28.05,-26.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-fuchsstadt-teleport">
+      <name>Fuchsstadt Teleport (Intelsat Hub)</name>
+      <description>One of the world&apos;s largest and most technologically advanced commercial satellite teleports, operating over 50 large parabolic antennas with visibility from 60° East to 60° West across the geostationary arc. | Capacity: Over 50 large-diameter satellite dishes (up to 32m diameter); multi-gigabit satellite uplink capacity | Status: operational | Source: Intelsat / German Federal Network Agency (BNetzA) (2024)</description>
+      <Point>
+        <coordinates>9.93,50.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-svalbard-station">
+      <name>Svalbard Satellite Station (SvalSat)</name>
+      <description>World&apos;s largest commercial polar satellite ground station located at 78° North, operating over 100 tracking antennas capable of contacting every orbit of low-Earth-orbit (LEO) polar satellites on all 14 daily passes. | Capacity: Over 100 tracking parabolic radomes; exclusive 14-passes-per-day polar coverage | Status: operational | Source: Kongsberg Satellite Services (KSAT) / Norwegian Space Agency (2024)</description>
+      <Point>
+        <coordinates>15.4,78.23,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-brewster-teleport">
+      <name>Brewster Teleport (Pacific Satellite Gateway)</name>
+      <description>Major North American international teleport on the Pacific rim, operating large-aperture antennas providing transpacific satellite communications linking the Americas with Asia-Pacific and Hawaii. | Capacity: Over 65 satellite antenna systems; major Pacific satellite teleport | Status: operational | Source: USEI / FCC / WTA (World Teleport Association) (2024)</description>
+      <Point>
+        <coordinates>-119.69,48.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-betzdorf-ses">
+      <name>Betzdorf Satellite Control &amp; Teleport Hub (SES Headquarters)</name>
+      <description>Global headquarters and central ground network operations center for SES, operating one of Europe&apos;s largest antenna fields controlling the ASTRA and O3b mPOWER geostationary and MEO satellite constellations. | Capacity: Over 40 large satellite antennas controlling global GEO/MEO fleets | Status: operational | Source: SES / Luxembourg Department of Media, Connectivity and Digital Policy (2024)</description>
+      <Point>
+        <coordinates>6.35,49.69,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-starlink-punta-arenas">
+      <name>Starlink Southern Hemisphere Gateway (Punta Arenas)</name>
+      <description>Strategic high-latitude southern hemisphere satellite gateway array operating at 53° South, connecting LEO Starlink satellite constellations directly to Chilean and Antarctic research stations and maritime routes. | Capacity: Array of 10+ high-frequency Ka/E-band tracking gateway domes | Status: operational | Source: SUBTEL (Chile) / FCC / Starlink (2024)</description>
+      <Point>
+        <coordinates>-70.91,-53.16,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sat-perth-teleport">
+      <name>Perth International Teleport (Speedcast / Telstra)</name>
+      <description>Major southern Indian Ocean commercial satellite teleport facility operating over 40 tracking and fixed antennas connecting Australia, the Indian Ocean, and Southeast Asia to global satellite fleets. | Capacity: Over 40 satellite antennas; primary Indian Ocean commercial gateway | Status: operational | Source: Speedcast / Australian Communications and Media Authority (ACMA) (2024)</description>
+      <Point>
+        <coordinates>115.86,-31.78,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="trans-saharan-fibre-dza">
+      <name>Trans-Saharan Fibre Backbone (Algerian Trunk)</name>
+      <description>NEPAD trans-Saharan optical fibre backbone across Algeria, running from Algiers south to In Guezzam on the Niger border with a branch to Tindouf, giving landlocked Sahel states a northern route to European capacity. | Capacity: 2,548 km completed (Algerian section) | Completed length: 2,548 km | Status: operational | Source: Ministry of Post and Telecommunications (Algeria) (2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.0588,36.7538,0 2.8833,36.4714,0 2.8667,33.8,0 3.6833,32.4833,0 5.3167,27.2,0 5.53,22.785,0 5.7667,19.57,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="cls-annaba">
+      <name>Annaba Cable Landing Station</name>
+      <description>Eastern Algerian submarine cable landing point, confirmed as a landing direction for SEA-ME-WE 4 and carrying the Medex system profile. | Capacity: Aggregate landed capacity not published | Status: operational | Source: ARPCE (Autorité de Régulation de la Poste et des Communications Électroniques) (2025)</description>
+      <Point>
+        <coordinates>7.755,36.902,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="med-cable-network">
+      <name>Med Cable Network (Algiers–Marseille)</name>
+      <description>Mediterranean submarine cable connecting Algiers to Marseille, reported ready for service in 2005. | Capacity: Design capacity not published | Status: operational | Source: GeoCables / TeleGeography Submarine Cable Map (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.0318,36.7653,0 5.3726,43.2932,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="orval-alval-cable-systems">
+      <name>Orval / Alval Cable Systems (Algeria–Spain)</name>
+      <description>Algérie Télécom submarine systems running from Algiers and Oran toward Valencia, named by the Algerian state broadcaster. | Capacity: Design capacity not published | Status: operational | Source: Radio Algérie (state broadcaster) (2025)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.05,36.75,0 -0.64,35.7,0 -0.38,39.47,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

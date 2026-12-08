@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Historic Trade Routes</name>
+    <Placemark id="silk-road-overland">
+      <name>Ancient Overland Silk Road</name>
+      <description>Ancient trans-Eurasian caravan network linking Chang an (Xi an) through Dunhuang, Kashgar, Samarkand, and Persia to Constantinople and Rome. | Commodity: Silk, Porcelain, Paper, Spices, Glassware, Horses | Capacity: Peak era: Han Dynasty to Mongol Pax Mongolica | Historical Era: circa 130 BCE – 1453 CE | Status: historical | Source: UNESCO Silk Roads Programme (Historical)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>108.9,34.3,0 103.8,36,0 94.6,40.1,0 86,41.7,0 75.9,39.5,0 66.9,39.6,0 62.2,37.6,0 51.4,35.7,0 44.4,33.3,0 36.2,33.5,0 29,41,0 12.5,41.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="silk-road-maritime">
+      <name>Maritime Silk Road</name>
+      <description>Ancient sea route linking Chinese ports (Quanzhou, Guangzhou) through Malacca, India, and the Persian Gulf/Red Sea to Alexandria and Venice. | Commodity: Ceramics, Spices (Nutmeg, Cloves, Pepper), Silk, Frankincense | Capacity: Peak era: Song, Yuan, and Early Ming Dynasties | Historical Era: circa 1st Century CE – 15th Century CE | Status: historical | Source: UNESCO Silk Roads Programme (Historical)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>118.6,24.9,0 113.3,23.1,0 103.8,1.3,0 100.3,5.4,0 80.2,13,0 75.8,11.2,0 56.3,26.6,0 48,30,0 45,12.8,0 32.3,30,0 12.3,45.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="manila-galleon">
+      <name>Spanish Manila-Acapulco Galleon Route</name>
+      <description>First permanent global trade route (1565-1815) crossing the Pacific annually, exchanging American silver for Chinese silk and porcelain. | Commodity: American Silver Bullion, Chinese Silk, Porcelain, Spices | Capacity: Annual voyage of armed Spanish galleons | Historical Era: 1565 – 1815 (250 years) | Status: historical | Source: UNESCO Silk Roads Programme / Archivo de Indias (Historical)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>120.9,14.6,0 130,25,0 150,35,0 180,38,0 180,38,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,38,0 -160,38,0 -130,35,0 -122,36.5,0 -115,28,0 -99.9,16.8,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="spanish-treasure-fleet">
+      <name>Spanish Treasure Fleet (Flota de Indias)</name>
+      <description>Heavily escorted convoy system linking Veracruz, Portobelo, and Cartagena through Havana and Florida Straits to Seville/Cadiz. | Commodity: Silver Bullion, Gold, Cochineal, Tobacco, Cacao | Capacity: Annual convoy of 30-60 galleons | Historical Era: 1566 – 1790 | Status: historical | Source: Archivo General de Indias / UNESCO (Historical)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-96.1,19.2,0 -82.4,23.1,0 -80,26,0 -70,33,0 -40,38,0 -25.7,37.7,0 -9,37,0 -6.3,36.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="portuguese-spice-route">
+      <name>Portuguese Carreira da India</name>
+      <description>Cape Route pioneered by Vasco da Gama (1497-1499), linking Lisbon around Cape of Good Hope to Mozambique, Goa, and Malacca. | Commodity: Pepper, Cinnamon, Cloves, Nutmeg, Indian Textiles | Capacity: Annual Portuguese India Armadas | Historical Era: 1498 – 1650 | Status: historical | Source: Arquivo Nacional da Torre do Tombo / UNESCO (Historical)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-9.1,38.7,0 -15,25,0 -28,-10,0 -20,-30,0 18.5,-34.4,0 40.7,-15,0 55,-5,0 73.8,15.5,0 80,7,0 102.2,2.2,0 128,1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="trans-saharan">
+      <name>Trans-Saharan Caravan Routes</name>
+      <description>Desert camel trails crossing the Sahara, linking West African gold kingdoms (Ghana, Mali, Songhai) to Fez, Tripoli, and Cairo. | Commodity: Gold Bullion, Rock Salt (Taghaza), Manuscripts, Kola Nuts | Capacity: Caravans of thousands of camels crossing desert oases | Historical Era: 8th Century – 17th Century | Status: historical | Source: UNESCO World Heritage Centre (Historical)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-3,16.8,0 0,16.3,0 1,21,0 5,25,0 -4,31,0 -5,34,0 13.2,32.9,0 31.2,30,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Critical Minerals &amp; Rare Earths</name>
+    <Placemark id="bayan-obo">
+      <name>Bayan Obo Mining District</name>
+      <description>World largest rare earth deposit. Crucial for permanent magnets (NdFeB) used in electric vehicle drivetrains and wind turbines. | Commodity: Light REEs (Nd, Pr, Ce, La), Iron, Niobium | Capacity: ~120,000 tonnes REO/year | Global Production Share: ~45% of global mined REE output | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>109.97,41.77,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ganzhou">
+      <name>Ganzhou Ionic Clay Refining Belt</name>
+      <description>Global refining bottleneck for heavy rare earths essential for defense systems, aerospace alloys, and high-temperature permanent magnets. | Commodity: Heavy REEs (Dysprosium, Terbium) | Capacity: ~25,000 tonnes refined HREE/year | Global Refining Share: ~60% of heavy REE separation &amp; refining | Status: operational | Source: International Energy Agency (IEA) (2024)</description>
+      <Point>
+        <coordinates>114.93,25.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mountain-pass">
+      <name>Mountain Pass Mine</name>
+      <description>Only active open-pit rare earth mining and processing site in North America. | Commodity: Rare Earths (Bastnäsite concentrate, NdPr oxide) | Capacity: ~42,000 tonnes REO/year | Global Production Share: ~15% of global mined REE | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-115.53,35.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mt-weld">
+      <name>Mount Weld Rare Earths Mine</name>
+      <description>Highest-grade known commercial rare earth deposit outside China. | Commodity: Rare Earths (NdPr concentrate, Lanthanides) | Capacity: ~25,000 tonnes REO/year | Global Market Share: ~8% of global non-China separated REE | Status: operational | Source: Lynas Rare Earths / USGS (2024)</description>
+      <Point>
+        <coordinates>122.5,-28.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kvanefjeld">
+      <name>Kvanefjeld &amp; Tanbreez Deposits</name>
+      <description>Massive Arctic multi-element deposit holding some of the world largest undeveloped heavy rare earth reserves. | Commodity: Heavy Rare Earths, Zirconium, Tantalum, Uranium byproduct | Capacity: Exploration / Development Stage | Resource Scale: &gt;10 million tonnes REO estimated resource | Status: developing | Source: Geological Survey of Denmark and Greenland (GEUS) (2024)</description>
+      <Point>
+        <coordinates>-46,60.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="atacama">
+      <name>Salar de Atacama Brine Operations</name>
+      <description>Largest active lithium brine extraction basin, characterized by ultra-low operating cost and high solar evaporation efficiency. | Commodity: Lithium Brine (Carbonate/Hydroxide precursor), Potassium Chloride | Capacity: ~250,000 tonnes LCE/year | Global Production Share: ~28% of global lithium extraction | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-68.25,-23.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="greenbushes">
+      <name>Greenbushes Lithium Mine</name>
+      <description>Highest grade and largest hard-rock spodumene lithium deposit in the world. | Commodity: Lithium (Spodumene Hard-rock concentrate) | Capacity: ~1.5 million tonnes spodumene concentrate/year | Global Production Share: ~22% of global lithium supply | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>116.01,-33.86,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="pilbara-lithium">
+      <name>Pilbara Lithium Hub (Pilgangoora &amp; Wodgina)</name>
+      <description>Premier hard-rock lithium extraction cluster supplying Asian battery manufacturing hubs. | Commodity: Lithium Spodumene, Tantalite | Capacity: ~1.2 million tonnes concentrate/year combined | Global Production Share: ~18% of global lithium spodumene | Status: operational | Source: Department of Industry, Science and Resources (Australia) (2024)</description>
+      <Point>
+        <coordinates>118.89,-21.03,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="uyuni">
+      <name>Salar de Uyuni Brine Reserve</name>
+      <description>World largest single identified lithium resource deposit by volume, currently developing commercial Direct Lithium Extraction (DLE). | Commodity: Lithium Brine, Potassium, Boron | Capacity: Pilot scale (~15,000 tonnes LCE/year target) | Identified Resource: ~21 million tonnes estimated lithium resource | Status: developing | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-67.5,-20.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="thacker-pass">
+      <name>Thacker Pass Lithium Project</name>
+      <description>Massive sedimentary lithium claystone deposit in Nevada, under construction to become North America&apos;s largest lithium source. | Commodity: Lithium Carbonate (Claystone leach) | Capacity: ~40,000 tonnes LCE/year (Phase 1 target) | US Strategic Resource: Largest measured lithium resource in North America | Status: developing | Source: U.S. Department of Energy (DOE) (2024)</description>
+      <Point>
+        <coordinates>-117.98,41.71,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="yichun-lithium">
+      <name>Yichun Lepidolite Lithium Hub</name>
+      <description>Extensive lepidolite ore extraction and roasting complex in Jiangxi Province. | Commodity: Lithium Carbonate from Lepidolite ore | Capacity: ~150,000 tonnes LCE/year | Chinese Domestic Share: &gt;40% of China domestic mined lithium | Status: operational | Source: International Energy Agency (IEA) (2024)</description>
+      <Point>
+        <coordinates>114.41,27.81,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="goulamina">
+      <name>Goulamina Lithium Project</name>
+      <description>Major West African high-grade spodumene project commissioned in 2024. | Commodity: Lithium Spodumene Concentrate | Capacity: ~500,000 tonnes spodumene concentrate/year | West African Lead: Premier operating spodumene mine in West Africa | Status: operational | Source: Ministry of Mines (Mali) / Ganfeng Lithium (2024)</description>
+      <Point>
+        <coordinates>-7.46,11.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="katanga-kolwezi">
+      <name>Katanga Cobalt &amp; Copper Province (Kolwezi)</name>
+      <description>World dominant cobalt-producing province. An essential geopolitical chokepoint for EV battery cathode chemistry. | Commodity: Cobalt Hydroxide, Copper Cathodes | Capacity: ~180,000 tonnes cobalt/year | Global Production Share: ~73% of global mined cobalt | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>25.5,-10.72,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tenke-fungurume">
+      <name>Tenke Fungurume &amp; Kisanfu Mines</name>
+      <description>Massive high-grade copper-cobalt concessions in Lualaba Province, operating as the world&apos;s most productive cobalt extraction complex. | Commodity: Cobalt Hydroxide, Copper Cathodes | Capacity: ~65,000 tonnes cobalt, ~450,000 tonnes copper/year | Global Cobalt Share: ~28% of global mined cobalt | Status: operational | Source: CMOC Group Annual Report / USGS (2024)</description>
+      <Point>
+        <coordinates>26.18,-10.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bou-azzer">
+      <name>Bou Azzer Cobalt District</name>
+      <description>Historic primary cobalt vein deposit in the Anti-Atlas mountains. | Commodity: Primary Cobalt Cathodes, Arsenic trioxide, Silver | Capacity: ~2,500 tonnes cobalt/year | European Supply Role: Key traceable non-DRC primary cobalt source for EU | Status: operational | Source: Managem Group / USGS (2024)</description>
+      <Point>
+        <coordinates>-6.91,30.52,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="norilsk">
+      <name>Norilsk Mining &amp; Metallurgical Complex</name>
+      <description>World premier high-grade sulfide nickel and palladium complex above the Arctic Circle. | Commodity: Class 1 High-Purity Nickel, Palladium, Platinum, Copper | Capacity: ~210,000 tonnes Class 1 nickel, ~2.8 Moz palladium/year | Global Market Share: ~40% of global palladium, ~17% Class 1 nickel | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>88.2,69.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="imip">
+      <name>Indonesia Morowali Industrial Park (IMIP)</name>
+      <description>World largest integrated nickel smelting and HPAL (High-Pressure Acid Leach) refining hub. | Commodity: HPAL Mixed Hydroxide Precipitate (MHP), Nickel Pig Iron (NPI) | Capacity: ~700,000 tonnes nickel equivalent/year | Industry Impact: Primary driver of Indonesia &gt;50% global nickel share | Status: operational | Source: International Nickel Study Group (INSG) / USGS (2024)</description>
+      <Point>
+        <coordinates>122.15,-2.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="weda-bay">
+      <name>Weda Bay Industrial Park (IWIP)</name>
+      <description>Integrated nickel mining and HPAL hydrometallurgical processing hub on Halmahera Island. | Commodity: Nickel MHP, Nickel Matte, Ferronickel | Capacity: ~400,000 tonnes nickel equivalent/year | Global Production Share: ~18% of global nickel extraction | Status: operational | Source: International Nickel Study Group (INSG) / USGS (2024)</description>
+      <Point>
+        <coordinates>127.91,0.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sudbury">
+      <name>Sudbury Basin Polymetallic District</name>
+      <description>Historic meteorite impact basin and core North American strategic supply anchor for Class 1 nickel, cobalt, and PGMs. | Commodity: Class 1 Nickel, Copper, Cobalt, Platinum Group Metals | Capacity: ~65,000 tonnes nickel/year | North American Role: Foundational anchor for North American battery supply chain | Status: operational | Source: Natural Resources Canada (NRCan) / USGS (2024)</description>
+      <Point>
+        <coordinates>-81,46.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="voiseys-bay">
+      <name>Voisey&apos;s Bay Nickel-Cobalt Complex</name>
+      <description>High-latitude underground and open-pit sulfide deposit in Newfoundland and Labrador. | Commodity: Class 1 Nickel, Copper, Cobalt | Capacity: ~45,000 tonnes refined nickel/year | Low-Carbon Nickel: Lowest carbon-intensity Class 1 nickel refinery in the world | Status: operational | Source: Natural Resources Canada (NRCan) (2024)</description>
+      <Point>
+        <coordinates>-62.15,56.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="escondida">
+      <name>Minera Escondida Copper Complex</name>
+      <description>World largest single copper producing mine by volume. | Commodity: Copper Concentrate and Cathodes, Gold, Silver | Capacity: ~1.15 million tonnes copper/year | Global Production Share: ~5.2% of global mined copper | Status: operational | Source: Cochilco / USGS (2024)</description>
+      <Point>
+        <coordinates>-69.07,-24.27,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="grasberg">
+      <name>Grasberg Minerals District</name>
+      <description>Massive block-caving underground complex with one of the largest copper and gold reserves in the world. | Commodity: Copper Concentrate, Gold, Silver | Capacity: ~770,000 tonnes copper, ~1.7 Moz gold/year | Global Production Share: ~3.5% of global mined copper | Status: operational | Source: Freeport-McMoRan / USGS (2024)</description>
+      <Point>
+        <coordinates>137.11,-4.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kamoa-kakula">
+      <name>Kamoa-Kakula Copper Complex</name>
+      <description>Ultra-high-grade stratiform copper discovery in Lualaba Province, powered by renewable hydro. | Commodity: Copper Concentrate (Grade &gt;5.5% Cu) | Capacity: ~450,000 tonnes copper/year (expanding to 620,000 t/y) | High-Grade Resource: Highest-grade major copper complex on Earth | Status: operational | Source: Ivanhoe Mines / USGS (2024)</description>
+      <Point>
+        <coordinates>25.42,-10.79,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="collahuasi">
+      <name>Collahuasi Copper Mine</name>
+      <description>High-altitude open-pit porphyry copper deposit in the Tarapacá Region of northern Chile. | Commodity: Copper Concentrate and Cathodes, Molybdenum | Capacity: ~570,000 tonnes copper/year | Global Copper Share: ~2.6% of global mined copper | Status: operational | Source: Cochilco / USGS (2024)</description>
+      <Point>
+        <coordinates>-68.7,-20.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="oyu-tolgoi">
+      <name>Oyu Tolgoi Copper-Gold Complex</name>
+      <description>Massive underground block-caving mine in the South Gobi Desert. | Commodity: Copper Concentrate, Gold, Silver | Capacity: ~500,000 tonnes copper/year (underground steady state) | Mongolian Economic Anchor: Largest single foreign direct investment in Mongolian history | Status: operational | Source: Rio Tinto / USGS (2024)</description>
+      <Point>
+        <coordinates>106.85,43.01,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="morenci">
+      <name>Morenci Copper Complex</name>
+      <description>Massive open-pit porphyry copper complex in Greenlee County, Arizona. | Commodity: Electrowon Copper Cathodes, Copper Concentrate | Capacity: ~400,000 tonnes copper/year | US Domestic Lead: Largest copper mine in North America | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-109.35,33.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="inkai">
+      <name>Inkai &amp; Central Kazakhstan Uranium Province</name>
+      <description>World largest in-situ recovery (ISR) uranium production province. | Commodity: Uranium (U3O8 concentrate) | Capacity: ~21,000 tU/year (National total) | Global Production Share: ~43% of total world mined uranium | Status: operational | Source: World Nuclear Association (WNA) / Kazatomprom (2024)</description>
+      <Point>
+        <coordinates>67.5,44.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cigar-mcarthur">
+      <name>Athabasca Basin Uranium Hub (Cigar Lake &amp; McArthur River)</name>
+      <description>World highest-grade unconformity-related uranium deposits in Northern Saskatchewan. | Commodity: Uranium (U3O8 concentrate) | Capacity: ~18 million lbs U3O8/year combined | High-Grade Core: Highest ore-grade uranium deposits on Earth | Status: operational | Source: World Nuclear Association (WNA) / Cameco (2024)</description>
+      <Point>
+        <coordinates>-104.54,58.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="husab-rossing">
+      <name>Husab &amp; Rössing Uranium District</name>
+      <description>Massive open-pit alaskite uranium complex in the Namib Desert. | Commodity: Uranium (U3O8 yellowcake) | Capacity: ~6,000 tU/year combined | Chinese Strategic Supply: Primary overseas uranium production base for CGN and CNNC | Status: operational | Source: World Nuclear Association (WNA) (2024)</description>
+      <Point>
+        <coordinates>15.04,-22.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="olympic-dam">
+      <name>Olympic Dam Poly-metallic Complex</name>
+      <description>Massive iron-oxide copper-gold-uranium (IOCG) orebody in South Australia. | Commodity: Refined Copper Cathodes, Uranium Oxide (U3O8), Gold, Silver | Capacity: ~215,000 tonnes copper, ~3,500 tonnes U3O8/year | World Uranium Reserve: Single largest identified uranium reserve on Earth | Status: operational | Source: Geoscience Australia / BHP / USGS (2024)</description>
+      <Point>
+        <coordinates>136.88,-30.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="jixi-graphite">
+      <name>Jixi &amp; Luobei Graphite Belt</name>
+      <description>World dominant natural flake graphite extraction and spherical graphite purification province in Heilongjiang. | Commodity: Flake Graphite, Spherical Purified Graphite (SPG) | Capacity: ~800,000 tonnes flake graphite/year | Global Refining Monopoly: &gt;90% of battery-grade spherical graphite | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>130.97,45.3,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="balama-graphite">
+      <name>Balama Graphite Mine</name>
+      <description>Massive high-grade flake graphite operation in Cabo Delgado Province. | Commodity: Flake Graphite Concentrate | Capacity: ~350,000 tonnes graphite concentrate/year | Non-China Anchor: Largest single natural graphite operation outside China | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>38.56,-13.34,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="pilbara-iron">
+      <name>Pilbara Iron Ore Province (Hamersley &amp; Chichester)</name>
+      <description>Vast banded iron formation province linked by heavy-haul automated rail to Port Hedland and Dampier. | Commodity: High-Grade Iron Ore Fines and Lumps (Hematite) | Capacity: ~900 million tonnes iron ore/year combined | Global Seaborne Dominance: &gt;55% of world seaborne iron ore trade | Status: operational | Source: Department of Industry, Science and Resources (Australia) / USGS (2024)</description>
+      <Point>
+        <coordinates>119,-22.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="carajas">
+      <name>Carajás Mining Complex (S11D)</name>
+      <description>Massive ultra-high-grade hematite complex in Pará State, linked by the Carajás Railway to Ponta da Madeira port. | Commodity: High-Grade Iron Ore (Hematite), Manganese, Copper | Capacity: ~200 million tonnes iron ore/year | High-Grade Benchmark: Highest-grade massive iron ore deposit globally (~65-67% Fe) | Status: operational | Source: Vale S.A. / USGS (2024)</description>
+      <Point>
+        <coordinates>-50.18,-6.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="simandou">
+      <name>Simandou Iron Ore Megaproject (Blocks 1-4)</name>
+      <description>Guinean megaproject including a 600km heavy-haul Transguinéen railway and deepwater port at Moribayah. | Commodity: High-Grade Iron Ore (Hematite, &gt;65% Fe) | Capacity: ~120 million tonnes/year planned capacity | Geopolitical Disruption: Largest integrated mining and railway infrastructure project in Africa | Status: developing | Source: Government of Guinea / Rio Tinto / S&amp;P Global (2024)</description>
+      <Point>
+        <coordinates>-8.9,8.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="boke-bauxite">
+      <name>Boké Bauxite Mining Corridor</name>
+      <description>World premier seaborne bauxite export hub along the Rio Nuñez corridor. | Commodity: High-Grade Metallurgical Bauxite (Al2O3 &gt;45%) | Capacity: ~100 million tonnes bauxite/year | Seaborne Bauxite Chokepoint: ~70% of global seaborne bauxite trade | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-14.29,10.93,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="weipa-bauxite">
+      <name>Weipa Bauxite Operations</name>
+      <description>Massive shallow lateritic bauxite deposit on the western Cape York Peninsula in Queensland. | Commodity: Pisolitic Bauxite | Capacity: ~35 million tonnes bauxite/year | Australian Export Lead: Largest bauxite mining complex in Australia | Status: operational | Source: Geoscience Australia / USGS (2024)</description>
+      <Point>
+        <coordinates>141.87,-12.63,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="muruntau-gold">
+      <name>Muruntau Gold Mining Complex</name>
+      <description>Massive open-pit quartz-vein gold deposit in the Kyzylkum Desert. | Commodity: Refined Gold Bullion (999.9), Silver, Uranium byproduct | Capacity: ~3.1 million ounces gold/year | World Premier Gold Mine: Single most productive gold mine on Earth | Status: operational | Source: Navoi Mining &amp; Metallurgical Company / USGS (2024)</description>
+      <Point>
+        <coordinates>64.57,41.49,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="carlin-trend">
+      <name>Carlin Trend &amp; Nevada Gold Mines Hub</name>
+      <description>World-famous sediment-hosted disseminated gold belt in northeastern Nevada. | Commodity: Gold Doré, Refined Gold, Silver | Capacity: ~3.3 million ounces gold/year | US Precious Metals Core: ~75% of total US gold output | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-116.3,40.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="fresnillo-silver">
+      <name>Fresnillo &amp; Saucito Silver District</name>
+      <description>Historic epithermal vein silver-gold-lead-zinc district in Zacatecas. | Commodity: Silver Doré, Lead/Zinc concentrates, Gold | Capacity: ~55 million ounces silver/year | World Silver Benchmark: Largest primary silver mining complex globally | Status: operational | Source: The Silver Institute / USGS (2024)</description>
+      <Point>
+        <coordinates>-102.87,23.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="penasquito">
+      <name>Peñasquito Polymetallic Complex</name>
+      <description>Massive open-pit diatreme breccia pipe polymetallic deposit in Zacatecas. | Commodity: Silver, Gold, Zinc Concentrate, Lead Concentrate | Capacity: ~30 million ounces silver/year | Polymetallic Scale: Largest open-pit silver mine in Mexico | Status: operational | Source: Newmont Corporation / USGS (2024)</description>
+      <Point>
+        <coordinates>-101.5,24.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bushveld-pgm">
+      <name>Bushveld PGM Complex (Merensky &amp; UG2)</name>
+      <description>Vast layered igneous intrusion hosting the world&apos;s richest platinum, palladium, rhodium, and chromite reefs. | Commodity: Platinum, Palladium, Rhodium, Iridium, Ruthenium, Chrome | Capacity: ~4.2 million oz PGMs/year combined | Global Platinum Monopoly: &gt;70% of world mined platinum supply | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>27.24,-25.67,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="great-dyke-pgm">
+      <name>Great Dyke PGM &amp; Chrome Complex</name>
+      <description>550km linear geological intrusion running north-south through Zimbabwe. | Commodity: Platinum, Palladium, Rhodium, Chrome, Nickel | Capacity: ~500,000 oz PGMs/year | Reserve Scale: World second largest PGM resource base | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>30.4,-18.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kalahari-manganese">
+      <name>Kalahari Manganese Field</name>
+      <description>World dominant sedimentary manganese basin in the Northern Cape. | Commodity: High-Grade Manganese Ore (Mamatwan &amp; Wessels types) | Capacity: ~7.5 million tonnes manganese ore/year | Global Reserve Anchor: &gt;70% of world identified manganese reserves | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>22.95,-27.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="moanda-manganese">
+      <name>Moanda Manganese Mining Complex</name>
+      <description>Massive supergene lateritic manganese plateau in Haut-Ogooué Province. | Commodity: High-Grade Manganese Ore &amp; Silicomanganese | Capacity: ~7.0 million tonnes manganese ore/year | High-Grade Lead: ~20% of global high-grade manganese supply | Status: operational | Source: Eramet / USGS (2024)</description>
+      <Point>
+        <coordinates>13.2,-1.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bushveld-chromite">
+      <name>Bushveld Complex Chromite Seams</name>
+      <description>Massive stratiform chromitite layers (LG6 and MG1 seams) within the Bushveld Complex. | Commodity: Chromite Ore, Ferrochrome | Capacity: ~18 million tonnes chromite ore/year | Global Chrome Hegemony: ~50% of global chromite extraction | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>27.4,-25.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sukinda-chromite">
+      <name>Sukinda Valley Chromite District</name>
+      <description>Ultra-rich chromite valley in Jajpur district of Odisha State. | Commodity: Metallurgical-Grade Chromite Ore, Friable Chrome Fines | Capacity: ~4.5 million tonnes chromite ore/year | Indian Strategic Reserve: &gt;90% of India chromite reserves | Status: operational | Source: Indian Bureau of Mines (IBM) / USGS (2024)</description>
+      <Point>
+        <coordinates>85.83,20.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="voskhod-chrome">
+      <name>Kempirsai &amp; Voskhod Chrome Basin</name>
+      <description>Massive podiform chromite deposits in Aktobe Region. | Commodity: High-Grade Chromite Ore, Ferrochrome | Capacity: ~6.0 million tonnes ore/year | High-Grade Reserves: Largest high-grade podiform chrome reserves in the world | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>58.33,50.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="nanling-tungsten">
+      <name>Nanling Tungsten Belt (Jiangxi &amp; Hunan)</name>
+      <description>World premier tungsten province, centered on Shizhuyuan, Dajishan, and Piaotang deposits. | Commodity: Wolframite, Scheelite, Ammonium Paratungstate (APT), Tungsten Carbide Powder | Capacity: ~65,000 tonnes tungsten content/year | Global Monopoly: &gt;80% of world mined tungsten supply | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>114.2,25.6,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sangdong-tungsten">
+      <name>Sangdong Tungsten Mine</name>
+      <description>Historic high-grade scheelite skarn deposit in Gangwon Province. | Commodity: High-Grade Scheelite Concentrate, Ammonium Paratungstate (APT) | Capacity: ~2,500 tonnes tungsten content/year | Western Supply Alternative: Largest non-China tungsten mine commissioned in decades | Status: operational | Source: Almonty Industries / KfW IPEX-Bank / USGS (2024)</description>
+      <Point>
+        <coordinates>128.83,37.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bangka-tin">
+      <name>Bangka-Belitung Tin Province</name>
+      <description>World largest placer and offshore tin dredging province. | Commodity: Refined Tin Ingots (99.99% Sn), Monazite (Rare Earths) | Capacity: ~70,000 tonnes refined tin/year | Global Electronics Solder: &gt;30% of world seaborne refined tin trade | Status: operational | Source: International Tin Association (ITA) / USGS (2024)</description>
+      <Point>
+        <coordinates>106.1,-2.13,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gejiu-tin">
+      <name>Gejiu Tin District (&apos;Tin Capital of the World&apos;)</name>
+      <description>Ancient polymetallic cassiterite skarn district operating continuously in southern Yunnan. | Commodity: Refined Tin, Tin Chemicals, Solder Alloys | Capacity: ~80,000 tonnes refined tin/year | World Tin Leader: Yunnan Tin produces ~20% of global refined tin | Status: operational | Source: International Tin Association (ITA) / USGS (2024)</description>
+      <Point>
+        <coordinates>103.15,23.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="san-rafael-tin">
+      <name>San Rafael Tin Mine</name>
+      <description>High-altitude (4,500m) hydrothermal vein tin mine in Puno Region. | Commodity: Tin Concentrate, Refined Tin (Pisco Smelter) | Capacity: ~28,000 tonnes tin/year | Americas Lead: Largest tin producer in the Americas | Status: operational | Source: Minsur S.A. / USGS (2024)</description>
+      <Point>
+        <coordinates>-70.32,-14.23,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="rubaya-tantalum">
+      <name>Rubaya Coltan Mining Belt</name>
+      <description>World highest-density columbite-tantalite (coltan) mining district in North Kivu. | Commodity: Tantalite (Ta2O5), Columbite (Nb2O5), Cassiterite | Capacity: ~1,000 tonnes tantalum content/year | Global Tantalum Dominance: ~50% of world tantalum ore extraction | Status: operational | Source: U.S. Geological Survey (USGS) / UN Group of Experts (2024)</description>
+      <Point>
+        <coordinates>28.92,-1.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="wodgina-tantalum">
+      <name>Wodgina Pegmatite Tantalite Hub</name>
+      <description>Massive Archaean pegmatite orebody in the Pilbara craton. | Commodity: Tantalite Concentrate (Ta2O5), Spodumene Lithium | Capacity: ~400 tonnes Ta2O5/year | Conflict-Free Anchor: Primary Western source of certified industrial tantalum | Status: operational | Source: Geoscience Australia / USGS (2024)</description>
+      <Point>
+        <coordinates>118.66,-21.18,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="henan-gallium">
+      <name>Henan &amp; Guangxi Alumina Gallium Extraction Hub</name>
+      <description>Bayer-process alumina refinery side-stream gallium recovery plants across Henan, Shanxi, and Guangxi. | Commodity: High-Purity Primary Gallium Metal (99.99% - 99.9999% Ga) | Capacity: ~700 tonnes refined gallium/year | Total Global Chokepoint: &gt;98% of world primary gallium supply | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>112.5,34.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="stade-gallium">
+      <name>Stade &amp; European Gallium Recovery Facility</name>
+      <description>Alumina refinery specialty chemicals and gallium recovery circuit in Lower Saxony. | Commodity: High-Purity Gallium (99.9999% Ga) | Capacity: ~30 tonnes gallium/year target | European Resilience: Core project for EU semiconductor raw material sovereignty | Status: developing | Source: European Commission (2024)</description>
+      <Point>
+        <coordinates>9.48,53.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="huize-germanium">
+      <name>Huize Zinc-Germanium District</name>
+      <description>World highest-grade zinc-lead-germanium polymetallic skarn in northeastern Yunnan. | Commodity: Germanium Dioxide (GeO2), Zone-Refined Germanium Ingot (99.9999% Ge), Zinc | Capacity: ~50 tonnes refined germanium/year | Infrared Chokepoint: ~60% of global refined germanium | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>103.3,26.63,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="trail-germanium">
+      <name>Trail Smelter &amp; Red Dog Germanium Stream</name>
+      <description>Massive integrated zinc-lead smelting and specialty metal refining complex in British Columbia. | Commodity: Refined Germanium Dioxide (GeO2), Refined Zinc, Lead, Indium | Capacity: ~40 tonnes germanium dioxide/year | North American Defense Supplier: Primary domestic source of germanium for US and Canadian defense applications | Status: operational | Source: U.S. Geological Survey (USGS) / Teck Resources (2024)</description>
+      <Point>
+        <coordinates>-117.7,49.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="xikuangshan-antimony">
+      <name>Xikuangshan Antimony District (&apos;World Antimony Capital&apos;)</name>
+      <description>Historic stibnite deposit in Lengshuijiang, Hunan Province, producing antimony continuously for over 125 years. | Commodity: Antimony Ingot (99.85% Sb), Antimony Trioxide (Sb2O3), Sodium Antimonate | Capacity: ~35,000 tonnes refined antimony/year | World Antimony Hegemony: World largest antimony deposit and refining hub | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>111.45,27.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="stibnite-antimony">
+      <name>Stibnite Gold-Antimony Project</name>
+      <description>Historic gold-antimony deposit in central Idaho undergoing federal permitting for reopening. | Commodity: Antimony Trisulfide Concentrate, Gold Doré | Capacity: ~2,000 tonnes antimony/year planned | US Defense Security Project: Sole prospective primary domestic antimony source for the US military | Status: developing | Source: U.S. Department of Defense (DoD) / Perpetua Resources (2024)</description>
+      <Point>
+        <coordinates>-115.33,44.91,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="khouribga-phosphate">
+      <name>OCP Khouribga &amp; Gantour Phosphate Basin</name>
+      <description>Vast sedimentary phosphate deposits in central Morocco, operating the world&apos;s longest mineral slurry pipeline to Jorf Lasfar chemical hub. | Commodity: Phosphate Rock, Phosphoric Acid, Diammonium Phosphate (DAP), Purified Phosphoric Acid for LFP Batteries | Capacity: ~45 million tonnes phosphate rock/year | Global Food Security Bedrock: &gt;70% of world phosphate reserves in Morocco | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-6.91,32.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="boucraa-phosphate">
+      <name>Boucraa Phosphate Mine</name>
+      <description>Open-pit phosphate mine in Western Sahara, linked by a 100km automated conveyor belt to the port of El Aaiún. | Commodity: Phosphate Rock (High Grade) | Capacity: ~3.2 million tonnes phosphate rock/year | Geopolitical Asset: World longest continuous overland conveyor belt (100 km) | Status: operational | Source: OCP Group / USGS (2024)</description>
+      <Point>
+        <coordinates>-12.85,26.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="florida-phosphate">
+      <name>Central Florida Bone Valley Phosphate District</name>
+      <description>Extensive sedimentary phosphate district across Polk, Hillsborough, Hardee, and Manatee counties. | Commodity: Phosphate Rock, Phosphoric Acid, MicroEssentials fertilizer | Capacity: ~18 million tonnes phosphate rock/year | US Agricultural Anchor: Feeds North American agricultural crop production | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-81.9,27.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bayovar-phosphate">
+      <name>Bayóvar Phosphate Mine</name>
+      <description>Massive diatomaceous phosphate rock deposit in the Sechura Desert of Piura Region. | Commodity: Phosphate Rock Concentrate | Capacity: ~4.0 million tonnes phosphate rock/year | South American Pacific Anchor: Largest phosphate deposit on South America&apos;s Pacific coast | Status: operational | Source: The Mosaic Company / USGS (2024)</description>
+      <Point>
+        <coordinates>-80.85,-5.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mianning-ree">
+      <name>Mianning Maoniuping REE Complex</name>
+      <description>Carbonatite-hosted bastnäsite deposit in the Liangshan autonomous prefecture of Sichuan. | Commodity: Light REEs (Bastnäsite concentrate) | Capacity: ~30,000 tonnes REO/year | Sichuan Hub: Second largest light REE mining district in China | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>102.18,28.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="araxa-niobium-ree">
+      <name>Araxá Niobium &amp; Rare Earth Complex</name>
+      <description>Weathered carbonatite complex in Minas Gerais holding the world premier niobium deposit. | Commodity: Ferroniobium, Niobium Oxide, Rare Earth Oxides | Capacity: ~150,000 tonnes ferroniobium/year | Global Monopoly: &gt;75% of global refined niobium supply | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-46.94,-19.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hombre-muerto">
+      <name>Salar del Hombre Muerto Lithium Operations</name>
+      <description>High-altitude lithium brine basin in Catamarca/Salta provinces. | Commodity: Lithium Carbonate &amp; Lithium Hydroxide | Capacity: ~40,000 tonnes LCE/year (expanding to 80k+) | Argentine Anchor: Largest operating lithium brine complex in Argentina | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-67.12,-25.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bikita-lithium">
+      <name>Bikita Lithium Mine</name>
+      <description>Historic pegmatite deposit in Masvingo Province, upgraded with new spodumene and petalite concentrators. | Commodity: Petalite Concentrate, Spodumene Concentrate | Capacity: ~450,000 tonnes concentrate/year | African Production Hub: Key operating lithium mine in Southern Africa | Status: operational | Source: Ministry of Mines (Zimbabwe) / Sinomine (2024)</description>
+      <Point>
+        <coordinates>31.43,-19.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="el-teniente">
+      <name>El Teniente Underground Copper Complex</name>
+      <description>Massive underground block-caving copper porphyry deposit with over 3,000 km of underground tunnels in the Andes. | Commodity: Copper Fire-Refined Anodes and Cathodes, Molybdenum | Capacity: ~460,000 tonnes copper/year | Underground Giant: World largest underground copper mine | Status: operational | Source: Codelco / USGS (2024)</description>
+      <Point>
+        <coordinates>-70.35,-34.09,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cerro-verde">
+      <name>Cerro Verde Copper-Moly Complex</name>
+      <description>Open-pit porphyry copper and molybdenum mining complex in southern Peru. | Commodity: Copper Cathodes (SX/EW), Copper Concentrate, Molybdenum | Capacity: ~450,000 tonnes copper/year | Peruvian Anchor: Largest copper complex in Peru | Status: operational | Source: Ministry of Energy and Mines (Peru) / USGS (2024)</description>
+      <Point>
+        <coordinates>-71.62,-16.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kansanshi-sentinel">
+      <name>Zambian Copperbelt (Kansanshi &amp; Sentinel)</name>
+      <description>Premier copper extraction and smelting province in Solwezi and Kalumbila. | Commodity: Copper Anodes and Cathodes, Gold, Nickel concentrate | Capacity: ~520,000 tonnes copper/year | Copperbelt Anchor: Largest copper extraction complex in Africa | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>26.43,-12.09,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sorowako-nickel">
+      <name>Sorowako Laterite Nickel District</name>
+      <description>Saprolite nickel mine and pyro-metallurgical smelter powered by Larona cascade hydropower. | Commodity: Nickel in Matte (78% Ni content), MHP | Capacity: ~75,000 tonnes nickel-in-matte/year | Hydro-Powered Nickel: One of the lowest carbon-footprint nickel smelters in Asia | Status: operational | Source: International Nickel Study Group (INSG) / USGS (2024)</description>
+      <Point>
+        <coordinates>121.35,-2.54,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="jinchuan-nickel">
+      <name>Jinchuan Nickel-Cobalt-PGM Complex</name>
+      <description>Massive magmatic sulfide deposit and integrated smelting/refining complex in Jinchang, Gansu Province. | Commodity: Class 1 Nickel Cathodes, Cobalt Sulfate, Palladium, Platinum, Copper | Capacity: ~160,000 tonnes refined nickel/year | Chinese Domestic Bedrock: Largest nickel and cobalt producer in China | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>102.19,38.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kursk-magnetic">
+      <name>Kursk Magnetic Anomaly (Mikhailovsky &amp; Stoilensky)</name>
+      <description>Vast banded ferruginous quartzite basin in Kursk and Belgorod oblasts. | Commodity: Iron Ore Pellets, High-Grade Iron Concentrate, HBI (Hot Briquetted Iron) | Capacity: ~80 million tonnes iron ore/year | Reserve Supergiant: World largest single geological iron magnetic anomaly | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>35.48,52.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mesabi-iron">
+      <name>Mesabi Iron Range</name>
+      <description>Historic Precambrian banded taconite iron formation in northeastern Minnesota. | Commodity: Taconite Iron Pellets (Fluxed &amp; Direct Reduction grade) | Capacity: ~40 million tonnes taconite pellets/year | US Steel Foundation: &gt;80% of total US mined iron ore | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-92.8,47.45,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="witwatersrand-gold">
+      <name>Witwatersrand Basin Deep Gold Mines</name>
+      <description>Archaean paleoplacer quartz pebble conglomerate basin in Gauteng/Free State. | Commodity: Refined Gold (Rand Refinery), Uranium, Silver | Capacity: ~2.8 million ounces gold/year combined | Historic Supergiant: &gt;40% of all historical gold ever mined globally | Status: operational | Source: Minerals Council South Africa / USGS (2024)</description>
+      <Point>
+        <coordinates>27.42,-26.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="olimpiada-gold">
+      <name>Olimpiada Gold Complex</name>
+      <description>Massive open-pit refractory gold and stibnite deposit in the Krasnoyarsk region of Siberia. | Commodity: Refined Gold Bullion, Antimony Concentrate, Silver | Capacity: ~1.2 million ounces gold/year | Russian Gold Giant: Largest gold mine in the Russian Federation | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>92.93,59.86,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="antamina-silver-copper">
+      <name>Antamina Poly-metallic Complex</name>
+      <description>Supergiant polymetallic skarn in the Peruvian Andes at 4,300 meters elevation. | Commodity: Silver, Copper Concentrate, Zinc Concentrate, Molybdenum, Lead | Capacity: ~16 million ounces silver, ~460,000 tonnes copper/year | Polymetallic Powerhouse: One of the most valuable multi-metal deposits on Earth | Status: operational | Source: Antamina / USGS (2024)</description>
+      <Point>
+        <coordinates>-77.05,-9.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kghm-lubin">
+      <name>KGHM Polish Copper-Silver Basin</name>
+      <description>Deep underground Kupferschiefer sediment-hosted copper-silver district in Lower Silesia (Lubin, Polkowice-Sieroszowice, Rudna). | Commodity: Refined Silver Bullion (99.99%), Electrolytic Copper Cathodes, Rhenium, Gold | Capacity: ~45 million ounces silver, ~550,000 tonnes copper/year | World Refined Silver Leader: Single largest mined silver producer in the world | Status: operational | Source: The Silver Institute / USGS / KGHM (2024)</description>
+      <Point>
+        <coordinates>16.2,51.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="stillwater-pgm">
+      <name>Stillwater PGM Complex</name>
+      <description>Underground platinum group metal mines (Stillwater &amp; East Boulder) on the J-M Reef. | Commodity: Palladium, Platinum, Rhodium, Nickel, Copper | Capacity: ~450,000 oz palladium &amp; platinum/year | US Domestic Supply: Sole primary PGM mining complex in the United States | Status: operational | Source: U.S. Geological Survey (USGS) (2024)</description>
+      <Point>
+        <coordinates>-109.87,45.38,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="groote-eylandt">
+      <name>Groote Eylandt Manganese Mine (GEMCO)</name>
+      <description>Massive shallow sedimentary open-cut manganese deposit on Groote Eylandt island in the Northern Territory. | Commodity: Premium High-Grade Manganese Lump and Fines | Capacity: ~5.5 million tonnes manganese ore/year | Seaborne Manganese Leader: Largest single high-grade manganese export mine in the world | Status: operational | Source: Geoscience Australia / South32 / USGS (2024)</description>
+      <Point>
+        <coordinates>136.45,-13.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bisie-tin">
+      <name>Bisie Tin Mine (Mpama North &amp; South)</name>
+      <description>Ultra-high-grade underground cassiterite mine in Walikale territory of North Kivu. | Commodity: High-Grade Cassiterite Tin Concentrate (60% Sn) | Capacity: ~20,000 tonnes contained tin/year | Highest Grade on Earth: Ore grade &gt;4.5% Sn (roughly 10x world average) | Status: operational | Source: International Tin Association (ITA) / Alphamin (2024)</description>
+      <Point>
+        <coordinates>27.9,-1.02,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gara-djebilet-iron">
+      <name>Gara Djebilet Iron Ore Mine</name>
+      <description>Vast Ordovician oolitic iron ore deposit in the far south-west near Tindouf, developed by Feraal/Sonarem with Chinese partners. Its high phosphorus content required a dedicated dephosphorisation process, which is why the deposit stood idle for decades after its 1952 discovery. | Commodity: Iron ore | Capacity: 4 Mt/year processing, target 10 Mt/year | Total resource: 3.5 Gt (1.7 Gt exploitable) | Status: operational | Source: APS (2026)</description>
+      <Point>
+        <coordinates>-7.1648,26.8835,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="djebel-onk-phosphate">
+      <name>Djebel Onk Phosphate Complex</name>
+      <description>Cluster of Eocene phosphate deposits operated by SOMIPHOS near the Tunisian border, comprising Djebel Onk Nord, Djebel Onk Sud (Kef Essnoune), Bled El Hadba, Betita and Djemidjema. Mined rock is railed to Annaba for export. | Commodity: Phosphate rock (P2O5) | Capacity: 20 Mt/year rock mass; 2 Mt/year merchant product | Total resources: 2809 Mt (1659 Mt exploitable) | Status: operational | Source: SOMIPHOS (2026)</description>
+      <Point>
+        <coordinates>8,34.6833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bled-el-hadba-phosphate">
+      <name>Bled El Hadba Phosphate Mine</name>
+      <description>Open-pit phosphate development at the southern end of the Djebel Onk basin, the extraction node of the Algerian Integrated Phosphate Project. Ore is beneficiated on site before rail transport north to Oued Kébérit and Annaba. | Commodity: Phosphate rock (P2O5) | Capacity: 5.5 Mt/year extraction; 3.2 Mt/year concentrate | Resources: 1229 Mt (841 Mt exploitable) | Status: under_construction | Source: SONATRACH / SOMIPHOS / Saipem (2026)</description>
+      <Point>
+        <coordinates>8.0167,34.7083,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="oued-keberit-fertilizer">
+      <name>Oued Kébérit Fertilizer &amp; Chemical Complex</name>
+      <description>Fertilizer and chemical complex under construction at Oued Kébérit, converting Bled El Hadba phosphate concentrate into DAP/MAP fertilizers and urea for export through Annaba. | Commodity: Phosphate fertilizers, urea | Capacity: 2.4 Mt/year fertilizer; 570 kt/year urea | Fertilizer capacity: 2.4 Mt/year | Status: under_construction | Source: SONATRACH / Saipem (2026)</description>
+      <Point>
+        <coordinates>8.1064,35.9525,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tala-hamza-zinc">
+      <name>Tala Hamza Zinc-Lead Project</name>
+      <description>Underground zinc-lead project south of Béjaïa held by Western Mediterranean Zinc (BZL). Mining permit granted 2023, land acquired October 2024, site preparation started March 2026, with concentrate to be exported through the neighbouring port of Béjaïa. | Commodity: Zinc, lead | Capacity: 2 Mtpa throughput (study case) | Resource: 53 Mt at 5.3% Zn and 1.3% Pb | Status: under_construction | Source: Terramin Australia (2026)</description>
+      <Point>
+        <coordinates>5.0333,36.6833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tirek-amesmessa-gold-district">
+      <name>Tirek–Amesmessa Gold District</name>
+      <description>Hoggar-shield gold district in the Tamanrasset/Tin Zaouatine area, worked by ENOR with an industrial treatment plant. | Commodity: Gold | Industrial gold treatment: Plant production reported from 2001 | Status: operational | Source: SONAREM / ENOR (2025)</description>
+      <Point>
+        <coordinates>5.53,22.7,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

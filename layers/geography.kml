@@ -1,0 +1,766 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Physical Geography &amp; Geo-Economic Systems</name>
+    <Placemark id="mississippi-system">
+      <name>Mississippi–Missouri River System</name>
+      <description>Primary commercial inland waterway of North America, providing low-cost bulk transport connecting the agricultural Midwest to world markets via the Gulf of Mexico. | Cargo Volume: ~500 million MT/year | Status: operational | Source: US Army Corps of Engineers (USACE) / Bureau of Transportation Statistics (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-93.1,44.95,0 -91.18,43.8,0 -90.66,42.5,0 -90.18,38.63,0 -89.15,36.98,0 -90.05,35.15,0 -90.88,32.35,0 -91.19,30.45,0 -90.07,29.95,0 -89.15,28.93,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="rhine-system">
+      <name>Rhine Commercial Navigation Corridor</name>
+      <description>Europe&apos;s most important industrial waterway, linking Swiss, French, and German manufacturing and chemical hubs directly to the Port of Rotterdam. | Cargo Volume: ~310 million MT/year | Status: operational | Source: Central Commission for the Navigation of the Rhine (CCNR) / Eurostat (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>7.59,47.56,0 7.75,48.57,0 8.35,49.01,0 8.46,49.49,0 8.28,49.99,0 7.6,50.36,0 6.96,50.94,0 6.76,51.44,0 6.25,51.83,0 5.5,51.88,0 4.13,51.95,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="danube-system">
+      <name>Danube Trans-European Waterway</name>
+      <description>Trans-continental river corridor traversing 10 European states, providing landlocked Central European economies with low-cost barge transit to Black Sea export hubs. | Cargo Volume: ~45 million MT/year | Status: operational | Source: Danube Commission (Donaukommission) / European Commission DG MOVE (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>11.87,48.92,0 13.45,48.57,0 14.28,48.3,0 16.37,48.21,0 17.11,48.14,0 17.84,47.74,0 19.04,47.49,0 18.96,46.18,0 19,45.35,0 20.45,44.82,0 21.65,44.7,0 22.53,44.67,0 23.79,43.78,0 25.97,43.85,0 27.97,44.33,0 28.05,45.43,0 28.79,45.34,0 29.66,45.16,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="yangtze-system">
+      <name>Yangtze River (Chang Jiang) Golden Waterway</name>
+      <description>The world&apos;s highest-tonnage commercial inland waterway, serving as the industrial backbone connecting inland China directly to the East China Sea at Shanghai. | Cargo Volume: &gt;3.5 billion MT/year (world&apos;s busiest inland waterway) | Status: operational | Source: Changjiang (Yangtze River) Waterway Bureau / Ministry of Transport of the PRC (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>104.6,28.77,0 105.44,28.89,0 106.55,29.56,0 108.04,30.29,0 110,31.04,0 111.28,30.69,0 112.24,29.98,0 114.27,30.59,0 116,29.71,0 118.38,31.33,0 118.78,32.06,0 119.45,32.2,0 120.55,31.87,0 121.47,31.23,0 121.9,31.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="parana-paraguay-hidrovia">
+      <name>Paraná–Paraguay Hidrovía</name>
+      <description>Trans-national inland navigation spine of South America, providing landlocked Paraguay and Bolivia with low-cost fluvial access to the Atlantic Ocean. | Cargo Volume: ~36 million MT/year in barge traffic; &gt;100 million MT ocean vessels from Rosario | Status: operational | Source: Comité Intergubernamental de la Hidrovía Paraguay-Paraná (CIH) / Bolsa de Comercio de Rosario (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-57.68,-16.07,0 -57.65,-19,0 -57.88,-21.7,0 -57.64,-25.28,0 -58.83,-27.47,0 -59.64,-29.15,0 -60.64,-32.95,0 -58.42,-34.55,0 -56.2,-34.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="amazon-waterway">
+      <name>Amazon River Deepwater Commercial Waterway</name>
+      <description>The world&apos;s largest river by discharge, providing natural deepwater access for ocean-going ships 1,600 km inland to Manaus and river vessels to Iquitos, Peru. | Cargo Volume: ~65 million MT/year | Status: operational | Source: Agência Nacional de Transportes Aquaviários (ANTAQ Brazil) / Port of Manaus (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-73.25,-3.75,0 -70.05,-4.22,0 -64.71,-3.36,0 -60.02,-3.13,0 -58.44,-3.14,0 -54.71,-2.44,0 -51.06,0.03,0 -48.5,-1.45,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="st-lawrence-seaway">
+      <name>St. Lawrence Seaway &amp; Great Lakes System</name>
+      <description>Bi-national commercial navigation system of locks and channels connecting the Atlantic Ocean directly to the Laurentian Great Lakes. | Cargo Volume: ~160 million MT/year across Great Lakes-Seaway system (~38M MT through Montreal-Lake Ontario locks) | Status: operational | Source: Great Lakes St. Lawrence Seaway Development Corporation (GLS) / St. Lawrence Seaway Management Corp (SLSMC) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-64.5,49.5,0 -70,47.5,0 -71.2,46.8,0 -73.55,45.5,0 -75.5,44.8,0 -76.5,44.2,0 -79.25,43.15,0 -83.05,42.33,0 -84.6,45.8,0 -87.62,41.88,0 -92.1,46.78,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="volga-system">
+      <name>Volga–Don Unified Deep Water System</name>
+      <description>The core inland navigation artery of European Russia, connecting the Caspian Sea, Black Sea, Baltic Sea, and White Sea via interconnected rivers, reservoirs, and canals. | Cargo Volume: ~110 million MT/year | Status: operational | Source: Federal Agency for Maritime and River Transport of Russia (Rosmorrechflot) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>31.28,58.52,0 37.62,55.75,0 44,56.33,0 49.12,55.78,0 50.15,53.2,0 46,51.53,0 44.51,48.71,0 41,47.5,0 39.72,47.23,0 48.04,46.35,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="mekong-navigation">
+      <name>Mekong River Commercial Navigation Reach</name>
+      <description>The primary international river navigation corridor of mainland Southeast Asia, providing low-cost transit across six riparian nations. | Cargo Volume: ~25 million MT/year in delta; ~3 million MT in Upper Lancang-Mekong reach | Status: operational | Source: Mekong River Commission (MRC) / Ministry of Public Works and Transport Cambodia (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>100.8,22,0 101.17,21.48,0 100.08,20.27,0 102.14,19.89,0 102.6,17.97,0 104.78,17.4,0 105.8,15.12,0 105.92,13.56,0 104.92,11.56,0 105.15,10.75,0 106.6,9.8,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="congo-river-system">
+      <name>Congo River Trunk Navigation Highway</name>
+      <description>The primary domestic transport artery of Central Africa, providing the sole viable freight transport trunkline across the equatorial Congo basin. | Cargo Volume: ~8 million MT/year | Status: operational | Source: Société Commerciale des Transports et des Ports (SCTP DRC) / World Bank (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>25.2,0.52,0 22.8,1.8,0 20.5,2.1,0 18.26,0.05,0 16.7,-1.2,0 15.3,-4.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="pearl-river-system">
+      <name>Pearl River (Xi Jiang) Commercial Waterway</name>
+      <description>The second-busiest river freight system in China, funneling inland resources and industrial components directly into the manufacturing powerhouse of the Pearl River Delta. | Cargo Volume: ~1.1 billion MT/year | Status: operational | Source: Pearl River Administration of Navigational Affairs / Ministry of Transport PRC (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>108.33,22.82,0 109.6,23.1,0 111.32,23.48,0 112.47,23.05,0 113.26,23.13,0 113.6,22.75,0 114.15,22.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="elbe-waterway">
+      <name>Elbe River Commercial Waterway</name>
+      <description>Historic commercial waterway connecting the Czech industrial interior and eastern Germany directly to the world-class seaport of Hamburg. | Cargo Volume: ~125 million MT/year at Hamburg deepwater; ~12M MT inland waterway reach | Status: operational | Source: Waterways and Shipping Administration (GDWS Germany) / Port of Hamburg (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>14.47,50.35,0 14.05,50.66,0 13.74,51.05,0 12.15,51.87,0 11.63,52.13,0 10.55,53.38,0 9.99,53.55,0 8.7,53.87,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="magdalena-river">
+      <name>Magdalena River Fluvial Artery</name>
+      <description>Colombia&apos;s primary river navigation artery, connecting the economic interior of the Andean highlands to Caribbean seaports. | Cargo Volume: ~4.5 million MT/year | Status: operational | Source: Corporación Autónoma Regional del Río Grande de la Magdalena (CORMAGDALENA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-74.73,5.46,0 -74.4,6.49,0 -73.85,7.07,0 -73.8,8.3,0 -74.75,9.25,0 -74.78,10.96,0 -74.85,11.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="us-midwest-grain-belt">
+      <name>US Corn and Soybean Belt</name>
+      <description>The primary agricultural production powerhouse of North America, producing the majority of US corn and soybean output and driving global grain exports. | Cropland Area: 680,000 km² | Status: operational | Source: USDA National Agricultural Statistics Service (NASS) / Economic Research Service (ERS) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-98,44.5,0 -83.5,41.5,0 -84.5,38.5,0 -96.5,38,0 -99,41,0 -98,44.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="us-central-valley-ag">
+      <name>California Central Valley Irrigated Zone</name>
+      <description>The world&apos;s most productive high-value specialty crop basin, reliant almost entirely on engineered irrigation plumbing from the Sierra Nevada mountains. | Cropland Area: 28,000 km² | Status: operational | Source: California Department of Food and Agriculture (CDFA) / USDA NASS (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-122.5,40.2,0 -121.2,38.8,0 -119.5,36.2,0 -118.8,35,0 -119.5,35.2,0 -121,37,0 -122.2,39,0 -122.5,40.2,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="ukraine-chernozem-belt">
+      <name>Ukrainian Black Soil (Chernozem) Breadbasket</name>
+      <description>One of the world&apos;s premier fertile breadbaskets, endowed with deep chernozem soils that power global exports of wheat, sunflower oil, and corn. | Cropland Area: 320,000 km² | Status: operational | Source: Ministry of Agrarian Policy and Food of Ukraine / FAO / USDA Foreign Agricultural Service (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>24.5,50.5,0 38,50,0 38.5,47.5,0 32,46.5,0 28,48,0 24.5,50.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="russian-black-earth-belt">
+      <name>Russian Black Earth &amp; Kuban Grain Region</name>
+      <description>Russia&apos;s primary agro-industrial engine, spanning the fertile chernozem soils of the Central Black Earth and North Caucasus to dominate global wheat markets. | Cropland Area: 450,000 km² | Status: operational | Source: Ministry of Agriculture of the Russian Federation (Minselkhoz) / Rosstat (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>36,53,0 45,52,0 44,45,0 37.5,45,0 36,48,0 36,53,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="north-china-plain-ag">
+      <name>North China Plain Cropland Basin</name>
+      <description>China&apos;s foremost wheat and corn production basin, supporting hundreds of millions of people under heavy irrigation and water-table constraints. | Cropland Area: 300,000 km² | Status: operational | Source: Ministry of Agriculture and Rural Affairs of the PRC (MARA) / National Bureau of Statistics of China (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>113.5,39.5,0 119.5,37.5,0 120.5,33.5,0 116.5,32.5,0 113,34.5,0 113.5,39.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="indo-gangetic-plain-ag">
+      <name>Indo-Gangetic Plain Rice–Wheat Belt</name>
+      <description>The fertile alluvial plain of South Asia, supporting hundreds of millions of people through intensive rice-wheat rotation systems across India, Pakistan, and Bangladesh. | Cropland Area: 700,000 km² | Status: operational | Source: Ministry of Agriculture &amp; Farmers Welfare of India / Pakistan Bureau of Statistics / FAO (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>71,31.5,0 77,31,0 84,27.5,0 89,26,0 90.5,23.5,0 87.5,22,0 80,25.5,0 73,28.5,0 71,31.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="argentine-pampas-ag">
+      <name>Argentine Humid Pampas</name>
+      <description>The vast, highly fertile temperate grassland of Argentina, providing the agricultural export engine that powers the national economy and global feed markets. | Cropland Area: 320,000 km² | Status: operational | Source: Secretaría de Bioeconomía de la Nación Argentina / Bolsa de Cereales de Buenos Aires (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-64.5,-31,0 -59.5,-31.5,0 -57.5,-34,0 -58,-38.5,0 -63,-38.5,0 -65,-34.5,0 -64.5,-31,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="brazil-cerrado-frontier">
+      <name>Brazilian Cerrado Agricultural Frontier</name>
+      <description>The vast tropical savanna plateau of central Brazil, transformed by agricultural technology into the world&apos;s leading export powerhouse for soybeans and cotton. | Cropland Area: 550,000 km² | Status: operational | Source: Companhia Nacional de Abastecimento (CONAB Brazil) / EMBRAPA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-60,-12,0 -50,-10,0 -44,-10,0 -44,-16,0 -52,-21,0 -57,-18,0 -60,-12,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="nile-delta-valley-ag">
+      <name>Nile Delta &amp; Valley Irrigated Strip</name>
+      <description>The ultra-fertile green ribbon and delta of the Nile River, supporting 105 million people in an otherwise completely hyper-arid desert environment. | Cropland Area: 36,000 km² | Status: operational | Source: Ministry of Agriculture and Land Reclamation of Egypt (MALR) / FAO AQUASTAT (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>29.5,31.4,0 32.5,31.4,0 31.8,30,0 32.8,24,0 32.4,24,0 31,29.8,0 29.5,31.4,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="mekong-delta-ag">
+      <name>Mekong River Delta Rice Basket</name>
+      <description>The sprawling alluvial delta of southern Vietnam, generating over half of national rice output and driving global rice exports. | Cropland Area: 40,000 km² | Status: operational | Source: Ministry of Agriculture and Rural Development of Vietnam (MARD) / General Statistics Office (GSO) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>104.5,10.5,0 106.8,10.8,0 106.8,9.5,0 105,8.6,0 104.5,10.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="european-wheat-belt">
+      <name>European Northern Plain &amp; Paris Basin</name>
+      <description>The highly productive temperate grain belt of Western and Central Europe, producing some of the world&apos;s highest crop yields per hectare. | Cropland Area: 500,000 km² | Status: operational | Source: Eurostat / French Ministry of Agriculture (Agreste) / BMEL Germany (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-0.5,49.5,0 5,50.5,0 14,53.5,0 22,52.5,0 21,50.5,0 11,50.5,0 2.5,47.5,0 -0.5,49.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="java-volcanic-plains">
+      <name>Java Volcanic Agricultural Core</name>
+      <description>The ultra-fertile volcanic plains and terraces of Java, producing over half of Indonesia&apos;s rice crop to feed the nation&apos;s demographic core. | Cropland Area: 45,000 km² | Status: operational | Source: Badan Pusat Statistik (BPS Indonesia) / Ministry of Agriculture Indonesia (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>106,-6,0 114.5,-7.5,0 114.5,-8.5,0 106,-7.5,0 106,-6,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="murray-darling-ag">
+      <name>Murray–Darling Agricultural Basin</name>
+      <description>Australia&apos;s primary agricultural heartland, spanning 1 million km² across four states to produce the majority of national grain, cotton, and fruit exports. | Cropland Area: 90,000 km² | Status: operational | Source: Australian Bureau of Agricultural and Resource Economics and Sciences (ABARES) / MDBA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>141,-28,0 149,-28,0 149.5,-35,0 144,-37,0 139.5,-35.5,0 141,-28,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="canadian-prairies-ag">
+      <name>Canadian Prairie Spring Grain Belt</name>
+      <description>The vast northern grain belt of Canada, producing massive export surpluses of spring wheat, canola, and pulses across Saskatchewan, Alberta, and Manitoba. | Cropland Area: 380,000 km² | Status: operational | Source: Statistics Canada / Agriculture and Agri-Food Canada (AAFC) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-114,54,0 -97,51.5,0 -97,49,0 -113,49,0 -114,54,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="nile-river-basin">
+      <name>Nile Transboundary River Basin</name>
+      <description>The 11-nation river basin of northeastern Africa, defined by intense upstream-downstream hydro-political tension between upstream storage and downstream survival. | Basin Area: 3,170,000 km² | Status: operational | Source: Nile Basin Initiative (NBI) / FAO AQUASTAT / UNEP (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>31,31.5,0 33,30,0 36,24,0 38,15,0 40,10,0 37,5,0 34,-3,0 30,-3,0 28,4,0 24,10,0 28,20,0 31,31.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="tigris-euphrates-basin">
+      <name>Tigris–Euphrates Transboundary Basin</name>
+      <description>The historic cradle of civilization in the Middle East, governed by upstream Turkish dam infrastructure controlling downstream Syrian and Iraqi water security. | Basin Area: 879,790 km² | Status: operational | Source: UN-ESCWA / BGR / FAO AQUASTAT (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>38,39.5,0 43.5,38.5,0 46.5,35.5,0 48.5,31,0 48,29.8,0 44,32,0 38,34,0 36.5,37,0 38,39.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="indus-river-basin">
+      <name>Indus Transboundary River Basin</name>
+      <description>The vital transboundary river basin of South Asia, regulated by the landmark 1960 Indus Waters Treaty between India and Pakistan to sustain 230M+ people. | Basin Area: 1,120,000 km² | Status: operational | Source: Permanent Indus Commission / World Bank / WAPDA Pakistan (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>81,31,0 77,35.5,0 72,37,0 68,34,0 67,27.5,0 68.5,24,0 71.5,24.5,0 76,30,0 81,31,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="mekong-river-basin">
+      <name>Mekong Transboundary River Basin</name>
+      <description>The primary ecological and hydrological lifeline of mainland Southeast Asia, increasingly defined by upstream hydropower cascade operations. | Basin Area: 795,000 km² | Status: operational | Source: Mekong River Commission (MRC) / Stimson Center Mekong Dam Monitor (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>94,33,0 99,28,0 101.5,22,0 104.5,18,0 107.5,14,0 106.8,9.5,0 104.5,10.5,0 102,15,0 98.5,20,0 94,33,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="colorado-river-basin">
+      <name>Colorado River Basin</name>
+      <description>The lifespring of the American Southwest, legally allocated among seven US states, 30 Native American tribes, and Mexico under severe climate and over-allocation stress. | Basin Area: 640,000 km² | Status: operational | Source: U.S. Bureau of Reclamation (USBR) / USGS (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-109,43.5,0 -106,40.5,0 -106.5,35.5,0 -109,31.5,0 -115,31.5,0 -117,34,0 -115.5,38,0 -111,42,0 -109,43.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aral-sea-basin">
+      <name>Aral Sea (Amu Darya &amp; Syr Darya) Basin</name>
+      <description>The vast endorheic basin of Central Asia, shaped by legacy Soviet cotton irrigation diversions and contemporary upstream hydropower development. | Basin Area: 1,540,000 km² | Status: operational | Source: Interstate Commission for Water Coordination (ICWC Central Asia) / World Bank (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>56,45,0 68,46,0 77,42,0 75,37,0 67,36,0 58,37.5,0 56,41,0 56,45,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="guarani-aquifer">
+      <name>Guaraní Transboundary Aquifer System</name>
+      <description>Giant underground sandstone freshwater reservoir spanning four South American nations, supplying municipal drinking water to 30+ million people. | Basin Area: 1,200,000 km² | Status: operational | Source: OAS / GEF / National Water and Sanitation Agency of Brazil (ANA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-56,-18,0 -47,-20,0 -47,-24,0 -51,-31,0 -57,-32,0 -60,-28,0 -56,-18,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="nubian-sandstone-aquifer">
+      <name>Nubian Sandstone Fossil Aquifer System (NSAS)</name>
+      <description>The world&apos;s largest fossil groundwater reservoir, underlying the hyper-arid eastern Sahara to provide life-critical water for Libya and southern Egypt. | Basin Area: 2,200,000 km² | Status: operational | Source: IAEA / UNESCO-IHP / Joint Authority for the Study and Development of the NSAS (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>19,31,0 32,31,0 32,18,0 24,14,0 19,18,0 19,31,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="ogallala-aquifer">
+      <name>Ogallala (High Plains) Aquifer</name>
+      <description>The primary underground water reserve of the US Great Plains, sustaining multi-billion dollar grain and cattle sectors under heavy overdraft depletion. | Basin Area: 450,000 km² | Status: operational | Source: U.S. Geological Survey (USGS) / High Plains Water District (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-104,43.5,0 -98,43,0 -97.5,40,0 -99,32,0 -103,32,0 -104.5,37,0 -104,43.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="jordan-river-basin">
+      <name>Jordan River Basin &amp; Dead Sea System</name>
+      <description>The hyper-stressed river basin of the Levant, where near-total diversion of natural river discharge has prompted reliance on seawater desalination. | Basin Area: 18,300 km² | Status: operational | Source: UN-ESCWA / BGR / EcoPeace Middle East (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>35.5,33.3,0 36.2,32.8,0 36,31.5,0 35.2,31,0 35,32,0 35.5,33.3,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="himalayan-barrier">
+      <name>Himalayan Mountain Barrier &amp; Tibetan Plateau</name>
+      <description>The highest mountain barrier on Earth, presenting a physical divide between the Indian subcontinent and the Tibetan Plateau. | Elevation: 8,848 m | Status: operational | Source: USGS / ICIMOD (International Centre for Integrated Mountain Development) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74,36,0 80,31,0 90,28.5,0 96,29.5,0 94,27,0 88,26.5,0 80,28.5,0 74,33.5,0 74,36,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="andes-mountain-barrier">
+      <name>Andean Mountain Barrier</name>
+      <description>The 7,000-km mountain backbone of South America, imposing heavy transport friction between Pacific coastal states and the Atlantic interior. | Elevation: 6,961 m | Status: operational | Source: USGS / Instituto Geográfico Nacional (IGN Argentina/Chile) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-77,8,0 -76,2,0 -78.5,-4,0 -76,-14,0 -68,-22,0 -69,-33,0 -71.5,-45,0 -73.5,-45,0 -71,-33,0 -70.5,-22,0 -78.5,-14,0 -80.5,-4,0 -78,8,0 -77,8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="alps-mountain-barrier">
+      <name>Alpine Mountain Barrier</name>
+      <description>The central mountain arc of Europe, dividing Northern and Southern European economic systems and requiring deep base tunnels to maintain freight transit. | Elevation: 4,808 m | Status: operational | Source: Alpine Convention (Alpenkonvention) / Eurostat (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>5.5,45,0 7,46.5,0 10,47.5,0 14.5,47.5,0 15.5,46.5,0 13.5,45.8,0 10.5,45.5,0 7.5,44.5,0 5.5,45,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="caucasus-barrier">
+      <name>Greater Caucasus Mountain Barrier</name>
+      <description>The rugged mountain barrier between the Black Sea and Caspian Sea, historically delineating Eastern Europe from the South Caucasus. | Elevation: 5,642 m | Status: operational | Source: USGS / National Statistics Office of Georgia (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>38,44.5,0 43,43.5,0 48,41.5,0 49.5,40.5,0 47.5,40.8,0 42.5,42.5,0 39.5,43.5,0 38,44.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="zagros-mountain-barrier">
+      <name>Zagros Mountain Barrier</name>
+      <description>The parallel folded mountain system of western Iran, forming a physical barrier between the Mesopotamian lowlands and the central Iranian plateau. | Elevation: 4,409 m | Status: operational | Source: Geological Survey of Iran (GSI) / USGS (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>45,37,0 48,34,0 52,30,0 56.5,27.5,0 54.5,26.5,0 50,29.5,0 46.5,33,0 44,36.5,0 45,37,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="hindu-kush-barrier">
+      <name>Hindu Kush Mountain Barrier</name>
+      <description>The rugged mountain spine of Afghanistan and northwestern Pakistan, presenting a massive transport obstacle between Central and South Asia. | Elevation: 7,708 m | Status: operational | Source: USGS / ICIMOD (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>68,36,0 71.5,37,0 74,36.5,0 72,34.5,0 68,34,0 66,35,0 68,36,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="sahara-desert-barrier">
+      <name>Sahara Desert Continental Barrier</name>
+      <description>The vast hyper-arid continental barrier of North Africa, separating Mediterranean economies from Sub-Saharan Africa. | Elevation: 3,415 m | Status: operational | Source: UNEP / USGS / FAO (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-16,28,0 0,32,0 15,32,0 33,28,0 35,22,0 32,15,0 15,15,0 -5,16,0 -16,20,0 -16,28,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="darien-gap-barrier">
+      <name>Darién Gap Jungle &amp; Swamp Barrier</name>
+      <description>The roadless break in the Pan-American Highway along the Panama-Colombia border, consisting of dense rainforest and swamps that sever overland transport between the Americas. | Elevation: 1,875 m | Status: operational | Source: Ministry of Public Works of Panama (MOP) / National Geographic Institute Colombia (IGAC) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-77.8,8.5,0 -77.1,8.8,0 -76.8,7.8,0 -77.5,7.2,0 -78.2,7.8,0 -77.8,8.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="brenner-pass">
+      <name>Brenner Pass Gateway (Passo del Brennero)</name>
+      <description>The lowest natural mountain crossing across the central Alps, serving as the primary freight gateway connecting Germany and Northern Europe to Italy. | Elevation: 1,370 m | Status: operational | Source: ASFINAG Austria / Autostrada del Brennero SpA / BBT SE (2024)</description>
+      <Point>
+        <coordinates>11.51,47,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="khyber-pass">
+      <name>Khyber Pass Gateway</name>
+      <description>The historic narrow mountain defile between Afghanistan and Pakistan, serving for millennia as the primary transit passage between Central Asia and South Asia. | Elevation: 1,070 m | Status: operational | Source: National Highway Authority of Pakistan (NHA) / World Bank (2024)</description>
+      <Point>
+        <coordinates>71.15,34.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dzungarian-gate-alataw">
+      <name>Dzungarian Gate (Alataw Pass) Gateway</name>
+      <description>The strategic lowland mountain gap between China and Kazakhstan, carrying the primary rail freight traffic of the New Eurasian Land Bridge. | Elevation: 450 m | Status: operational | Source: China Railway / Kazakhstan Temir Zholy (KTZ) / Ministry of Transport of Kazakhstan (2024)</description>
+      <Point>
+        <coordinates>82.55,45.22,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="paso-los-libertadores">
+      <name>Paso Los Libertadores (Cristo Redentor)</name>
+      <description>The primary high-altitude road crossing of the southern Andes, connecting the capital and ports of Chile directly to Argentina. | Elevation: 3,200 m | Status: operational | Source: Dirección Nacional de Vialidad (Argentina) / Dirección de Vialidad (MOP Chile) (2024)</description>
+      <Point>
+        <coordinates>-70.08,-32.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="salang-pass-tunnel">
+      <name>Salang Pass &amp; Tunnel</name>
+      <description>The high-altitude pass and tunnel piercing the Hindu Kush mountains, providing the sole vital road link between northern and southern Afghanistan. | Elevation: 3,363 m | Status: operational | Source: Ministry of Public Works of Afghanistan / World Bank (2024)</description>
+      <Point>
+        <coordinates>69.04,35.31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gotthard-corridor">
+      <name>Gotthard Alpine Base Tunnel &amp; Corridor</name>
+      <description>The world&apos;s longest rail tunnel system, piercing the Swiss Alps at base level to provide high-speed, high-tonnage rail freight transit across Europe. | Elevation: 1,150 m | Status: operational | Source: Swiss Federal Office of Transport (FOT / BAV) / AlpTransit Gotthard AG (2024)</description>
+      <Point>
+        <coordinates>8.56,46.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ethiopia-djibouti-corridor">
+      <name>Ethiopia–Djibouti Transit Access Corridor</name>
+      <description>The vital electric railway and highway corridor connecting landlocked Ethiopia directly to the deepwater container ports of Djibouti. | Status: operational | Source: Ethiopian Maritime Authority / Djibouti Ports and Free Zones Authority (DPFZA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>38.76,9.02,0 39.27,8.55,0 40.75,8.9,0 41.86,9.59,0 42.55,11.1,0 43.14,11.59,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="northern-corridor-east-africa">
+      <name>East African Northern Transit Corridor</name>
+      <description>The busiest transport corridor in East and Central Africa, connecting landlocked Uganda, Rwanda, and eastern DRC to the Port of Mombasa. | Status: operational | Source: Northern Corridor Transit and Transport Coordination Authority (NCTTCA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>39.66,-4.05,0 36.82,-1.29,0 35.28,0.52,0 34.28,0.63,0 32.58,0.31,0 30.06,-1.94,0 29.23,-1.68,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="central-corridor-east-africa">
+      <name>East African Central Transit Corridor</name>
+      <description>Tanzania&apos;s primary multimodal transport corridor linking the Port of Dar es Salaam directly to landlocked Burundi, Rwanda, and eastern DRC. | Status: operational | Source: Central Corridor Transit Transport Facilitation Agency (CCTTFA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>39.29,-6.82,0 37.66,-6.82,0 35.74,-6.17,0 32.83,-5.02,0 29.63,-4.88,0 29.36,-3.38,0 30.06,-1.94,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="beira-corridor">
+      <name>Beira Transit Corridor</name>
+      <description>The strategic multimodal transport and pipeline corridor connecting landlocked Zimbabwe, Malawi, and Zambia to the Indian Ocean Port of Beira. | Status: operational | Source: Portos e Caminhos de Ferro de Moçambique (CFM) / Beira Corridor Authority (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>34.84,-19.84,0 33.45,-19.12,0 32.67,-18.97,0 31.05,-17.83,0 29.8,-16.8,0 28.28,-15.42,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="trans-kalahari-walvis-bay">
+      <name>Trans-Kalahari / Walvis Bay Corridor</name>
+      <description>The paved trans-continental highway corridor crossing the Kalahari Desert, providing landlocked Botswana and inland South Africa with a direct route to the Atlantic Port of Walvis Bay. | Status: operational | Source: Walvis Bay Corridor Group (WBCG) / Trans-Kalahari Corridor Secretariat (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>14.5,-22.95,0 17.08,-22.56,0 18.96,-22.44,0 21.5,-22.28,0 25.92,-24.65,0 28.05,-26.2,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="bolivia-pacific-atlantic-access">
+      <name>Bolivian Bi-Oceanic Access Corridors</name>
+      <description>The dual access routes of landlocked Bolivia, balancing treaty-based Pacific port access in Chile with sovereign Atlantic barge navigation on the Paraguay River. | Status: operational | Source: Administración de Servicios Portuarios - Bolivia (ASP-B) / Empresa Portuaria Arica (EPA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-68.15,-16.5,0 -68.9,-17.5,0 -70.32,-18.47,0 -68.15,-16.5,0 -63.18,-17.78,0 -57.65,-19,0 -57.8,-21,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="central-asia-caspian-access">
+      <name>Central Asian Trans-Caspian (Middle Corridor) Route</name>
+      <description>The primary multimodal corridor providing landlocked Central Asian nations with an alternative trade route to Europe via the Caspian Sea and South Caucasus. | Status: operational | Source: TITR Association (Trans-Caspian International Transport Route) / World Bank (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>80.41,44.22,0 76.95,43.25,0 69.25,41.3,0 60,42,0 51.15,43.65,0 49.87,40.4,0 44.8,41.7,0 43.05,41.4,0 41.65,42.15,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="chabahar-afghanistan-corridor">
+      <name>Afghanistan–Chabahar Transit Route</name>
+      <description>The strategic sea-access bypass corridor connecting landlocked Afghanistan directly to the Arabian Sea via Iran&apos;s Port of Chabahar. | Status: operational | Source: Ports and Maritime Organization of Iran (PMO) / Ministry of External Affairs India (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>60.62,25.29,0 60.86,29.49,0 61.86,30.96,0 62.27,32.17,0 64.2,31.6,0 65.7,31.62,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="nepal-kolkata-transit-axis">
+      <name>Nepal–Kolkata Transit Axis</name>
+      <description>The primary treaty-governed trade lifeline of landlocked Nepal, channeling international container imports from the Port of Kolkata to the Kathmandu valley. | Status: operational | Source: Ministry of Industry, Commerce and Supplies of Nepal / Syama Prasad Mookerjee Port Kolkata (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>88.36,22.57,0 87.5,24.5,0 85.5,26,0 84.88,26.98,0 85.32,27.71,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="hexi-gansu-corridor">
+      <name>Hexi (Gansu) Natural Transport Corridor</name>
+      <description>The historic 1,000-km natural passage between the Tibetan Plateau and Gobi Desert, funneling all overland transport between eastern China and Central Asia. | Status: operational | Source: National Development and Reform Commission (NDRC China) / China Railway (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>103.83,36.06,0 102.64,37.93,0 100.45,38.93,0 98.28,39.77,0 94.66,40.14,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="hudson-mohawk-gap">
+      <name>Hudson–Mohawk Gap &amp; Erie Lowland Corridor</name>
+      <description>The only water-level gap through the Appalachian mountain chain, which historically opened the American Midwest to Atlantic trade and built New York City. | Status: operational | Source: New York State Department of Transportation (NYSDOT) / U.S. National Park Service (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-74.01,40.71,0 -73.75,42.65,0 -75.23,43.1,0 -76.15,43.05,0 -77.61,43.16,0 -78.88,42.89,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="rhine-rift-valley">
+      <name>Upper Rhine Rift Valley Corridor</name>
+      <description>The flat tectonic rift valley between the Vosges and Black Forest mountains, forming Western Europe&apos;s densest north-south transport axis. | Status: operational | Source: Federal Ministry for Digital and Transport (BMDV Germany) / Eurostat (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>7.4,47.6,0 8.5,47.6,0 8.6,50,0 7.9,50,0 7.4,47.6,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="iron-gate-gorge">
+      <name>Iron Gate Danube Gorge Corridor</name>
+      <description>The spectacular river canyon cutting through the Carpathian and Balkan mountains, forming the sole navigable water link between Central Europe and the lower Danube. | Status: operational | Source: Danube Commission / Hidroelectrica Romania / EPS Serbia (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>21.65,44.7,0 22.25,44.6,0 22.6,44.65,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="po-valley-corridor">
+      <name>Po Valley (Pianura Padana) Corridor</name>
+      <description>The vast, flat alluvial corridor between the Alps and Apennines, concentrating the majority of Italy&apos;s manufacturing, population, and infrastructure. | Status: operational | Source: Istituto Nazionale di Statistica (ISTAT) / Ministry of Infrastructure and Transport Italy (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>7.5,45,0 10,45.5,0 12.5,45.5,0 12.5,44.5,0 9,44.5,0 7.5,45,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="moravian-gate">
+      <name>Moravian Gate Lowland Corridor</name>
+      <description>The natural lowland depression between the Sudetes and Carpathian mountains, serving as the historical and modern freight gateway between the Baltic and Danube basins. | Status: operational | Source: Ministry of Transport of the Czech Republic (MDCR) / PKP Polish Railways (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>17.5,49.3,0 18.8,49.6,0 18.8,50.1,0 17.5,50.1,0 17.5,49.3,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="corredor-bioceanico-chaco">
+      <name>Gran Chaco Bi-Oceanic Highway Corridor</name>
+      <description>The trans-continental highway corridor crossing the Gran Chaco and Andes, connecting Brazilian and Paraguayan agriculture directly to Pacific ports. | Status: operational | Source: Ministerio de Obras Públicas y Comunicaciones de Paraguay (MOPC) / FONPLATA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-54.62,-20.46,0 -57.88,-21.7,0 -60.61,-22.03,0 -65.3,-24.18,0 -67.02,-23.23,0 -70.4,-23.65,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="sichuan-basin-gateway">
+      <name>Sichuan Basin &amp; Three Gorges Gateway</name>
+      <description>The densely populated red basin of southwest China, enclosed by mountain ranges and linked to coastal markets through the Yangtze River gorges. | Status: operational | Source: Sichuan Provincial Bureau of Statistics / Ministry of Transport PRC (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>103,31.5,0 107,32,0 109,31,0 107,28.5,0 103.5,29,0 103,31.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="bessarabian-galati-gap">
+      <name>Bessarabian Gap &amp; Lower Danube Steppe Corridor</name>
+      <description>The natural lowland steppe corridor between the Carpathian Mountains and Black Sea, serving as the historical and modern gateway between Ukraine, Moldova, and the Balkans. | Status: operational | Source: Ministry of Transport and Infrastructure of Romania / Ukrainian Sea Ports Authority (USPA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>27.5,45.8,0 29.8,46.2,0 30.2,45.3,0 28.8,45.1,0 27.5,45.8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="saint-lawrence-lowlands">
+      <name>Saint Lawrence Lowlands &amp; Great Lakes Trough</name>
+      <description>The flat, fertile lowland corridor of eastern Canada, concentrating the vast majority of the nation&apos;s population, industrial manufacturing, and freight traffic. | Status: operational | Source: Transport Canada / Statistics Canada (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-71.2,46.9,0 -73.5,45.6,0 -75.7,45.4,0 -79.4,43.8,0 -83,42.3,0 -82,42,0 -76.5,44.2,0 -71.2,46.9,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="nwsas-aquifer">
+      <name>North-Western Sahara Aquifer System (SASS)</name>
+      <description>Two stacked fossil aquifers, the Continental Intercalaire and the Complexe Terminal, underlying the northern Sahara across Algeria, Tunisia and Libya. It is the water behind every Saharan oasis, irrigation scheme and oil-field operation in the region, and it is being mined rather than replenished. | Shared extent: ~1.0M km² across 3 states | Status: operational | Source: Sahara and Sahel Observatory (OSS) (2015)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>1.5,33.5,0 8.5,33.5,0 9.5,30.2,0 8.5,27.5,0 4,27.5,0 1,30.5,0 1.5,33.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="trans-saharan-highway">
+      <name>Trans-Saharan Highway Corridor</name>
+      <description>AfDB/NEPAD Trans-African Highway corridor running south from Algiers through Tamanrasset and In Guezzam into Niger and on to Lagos. Its condition and security, not its existence, are what limit trans-Saharan overland trade. | Main axis: ~4,500 km (Algiers–Lagos) | Status: operational | Source: Banque africaine de développement (AfDB) (2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.0588,36.7538,0 3.6833,32.4833,0 5.3167,27.2,0 5.53,22.785,0 5.7667,19.57,0 8,18.7333,0 8.9833,13.8,0 8.5167,12,0 3.3947,6.455,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="western-mining-railway-dza">
+      <name>Western Mining Heavy-Haul Railway</name>
+      <description>Heavy-haul mineral railway from the Gara Djebilet iron deposit north through Tindouf and Béchar toward the western ports, carrying its first ore shipment in February 2026. | Length: 950 km | Status: operational | Source: APS (2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-7.1648,26.8835,0 -8.1333,27.6744,0 -2.2167,31.6167,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="tell-atlas-system">
+      <name>Tell Atlas and Northern Mountain System</name>
+      <description>The Tell Atlas belt running along northern Algeria, enclosing the coastal plains where most of the population and economic activity sit. | Elevation: 2,308 m | Status: operational | Source: Ministère du Tourisme et de l’Artisanat (Algeria) (2025)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-1,35.5,0 8.5,35.5,0 8.5,37.2,0 -1,37.2,0 -1,35.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="saharan-atlas-barrier">
+      <name>Saharan Atlas Barrier</name>
+      <description>The Saharan Atlas, running east–west across Algeria as the structural and climatic threshold onto the Sahara. | Elevation: 2,236 m | Status: operational | Source: ANAM (Agence Nationale des Activités Minières) (2025)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-1,34.5,0 2,34,0 6,33.5,0 9,33.2,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="mitidja-plain">
+      <name>Mitidja Irrigated Plain</name>
+      <description>The Mitidja plain behind Algiers, Algeria’s most intensively irrigated agricultural basin. | Elevation: 100 m | Status: operational | Source: FAO (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>2.3,36.5,0 3.5,36.8,0 3.7,36.3,0 2.4,36.2,0 2.3,36.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="in-guezzam-border-crossing">
+      <name>In Guezzam Border Crossing</name>
+      <description>Principal Algeria–Niger road crossing on the Trans-Saharan Highway. | Status: operational | Source: Ministère de l’Intérieur, des Collectivités Locales et de l’Aménagement du Territoire (Algeria) (2025)</description>
+      <Point>
+        <coordinates>5.77,19.57,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bordj-badji-mokhtar-border-crossing">
+      <name>Bordj Badji Mokhtar Border Crossing</name>
+      <description>Algeria–Mali crossing in the far south, on the western trans-Saharan route. | Status: operational | Source: Ministère de l’Intérieur, des Collectivités Locales et de l’Aménagement du Territoire (Algeria) (2025)</description>
+      <Point>
+        <coordinates>0.95,21.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="debdeb-border-crossing">
+      <name>Debdeb Border Crossing</name>
+      <description>Algeria–Libya crossing serving the eastern Saharan corridor. | Status: operational | Source: Ministère de l’Intérieur, des Collectivités Locales et de l’Aménagement du Territoire (Algeria) (2025)</description>
+      <Point>
+        <coordinates>9.5,30.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="beni-ounif-border-crossing">
+      <name>Beni Ounif Border Crossing</name>
+      <description>Algeria–Morocco crossing at Beni Ounif; the land border has been closed since 1994. | Status: operational | Source: Ministère de l’Intérieur, des Collectivités Locales et de l’Aménagement du Territoire (Algeria) (2025)</description>
+      <Point>
+        <coordinates>-1.25,32.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="taleb-larbi-border-crossing">
+      <name>Taleb Larbi Border Crossing</name>
+      <description>Algeria–Tunisia crossing in the southeast, serving Souf–Nefzaoua traffic. | Status: operational | Source: Ministère de l’Intérieur, des Collectivités Locales et de l’Aménagement du Territoire (Algeria) (2025)</description>
+      <Point>
+        <coordinates>7.8,33.5,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

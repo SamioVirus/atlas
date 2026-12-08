@@ -1,0 +1,1214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Global Aviation &amp; Airspace</name>
+    <Placemark id="ATL">
+      <name>Hartsfield-Jackson Atlanta International Airport</name>
+      <description>World busiest passenger airport continuously since 1998 (except 2020). Primary global fortress hub for Delta Air Lines, connecting over 150 domestic and 75 international destinations. | Commodity: Domestic &amp; Transatlantic Passenger Transit, Belly Cargo | Capacity: 104.7M passengers (2023) / 108.1M passengers (2024) | Passenger Throughput: 108.1M passengers (World #1) | Status: operational | Source: Airports Council International (ACI World) / FAA (2024)</description>
+      <Point>
+        <coordinates>-84.42,33.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DFW">
+      <name>Dallas/Fort Worth International Airport</name>
+      <description>Primary global mega-hub for American Airlines and oneworld alliance, serving as the central transcontinental and Latin American connection point in North America. | Commodity: Domestic, Transpacific, Latin American Passenger Transit | Capacity: 81.8M passengers (2023) / 85.2M passengers (2024) | Passenger Throughput: 85.2M passengers (World #3) | Status: operational | Source: Airports Council International (ACI World) / FAA (2024)</description>
+      <Point>
+        <coordinates>-97.04,32.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ORD">
+      <name>Chicago O&apos;Hare International Airport</name>
+      <description>Major midwestern dual-hub for United Airlines and American Airlines, providing dense intermodal connectivity between North America, Europe, and Asia. | Commodity: Midwest Intercontinental Passenger Hub &amp; Air Freight | Capacity: 73.9M passengers (2023) / 78.4M passengers (2024) | Passenger Throughput: 78.4M passengers (World #9) | Status: operational | Source: Airports Council International (ACI World) / FAA (2024)</description>
+      <Point>
+        <coordinates>-87.9,41.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LAX">
+      <name>Los Angeles International Airport</name>
+      <description>Primary US West Coast intercontinental gateway to the Asia-Pacific region, Australasia, and Latin America. | Commodity: Transpacific &amp; Transcontinental Passenger Gateway &amp; Cargo | Capacity: 75.1M passengers (2023) / 79.5M passengers (2024) | Passenger Throughput: 79.5M passengers (World #8) | Status: operational | Source: Airports Council International (ACI World) / LAWA (2024)</description>
+      <Point>
+        <coordinates>-118.41,33.94,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="JFK">
+      <name>John F. Kennedy International Airport</name>
+      <description>Premier transatlantic passenger gateway in North America, hosting more foreign carrier international services than any other airport in the Western Hemisphere. | Commodity: Transatlantic Premium Passengers, High-Value Freight &amp; Perishables | Capacity: 62.5M passengers (2023) / 65.1M passengers (2024) | International Passenger Volume: 33.8M international passengers | Status: operational | Source: Port Authority of NY &amp; NJ / Bureau of Transportation Statistics (2024)</description>
+      <Point>
+        <coordinates>-73.78,40.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MIA">
+      <name>Miami International Airport</name>
+      <description>Uncontested air bridge between North America and Latin America/Caribbean, handling over 85% of all air imports from the region. | Commodity: Perishables, Pharmaceuticals, High-Tech, LatAm Passengers | Capacity: 52.3M passengers, 2.78M tonnes cargo (2023-2024) | US International Freight: #1 in US for International Freight (2.78M tonnes) | Status: operational | Source: Miami-Dade Aviation Department / FAA (2024)</description>
+      <Point>
+        <coordinates>-80.29,25.79,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ANC">
+      <name>Ted Stevens Anchorage International Airport</name>
+      <description>Vital transpacific air cargo crossroads situated on the Great Circle route. Over 70% of all freighter flights between Asia and North America refuel and transfer cargo here. | Commodity: Transpacific High-Tech Electronics, E-Commerce, Heavy Air Cargo | Capacity: 3.38 million tonnes cargo (2023) / 3.51M tonnes (2024) | Global Cargo Ranking: #3-#4 World Air Cargo Hub (3.51M tonnes) | Status: operational | Source: Airports Council International (ACI World) / Alaska DOT (2024)</description>
+      <Point>
+        <coordinates>-149.99,61.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MEM">
+      <name>Memphis International Airport</name>
+      <description>Primary global air hub for FedEx Express (FedEx SuperHub), sorting and distributing over 4 million packages daily across an integrated international freighter fleet. | Commodity: Global Express Freight, Pharmaceuticals, High-Value Parcels | Capacity: 3.88 million tonnes cargo (2023) / 4.02M tonnes (2024) | Cargo Volume: #2 World Air Cargo Hub (4.02M tonnes) | Status: operational | Source: Airports Council International (ACI World) (2024)</description>
+      <Point>
+        <coordinates>-89.98,35.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SDF">
+      <name>Louisville Muhammad Ali International Airport (Worldport)</name>
+      <description>Global air operations center for United Parcel Service (UPS Worldport), featuring a 5.2-million-square-foot automated sort facility sorting over 400,000 packages per hour. | Commodity: Express Freight, Healthcare Cold-Chain, Automotive Parts | Capacity: 2.73 million tonnes cargo (2023) / 2.85M tonnes (2024) | Cargo Volume: #6 World Air Cargo Hub (2.85M tonnes) | Status: operational | Source: Airports Council International (ACI World) (2024)</description>
+      <Point>
+        <coordinates>-85.74,38.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CVG">
+      <name>Cincinnati/Northern Kentucky International Airport</name>
+      <description>Primary global air hub for Amazon Air and main Americas hub for DHL Express, representing the fastest-growing air cargo node in North America. | Commodity: E-Commerce Logistics, International Express Parcels | Capacity: 1.85 million tonnes cargo (2024) | Cargo Volume: 1.85M tonnes cargo (Fastest growing US cargo hub) | Status: operational | Source: Bureau of Transportation Statistics / FAA (2024)</description>
+      <Point>
+        <coordinates>-84.66,39.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="YYZ">
+      <name>Toronto Pearson International Airport</name>
+      <description>Canada primary international aviation hub and main operations base for Air Canada, connecting North America to Europe, Asia, Latin America, and the Caribbean. | Commodity: Transatlantic &amp; Transcontinental Passenger Transit, Manufactured Goods | Capacity: 44.8M passengers (2023) / 47.2M passengers (2024) | Canadian Traffic Share: #1 Canadian Airport (47.2M passengers) | Status: operational | Source: Greater Toronto Airports Authority (GTAA) / Statistics Canada (2024)</description>
+      <Point>
+        <coordinates>-79.63,43.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="YVR">
+      <name>Vancouver International Airport</name>
+      <description>Canada Pacific gateway connecting Canadian and US traffic to East Asia, Southeast Asia, and Australasia. | Commodity: Transpacific Passengers, Perishable Seafood, High-Value Exports | Capacity: 24.9M passengers (2023) / 26.5M passengers (2024) | Pacific Gateway Volume: 26.5M passengers (Top Canadian Pacific Hub) | Status: operational | Source: Vancouver Airport Authority / Statistics Canada (2024)</description>
+      <Point>
+        <coordinates>-123.18,49.19,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PTY">
+      <name>Tocumen International Airport (Panama City)</name>
+      <description>&quot;Hub of the Americas&quot;: the most connected narrowbody transfer hub in the Western Hemisphere, utilizing Panama&apos;s isthmus geometry to link North, Central, and South America. | Commodity: Sixth-Freedom Inter-American Passenger &amp; Cargo Transit | Capacity: 17.8M passengers (2023) / 19.2M passengers (2024) | Transfer Share: &gt;70% International Transfer Passengers (85+ cities) | Status: operational | Source: Tocumen S.A. / IATA (2024)</description>
+      <Point>
+        <coordinates>-79.38,9.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BOG">
+      <name>El Dorado International Airport (Bogotá)</name>
+      <description>Busiest air cargo airport in Latin America and #2 for passengers, serving as the northern South American mega-hub for Avianca. | Commodity: Perishable Cut Flowers, Pharmaceuticals, Andean Passenger Transit | Capacity: 39.5M passengers, 760,000 tonnes cargo (2023-2024) | Latin American Cargo Ranking: #1 Cargo Hub in Latin America (760k tonnes) | Status: operational | Source: Aerocivil Colombia / ACI-LAC (2024)</description>
+      <Point>
+        <coordinates>-74.15,4.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="GRU">
+      <name>São Paulo/Guarulhos International Airport</name>
+      <description>Premier intercontinental aviation gateway to South America, serving Brazil&apos;s industrial and financial powerhouse of Greater São Paulo. | Commodity: International Passenger Transit, Automotive Parts, High-Tech Cargo | Capacity: 41.3M passengers (2023) / 43.1M passengers (2024) | South American Passenger Volume: #1 South American Passenger Hub (43.1M passengers) | Status: operational | Source: Agência Nacional de Aviação Civil (ANAC) / GRU Airport (2024)</description>
+      <Point>
+        <coordinates>-46.47,-23.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MEX">
+      <name>Mexico City International Airport (Benito Juárez)</name>
+      <description>Primary aviation hub of Mexico and primary base for SkyTeam carrier Aeroméxico, operating at dual-runway capacity saturation in a high-altitude mountain basin. | Commodity: Domestic &amp; International Passenger Transit, Belly Cargo | Capacity: 48.4M passengers (2023) / ~46M passengers (2024 capped) | Passenger Volume: 46.0M passengers (Slot constrained) | Status: operational | Source: Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) / AICM (2024)</description>
+      <Point>
+        <coordinates>-99.07,19.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="NLU">
+      <name>Felipe Ángeles International Airport (AIFA)</name>
+      <description>Greenfield military-civilian airport inaugurated in 2022 to absorb all dedicated international air freight freighters relocated from saturated AICM. | Commodity: Automotive Freight, Electronics, International E-Commerce | Capacity: 380,000 tonnes cargo, 4.5M passengers (2024) | Cargo Growth: 380k tonnes cargo (Dedicated Central Mexico Cargo Hub) | Status: operational | Source: Agencia Federal de Aviación Civil (AFAC) Mexico (2024)</description>
+      <Point>
+        <coordinates>-99.01,19.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LIM">
+      <name>Jorge Chávez International Airport (Lima)</name>
+      <description>Strategic Pacific South American transfer hub situated at sea level, connecting northern and southern Latin American traffic flows. | Commodity: Pacific Rim Passenger Transit, Perishable Agro-Exports, Mining Freight | Capacity: 22.9M passengers (2023) / 24.8M passengers (2024) | Pacific Transit Share: 24.8M passengers (Pacific South American Hub) | Status: operational | Source: Organismo Supervisor de la Inversión en Infraestructura de Transporte (OSITRAN) Perú (2024)</description>
+      <Point>
+        <coordinates>-77.11,-12.02,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SCL">
+      <name>Arturo Merino Benítez International Airport (Santiago)</name>
+      <description>Southern Cone transpacific and intercontinental hub, serving as the global headquarters for LATAM Airlines and main aviation bridge to Oceania and Antarctica. | Commodity: Transpacific &amp; Regional Passengers, Lithium/Mining Air Freight, Salmon Exports | Capacity: 23.3M passengers (2023) / 25.1M passengers (2024) | Oceanic Gateway Volume: 25.1M passengers (South Pacific &amp; Southern Cone Hub) | Status: operational | Source: Junta de Aeronáutica Civil (JAC) Chile (2024)</description>
+      <Point>
+        <coordinates>-70.79,-33.39,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="EZE">
+      <name>Ministro Pistarini International Airport (Ezeiza, Buenos Aires)</name>
+      <description>Primary long-haul international aviation gateway for Argentina and the Southern Cone, connecting Buenos Aires to Europe, North America, and Latin America. | Commodity: Long-Haul International Passengers, Perishable Beef/Wine, Industrial Cargo | Capacity: 10.3M passengers (2023) / 11.5M passengers (2024) | International Gateway Share: &gt;85% Argentina Long-Haul Traffic (11.5M pax) | Status: operational | Source: Administración Nacional de Aviación Civil (ANAC) Argentina (2024)</description>
+      <Point>
+        <coordinates>-58.54,-34.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="VVI">
+      <name>Viru Viru International Airport (Santa Cruz de la Sierra)</name>
+      <description>Primary low-altitude international aviation gateway for landlocked Bolivia, situated in the eastern agricultural and industrial plains. | Commodity: International Air Transit for Landlocked Bolivia, Agro-Industrial Cargo | Capacity: 2.8M passengers (2024) | Landlocked Air Access: Primary Long-Haul Gateway for Bolivia | Status: operational | Source: Dirección General de Aeronáutica Civil (DGAC) Bolivia (2024)</description>
+      <Point>
+        <coordinates>-63.14,-17.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LPB">
+      <name>El Alto International Airport (La Paz)</name>
+      <description>One of the highest international airports on Earth (elevation 4,061m / 13,325ft), serving as the critical sovereign administrative air link for landlocked Bolivia. | Commodity: Sovereign Administrative Passenger Link, High-Value Minerals | Capacity: 1.9M passengers (2024) | Elevation: 4,061m Elevation (Extreme Altitude Lifeline) | Status: operational | Source: DGAC Bolivia / ICAO (2024)</description>
+      <Point>
+        <coordinates>-68.19,-16.51,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ASU">
+      <name>Silvio Pettirossi International Airport (Asunción)</name>
+      <description>Sole primary international aviation gateway for landlocked Paraguay, providing sovereign air connectivity bypassing river and land transport chokepoints. | Commodity: Landlocked Sovereign Air Transit, High-Value Cargo | Capacity: 1.25M passengers (2024) | Sovereign Lifeline: Sole Primary International Hub for Landlocked Paraguay | Status: operational | Source: DINAC Paraguay / ICAO (2024)</description>
+      <Point>
+        <coordinates>-57.52,-25.24,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SJU">
+      <name>Luis Muñoz Marín International Airport (San Juan)</name>
+      <description>Busiest airport in the Caribbean and premier air transport hub for Puerto Rico, serving as the regional connection point for the Eastern Caribbean islands. | Commodity: Caribbean Tourism, Biopharmaceuticals, Island Lifeline Freight | Capacity: 12.2M passengers (2023) / 12.8M passengers (2024) | Caribbean Ranking: #1 Caribbean Passenger Gateway (12.8M passengers) | Status: operational | Source: Puerto Rico Ports Authority / FAA (2024)</description>
+      <Point>
+        <coordinates>-66,18.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HAV">
+      <name>José Martí International Airport (Havana)</name>
+      <description>Primary international aviation gateway for the island nation of Cuba, connecting the country to Latin America, Europe, Russia, and the Caribbean. | Commodity: Tourism Passengers, Remittance Logistics, Island Air Bridge | Capacity: 4.5M passengers (2024) | Sovereign Island Gateway: Primary Aviation Gateway for Island of Cuba | Status: operational | Source: Instituto de Aeronáutica Civil de Cuba (IACC) / ICAO (2024)</description>
+      <Point>
+        <coordinates>-82.41,22.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BGI">
+      <name>Grantley Adams International Airport (Bridgetown, Barbados)</name>
+      <description>Primary easternmost Caribbean aviation hub, serving as the central transfer point for the Lesser Antilles island chain. | Commodity: Transatlantic Tourism, Eastern Caribbean Inter-Island Transit | Capacity: 2.4M passengers (2024) | Regional Hub Role: Lesser Antilles Intercontinental Hub | Status: operational | Source: Barbados Civil Aviation Department / ICAO (2024)</description>
+      <Point>
+        <coordinates>-59.49,13.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LHR">
+      <name>London Heathrow Airport</name>
+      <description>Premier European transatlantic aviation gateway and main base for British Airways, operating at over 98% dual-runway capacity. | Commodity: Transatlantic Premium Business Aviation, Belly Cargo, Pharmaceuticals | Capacity: 79.2M passengers (2023) / 82.2M passengers (2024) | European Ranking: #1 Busiest European Passenger Airport (82.2M) | Status: operational | Source: Airports Council International (ACI Europe) / CAA UK (2024)</description>
+      <Point>
+        <coordinates>-0.46,51.47,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CDG">
+      <name>Paris Charles de Gaulle Airport</name>
+      <description>Largest airport in France and primary global hub for Air France-KLM and FedEx Express European SuperHub, featuring high-speed TGV rail integration. | Commodity: International Passengers, Express Parcel Freight, Luxury Goods | Capacity: 67.4M passengers, 2.1M tonnes cargo (2023-2024) | European Ranking: #2 European Passenger Airport / #2 European Cargo | Status: operational | Source: Groupe ADP / DGAC France (2024)</description>
+      <Point>
+        <coordinates>2.55,49.01,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="FRA">
+      <name>Frankfurt Airport</name>
+      <description>Primary global fortress hub for Lufthansa Group and Star Alliance, and #1 air cargo airport in Europe specializing in high-value industrial machinery and pharmaceuticals. | Commodity: Pharmaceutical Cold-Chain, Industrial Machinery, Automotive Parts, Passengers | Capacity: 59.4M passengers, 1.93M tonnes cargo (2023-2024) | European Cargo Ranking: #1 Busiest European Cargo Airport (1.93M tonnes) | Status: operational | Source: Fraport AG / ADV German Airports Association (2024)</description>
+      <Point>
+        <coordinates>8.57,50.03,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="AMS">
+      <name>Amsterdam Airport Schiphol</name>
+      <description>One of the most densely connected transfer mega-hubs in Europe, serving as the global operational base for KLM and primary European hub for SkyTeam. | Commodity: Intercontinental Passenger Transfer, Perishable Flowers, Pharma | Capacity: 61.9M passengers, 1.38M tonnes cargo (2023-2024) | Connectivity Metric: #3 in Europe for Global Direct Flight Connectivity | Status: operational | Source: Royal Schiphol Group / Statistics Netherlands (CBS) (2024)</description>
+      <Point>
+        <coordinates>4.76,52.31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MAD">
+      <name>Adolfo Suárez Madrid-Barajas Airport</name>
+      <description>Uncontested premier European aviation bridge to Latin America, handling over 25% of all air traffic between Europe and the Latin American continent. | Commodity: Europe-Latin America Passenger Transit, Perishable Agro-Imports, High-Value Cargo | Capacity: 60.2M passengers (2023) / 64.0M passengers (2024) | LatAm Bridge Share: #1 Europe–Latin America Aviation Gateway (&gt;25% share) | Status: operational | Source: Aena / Ministerio de Transportes y Movilidad Sostenible (2024)</description>
+      <Point>
+        <coordinates>-3.57,40.49,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ZRH">
+      <name>Zurich Airport</name>
+      <description>Primary international aviation hub for Switzerland and main operational center for Lufthansa Group carrier Swiss International Air Lines. | Commodity: High-Value Swiss Exports (Gold, Pharma, Precision Tools), Premium Passengers | Capacity: 28.9M passengers (2023) / 31.2M passengers (2024) | Landlocked High-Value Hub: 31.2M passengers (Swiss Sovereign Aviation Anchor) | Status: operational | Source: Flughafen Zürich AG / FOCA Federal Office of Civil Aviation (2024)</description>
+      <Point>
+        <coordinates>8.55,47.46,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="VIE">
+      <name>Vienna International Airport</name>
+      <description>Key Central European transfer gateway connecting Western Europe to Central, Eastern, and Southeastern Europe (CEE/Balkans). | Commodity: CEE Passenger Transit, High-Tech Electronics, Machinery Cargo | Capacity: 29.5M passengers (2023) / 31.7M passengers (2024) | CEE Gateway Role: Premier Western Gateway to Central &amp; Eastern Europe | Status: operational | Source: Flughafen Wien AG / Statistik Austria (2024)</description>
+      <Point>
+        <coordinates>16.57,48.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HEL">
+      <name>Helsinki-Vantaa Airport</name>
+      <description>Strategic Northern European bridge historically linking Europe to East Asia via the shortest Siberian Great Circle route. Heavily restructured following Russian airspace closures in 2022. | Commodity: Northern Europe Transit, High-Tech Scandinavian Freight, Asian Connecting Traffic | Capacity: 15.3M passengers (2023) / 16.8M passengers (2024) | Geopolitical Reorientation: Major Asian Bridge Reoriented Post-Russian Airspace Ban | Status: operational | Source: Finavia Corporation / Traficom (2024)</description>
+      <Point>
+        <coordinates>24.96,60.32,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="KEF">
+      <name>Keflavík International Airport (Reykjavík)</name>
+      <description>Strategic North Atlantic mid-ocean stepping stone and primary aviation hub for Iceland, operating a transatlantic scissor hub connecting North America and Europe. | Commodity: Mid-Atlantic Passenger Transit, Perishable Fresh Fish Exports, Island Cargo | Capacity: 7.8M passengers (2023) / 8.5M passengers (2024) | Transatlantic Transfer Share: &gt;50% Transatlantic Transfer Passengers (Mid-Ocean Scissor Hub) | Status: operational | Source: Isavia / Icelandic Transport Authority (2024)</description>
+      <Point>
+        <coordinates>-22.61,63.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LEJ">
+      <name>Leipzig/Halle Airport</name>
+      <description>Primary European express air freight mega-hub for DHL Express, operating 24/7 unrestricted night-flight freighter operations. | Commodity: Express Parcels, Heavy-Lift Military Cargo, Pharmaceuticals, Automotive Parts | Capacity: 1.4M tonnes cargo (2024) | European Cargo Ranking: #2 European Cargo Hub / DHL Global Air Hub | Status: operational | Source: Mitteldeutsche Flughafen AG / ADV (2024)</description>
+      <Point>
+        <coordinates>12.24,51.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LGG">
+      <name>Liège Airport</name>
+      <description>Europe premier full-freighter &quot;Flexport&quot; dedicated to widebody cargo aircraft, serving as Alibaba Cainiao European e-commerce gateway and global humanitarian hub. | Commodity: Cross-Border E-Commerce, Perishables, Pharmaceuticals, Heavy Machinery | Capacity: 1.12 million tonnes cargo (2024) | Cargo Dedication: #1 Pure Dedicated Freighter Airport in Europe (1.12M tonnes) | Status: operational | Source: Liège Airport S.A. / Service Public de Wallonie (2024)</description>
+      <Point>
+        <coordinates>5.44,50.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="WAW">
+      <name>Warsaw Chopin Airport</name>
+      <description>Primary aviation hub of Poland and main base for Star Alliance carrier LOT Polish Airlines, serving as the leading international gateway in Central-Eastern Europe. | Commodity: CEE Passenger Transit, High-Tech Industrial Components, Belly Freight | Capacity: 18.5M passengers (2023) / 20.1M passengers (2024) | Polish Market Share: #1 Central-Eastern European Hub (20.1M passengers) | Status: operational | Source: Polish Civil Aviation Authority (ULC) / PPL (2024)</description>
+      <Point>
+        <coordinates>20.97,52.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BEG">
+      <name>Belgrade Nikola Tesla Airport</name>
+      <description>Leading non-EU aviation hub in the Western Balkans, operating as a key connecting bridge between Western Europe, Russia, China, and the Mediterranean. | Commodity: Balkan Regional Transit, East-West Intercontinental Passenger Flows | Capacity: 7.9M passengers (2023) / 8.8M passengers (2024) | Balkan Hub Share: #1 Western Balkans Aviation Hub (8.8M passengers) | Status: operational | Source: Civil Aviation Directorate of Republic of Serbia / VINCI Airports (2024)</description>
+      <Point>
+        <coordinates>20.31,44.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="EVN">
+      <name>Zvartnots International Airport (Yerevan)</name>
+      <description>Indispensable primary international aviation lifeline for landlocked Armenia, providing sovereign international access bypassing closed land borders with Azerbaijan and Turkey. | Commodity: Sovereign Landlocked Air Access, Remittances, High-Value Cargo | Capacity: 5.4M passengers (2024) | Sovereign Lifeline: Essential Air Bridge for Blockaded Landlocked State (5.4M pax) | Status: operational | Source: Civil Aviation Committee of Armenia (CAC) / Corporación América (2024)</description>
+      <Point>
+        <coordinates>44.4,40.15,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="GYD">
+      <name>Heydar Aliyev International Airport (Baku)</name>
+      <description>Strategic Caspian aviation crossroads and global heavy-cargo hub hosting Silk Way West Airlines on the Middle Corridor between Europe and Asia. | Commodity: Middle Corridor Air Freight, Oilfield Machinery, Intercontinental Transit | Capacity: 5.7M passengers, 380,000 tonnes cargo (2024) | Caspian Freight Hub: Primary Caspian Air Cargo Hub (Silk Way Global Fleet) | Status: operational | Source: State Civil Aviation Agency of the Republic of Azerbaijan (2024)</description>
+      <Point>
+        <coordinates>50.05,40.47,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ALA">
+      <name>Almaty International Airport</name>
+      <description>Busiest airport in Central Asia and premier commercial air gateway for landlocked Kazakhstan, serving as a primary transit hub between China, Central Asia, and Europe. | Commodity: Eurasian Transit Freight, Mining Logistics, High-Tech Cargo | Capacity: 9.5M passengers (2023) / 10.8M passengers (2024) | Central Asian Volume: #1 Busiest Airport in Central Asia (10.8M passengers) | Status: operational | Source: Civil Aviation Committee of Kazakhstan / TAV Airports (2024)</description>
+      <Point>
+        <coordinates>76.98,43.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="TAS">
+      <name>Tashkent Islam Karimov International Airport</name>
+      <description>Primary international aviation hub for doubly landlocked Uzbekistan, serving as the central passenger and cargo connector for Central Asia. | Commodity: Doubly Landlocked Sovereign Air Access, Textiles, Agricultural Cargo | Capacity: 6.8M passengers (2024) | Doubly Landlocked Lifeline: 6.8M passengers (Primary Hub for Doubly Landlocked State) | Status: operational | Source: Civil Aviation Agency of Uzbekistan (Uzaviatsiya) / Uzbekistan Airports (2024)</description>
+      <Point>
+        <coordinates>69.28,41.26,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="UBN">
+      <name>Chinggis Khaan International Airport (Ulaanbaatar)</name>
+      <description>State-of-the-art greenfield international airport opened in 2021 in the Sergelen valley, serving as the sole modern long-haul lifeline for landlocked Mongolia. | Commodity: Sovereign Landlocked Air Access, Cashmere/Mineral Cargo, Tourism | Capacity: 1.7M passengers (2024) | Sovereign Landlocked Lifeline: Sole All-Weather International Gateway for Mongolia | Status: operational | Source: Civil Aviation Authority of Mongolia (MCAA) / JICA (2024)</description>
+      <Point>
+        <coordinates>106.82,47.65,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DXB">
+      <name>Dubai International Airport</name>
+      <description>World #1 airport for international passenger traffic continuously since 2014; the premier global mega-hub connecting Europe, Asia, Africa, the Americas, and Australasia. | Commodity: Global Sixth-Freedom Passenger Transit, High-Value Cargo, Gold/Electronics | Capacity: 87.0M passengers (2023) / 92.3M passengers (2024) | International Passenger Volume: #1 World International Passengers (92.3M) | Status: operational | Source: Airports Council International (ACI World) / Dubai Airports (2024)</description>
+      <Point>
+        <coordinates>55.36,25.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DOH">
+      <name>Hamad International Airport (Doha)</name>
+      <description>Top-ranked Gulf mega-hub and primary base for oneworld carrier Qatar Airways, connecting Europe, Africa, Asia, and the Americas through state-of-the-art facilities. | Commodity: Global Hub Passenger &amp; Cargo Transit, Pharmaceuticals, Perishables | Capacity: 45.9M passengers, 2.4M tonnes cargo (2023-2024) | Global Hub Ranking: Skytrax World Best Airport 2024 / #3 International Cargo | Status: operational | Source: Qatar Civil Aviation Authority (QCAA) / MATAR (2024)</description>
+      <Point>
+        <coordinates>51.61,25.27,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="IST">
+      <name>Istanbul Airport (İGA)</name>
+      <description>Massive greenfield Eurasian mega-hub opened in 2018 on the Black Sea coast; global headquarters for Turkish Airlines, the airline flying to more countries than any other. | Commodity: Intercontinental Passenger Transit, Air Cargo, Perishables, E-Commerce | Capacity: 76.0M passengers (2023) / 80.1M passengers (2024) | Global Country Connectivity: Hub for Airline Serving Most Countries on Earth (130+ nations) | Status: operational | Source: General Directorate of State Airports Authority (DHMİ) Turkey / Eurocontrol (2024)</description>
+      <Point>
+        <coordinates>28.74,41.26,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="AUH">
+      <name>Zayed International Airport (Abu Dhabi)</name>
+      <description>Flagship international hub for Etihad Airways, anchored by the iconic 742,000 m² Terminal A commissioned in late 2023. | Commodity: Intercontinental Passengers, Luxury Air Cargo, Pharmaceuticals | Capacity: 22.9M passengers (2023) / 28.5M passengers (2024) | Terminal Expansion: 45M Passenger Capacity (New Terminal A) | Status: operational | Source: Abu Dhabi Airports / General Civil Aviation Authority (GCAA) (2024)</description>
+      <Point>
+        <coordinates>54.65,24.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="JED">
+      <name>King Abdulaziz International Airport (Jeddah)</name>
+      <description>Primary aviation gateway to the Islamic Holy Cities of Mecca and Medina and main western hub for Saudia, handling massive Hajj/Umrah pilgrimage surges. | Commodity: Hajj &amp; Umrah Pilgrimage Traffic, Red Sea Commercial Transit | Capacity: 42.7M passengers (2023) / 46.2M passengers (2024) | Pilgrimage Gateway: #1 Airport in Saudi Arabia / Primary Holy Cities Gateway | Status: operational | Source: General Authority of Civil Aviation (GACA) Saudi Arabia (2024)</description>
+      <Point>
+        <coordinates>39.15,21.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="RUH">
+      <name>King Khalid International Airport (Riyadh)</name>
+      <description>Primary capital aviation gateway for the Kingdom of Saudi Arabia and dual hub for Saudia and newly established national carrier Riyadh Air. | Commodity: Capital &amp; Corporate Aviation, Industrial Air Cargo, Transit Passengers | Capacity: 31.5M passengers (2023) / 35.0M passengers (2024) | Capital Gateway Volume: 35.0M passengers (Capital Hub of Saudi Economy) | Status: operational | Source: General Authority of Civil Aviation (GACA) Saudi Arabia (2024)</description>
+      <Point>
+        <coordinates>46.69,24.96,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CAI">
+      <name>Cairo International Airport</name>
+      <description>Busiest airport in Egypt and premier aviation hub in North Africa, connecting the Arab world, Africa, and Europe. | Commodity: Northeast Africa Passenger Transit, Perishable Produce Exports, Air Cargo | Capacity: 26.0M passengers (2023) / 28.5M passengers (2024) | North African Volume: #1 Busiest Airport in North Africa (28.5M passengers) | Status: operational | Source: Egyptian Holding Company for Airports and Air Navigation (EHCAAN) (2024)</description>
+      <Point>
+        <coordinates>31.41,30.12,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CMN">
+      <name>Mohammed V International Airport (Casablanca)</name>
+      <description>Primary international aviation hub of Morocco and main transatlantic/West African connecting bridge for oneworld member Royal Air Maroc. | Commodity: West Africa–Europe Passenger Transit, Aerospace Components, Agro-Exports | Capacity: 9.8M passengers (2023) / 10.6M passengers (2024) | West Africa Connector: Premier Gateway Linking West Africa to Europe &amp; North America | Status: operational | Source: Office National Des Aéroports (ONDA) Morocco (2024)</description>
+      <Point>
+        <coordinates>-7.59,33.37,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ADD">
+      <name>Addis Ababa Bole International Airport</name>
+      <description>The undisputed premier aviation mega-hub of Sub-Saharan Africa and global headquarters for Ethiopian Airlines, connecting 65+ African cities to the rest of the world. | Commodity: Pan-African Sixth-Freedom Passenger Transit, Cut Flowers, Pharmaceuticals, E-Commerce | Capacity: 17.8M passengers (2023) / 19.5M passengers (2024) | Pan-African Hub Dominance: #1 African Connecting Hub (65+ African destinations connected) | Status: operational | Source: Ethiopian Civil Aviation Authority (ECAA) / AFRAA (2024)</description>
+      <Point>
+        <coordinates>38.8,8.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="JNB">
+      <name>O.R. Tambo International Airport (Johannesburg)</name>
+      <description>Primary long-haul commercial and financial aviation hub for Southern Africa, equipped with two parallel CAT II runways capable of handling all widebody aircraft. | Commodity: Southern African Corporate Passengers, Gold/Precious Metals, Automotive Parts, Perishables | Capacity: 20.2M passengers, 380,000 tonnes cargo (2023-2024) | Southern African Volume: #1 Busiest Airport in Southern Africa (21.5M passengers) | Status: operational | Source: Airports Company South Africa (ACSA) / SACAA (2024)</description>
+      <Point>
+        <coordinates>28.25,-26.13,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="NBO">
+      <name>Jomo Kenyatta International Airport (Nairobi)</name>
+      <description>Primary East African commercial aviation crossroad and main hub for SkyTeam carrier Kenya Airways, and leading African horticultural cargo export center. | Commodity: Fresh Cut Flowers, Vegetables, East African Regional Passengers, UN Logistics | Capacity: 8.2M passengers, 360,000 tonnes cargo (2024) | East African Logistics: Premier East African Perishable Export &amp; Transit Gateway | Status: operational | Source: Kenya Airports Authority (KAA) / KCAA (2024)</description>
+      <Point>
+        <coordinates>36.93,-1.32,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="KGL">
+      <name>Kigali International Airport</name>
+      <description>Strategic aviation gateway for landlocked Rwanda and main hub for fast-expanding state carrier RwandAir, connecting the Great Lakes region to Europe, the Gulf, and Africa. | Commodity: Landlocked Sovereign Air Transit, High-Value Minerals (Coltan/Tin), Perishables | Capacity: 1.4M passengers (2024 capped) | Landlocked Hub Strategy: Central African Diplomatic &amp; MICE Aviation Hub | Status: operational | Source: Rwanda Civil Aviation Authority (RCAA) / RAC (2024)</description>
+      <Point>
+        <coordinates>30.14,-1.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="EBB">
+      <name>Entebbe International Airport</name>
+      <description>Sole primary international aviation gateway for landlocked Uganda, situated on the northern shores of Lake Victoria. | Commodity: Fresh Fish (Nile Perch), Fresh Flowers, Coffee, UN Peacekeeping Logistics | Capacity: 2.1M passengers (2024) | UN Peacekeeping Logistics: Primary Air Gateway for Uganda / UN RSCE Peacekeeping Base | Status: operational | Source: Uganda Civil Aviation Authority (UCAA) (2024)</description>
+      <Point>
+        <coordinates>32.44,0.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LOS">
+      <name>Murtala Muhammed International Airport (Lagos)</name>
+      <description>Primary commercial aviation gateway to Nigeria, the largest economy and population center in Sub-Saharan Africa. | Commodity: Commercial Passengers, Energy Sector Equipment, Remittances | Capacity: 7.5M passengers (2024) | West African Economic Gateway: Primary Commercial Aviation Node in West Africa | Status: operational | Source: Federal Airports Authority of Nigeria (FAAN) / NCAA (2024)</description>
+      <Point>
+        <coordinates>3.32,6.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MRU">
+      <name>Sir Seewoosagur Ramgoolam International Airport (Mauritius)</name>
+      <description>Primary international aviation hub for the island nation of Mauritius, serving as an Indian Ocean financial, tourism, and diplomatic gateway. | Commodity: Tourism Passengers, Financial Services Personnel, Textile Exports, Fish | Capacity: 4.1M passengers (2024) | Indian Ocean Hub: Primary Island Gateway for Republic of Mauritius | Status: operational | Source: Department of Civil Aviation Mauritius / AML (2024)</description>
+      <Point>
+        <coordinates>57.68,-20.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DEL">
+      <name>Indira Gandhi International Airport (Delhi)</name>
+      <description>Busiest airport in South Asia and premier mega-hub of India, operating four parallel runways and serving as the global hub for Air India and IndiGo. | Commodity: International &amp; Domestic Passenger Transit, High-Tech Electronics, Pharmaceuticals | Capacity: 72.2M passengers, 1.0M tonnes cargo (2023-2024) | South Asian Ranking: #1 Busiest Airport in South Asia (75M pax / World Top 10) | Status: operational | Source: Airports Authority of India (AAI) / DGCA India (2024)</description>
+      <Point>
+        <coordinates>77.1,28.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BOM">
+      <name>Chhatrapati Shivaji Maharaj International Airport (Mumbai)</name>
+      <description>Financial capital aviation gateway of India, operating the single most densely utilized intersecting runway system in the world. | Commodity: Financial Capital Corporate Travel, Pharmaceuticals, Bullion/Diamonds, Cargo | Capacity: 51.6M passengers, 850,000 tonnes cargo (2023-2024) | Runway Density Metric: World Most Efficient Intersecting Runway Operation (52M pax) | Status: operational | Source: Airports Authority of India (AAI) / Adani Airports (2024)</description>
+      <Point>
+        <coordinates>72.87,19.09,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BLR">
+      <name>Kempegowda International Airport (Bengaluru)</name>
+      <description>Premier aviation gateway to India Silicon Valley (Bengaluru), featuring the award-winning greenfield Terminal 2 in a Garden. | Commodity: Tech Hardware, Biopharmaceuticals, High-Value Aerospace Parts, IT Business Passengers | Capacity: 37.5M passengers, 440,000 tonnes cargo (2024) | Tech Hub Growth: #1 South Indian Aviation Hub (40M+ passengers) | Status: operational | Source: Airports Authority of India (AAI) / BIAL (2024)</description>
+      <Point>
+        <coordinates>77.71,13.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="KTM">
+      <name>Tribhuvan International Airport (Kathmandu)</name>
+      <description>Primary sovereign international aviation lifeline for landlocked Nepal, nestled in a high Himalayan valley (elevation 1,338m). | Commodity: Landlocked Sovereign Air Access, Remittance Labor Flows, Tourism Logistics | Capacity: 7.8M passengers (2024) | Himalayan Sovereign Lifeline: Sole Primary International Hub for Landlocked Nepal | Status: operational | Source: Civil Aviation Authority of Nepal (CAAN) (2024)</description>
+      <Point>
+        <coordinates>85.36,27.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MLE">
+      <name>Velana International Airport (Malé, Maldives)</name>
+      <description>Primary international gateway for the archipelagic island nation of the Maldives, featuring the world largest commercial seaplane operation. | Commodity: Archipelago Tourism Lifeline, Seaplane Transfers, Perishable Food Imports, Tuna Exports | Capacity: 5.2M passengers (2024) | Seaplane Operations: World Largest Commercial Seaplane Base (Dispersed Island Lifeline) | Status: operational | Source: Maldives Civil Aviation Authority (MCAA) / MACL (2024)</description>
+      <Point>
+        <coordinates>73.53,4.19,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HND">
+      <name>Tokyo Haneda Airport</name>
+      <description>Premier domestic and international aviation gateway to Tokyo and Eastern Japan, recognized as one of the most punctual and passenger-dense airports globally. | Commodity: Domestic Trunk Passengers, Premium International Business Travel, Belly Freight | Capacity: 78.7M passengers (2023) / 85.0M passengers (2024) | Global Passenger Ranking: #5 World Busiest Airport (85.0M passengers) | Status: operational | Source: Ministry of Land, Infrastructure, Transport and Tourism (MLIT) Japan / ACI (2024)</description>
+      <Point>
+        <coordinates>139.78,35.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="NRT">
+      <name>Narita International Airport (Tokyo)</name>
+      <description>Premier transpacific international air cargo and long-haul gateway for Greater Tokyo and Eastern Japan. | Commodity: Transpacific Air Cargo, High-Tech Machinery, Automotive Electronics, International Passengers | Capacity: 32.7M passengers, 2.05M tonnes cargo (2024) | Japanese Cargo Share: #1 International Air Cargo Gateway in Japan (2.05M tonnes) | Status: operational | Source: Narita International Airport Corporation (NAA) / MLIT (2024)</description>
+      <Point>
+        <coordinates>140.39,35.76,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ICN">
+      <name>Incheon International Airport (Seoul)</name>
+      <description>Premier East Asian global transfer mega-hub and world powerhouse for high-tech semiconductor air cargo logistics. | Commodity: High-Tech Semiconductors, E-Commerce, Transpacific Transit Passengers | Capacity: 56.1M passengers (2023) / 71.0M passengers (2024) [Phase 4: 106M capacity] | Global Cargo Ranking: #5 World Air Cargo Hub (2.85M tonnes) | Status: operational | Source: Airports Council International (ACI World) / IIAC (2024)</description>
+      <Point>
+        <coordinates>126.44,37.46,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PVG">
+      <name>Shanghai Pudong International Airport</name>
+      <description>Premier international aviation gateway to mainland China and world #3 air cargo hub, situated on the Yangtze River Delta. | Commodity: Semiconductors, Electronics, Industrial Machinery, International Passengers | Capacity: 54.5M passengers, 3.44M tonnes cargo (2023) / 76.8M pax, 3.65M tonnes (2024) | Global Cargo Ranking: #3 World Air Cargo Hub (3.65M tonnes) | Status: operational | Source: Civil Aviation Administration of China (CAAC) / ACI World (2024)</description>
+      <Point>
+        <coordinates>121.81,31.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PEK">
+      <name>Beijing Capital International Airport</name>
+      <description>National flag aviation gateway of the People&apos;s Republic of China and primary global fortress hub for Star Alliance member Air China. | Commodity: Sovereign Diplomatic Travel, International Business Passengers, Belly Cargo | Capacity: 52.9M passengers (2023) / 67.5M passengers (2024) | Flagship Gateway Role: Flagship International Hub of China / Primary Air China Base | Status: operational | Source: Civil Aviation Administration of China (CAAC) / BCIA (2024)</description>
+      <Point>
+        <coordinates>116.59,40.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PKX">
+      <name>Beijing Daxing International Airport</name>
+      <description>State-of-the-art radial &quot;starfish&quot; mega-airport opened in 2019 south of Beijing, serving as the primary hub for China Southern and SkyTeam airlines. | Commodity: Domestic &amp; International Passenger Transit, E-Commerce, High-Tech Cargo | Capacity: 39.4M passengers (2023) / 49.2M passengers (2024) | Mega-Hub Design: World Largest Single-Structure Terminal (700,000 m²) | Status: operational | Source: Civil Aviation Administration of China (CAAC) (2024)</description>
+      <Point>
+        <coordinates>116.41,39.51,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CAN">
+      <name>Guangzhou Baiyun International Airport</name>
+      <description>Primary aviation hub of Southern China and global operational center for China Southern Airlines, and primary Asia-Pacific logistics hub for FedEx Express. | Commodity: Greater Bay Area Industrial Exports, E-Commerce, Southeast Asia Transit | Capacity: 63.2M passengers, 2.03M tonnes cargo (2023) / 76.5M pax (2024) | Chinese Domestic &amp; Regional Dominance: #1 Busiest Passenger Airport in Mainland China (76.5M) | Status: operational | Source: Civil Aviation Administration of China (CAAC) / ACI World (2024)</description>
+      <Point>
+        <coordinates>113.3,23.39,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HKG">
+      <name>Hong Kong International Airport (Chek Lap Kok)</name>
+      <description>The undisputed #1 world air cargo hub continuously since 2010 (except 2020), and premier intercontinental passenger gateway for the Greater Bay Area. | Commodity: High-Tech Electronics, Cross-Border E-Commerce, Perishables, Transit Passengers | Capacity: 4.33M tonnes cargo (World #1), 45.0M passengers (2023) / ~60M (2024) | Global Cargo Ranking: #1 World Air Cargo Hub (4.60M tonnes cargo) | Status: operational | Source: Airports Council International (ACI World) / AAHK (2024)</description>
+      <Point>
+        <coordinates>113.91,22.31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="TPE">
+      <name>Taiwan Taoyuan International Airport (Taipei)</name>
+      <description>World top-10 air cargo powerhouse and global semiconductor supply chain hub, connecting Taiwan&apos;s advanced technology manufacturing to worldwide markets. | Commodity: Advanced TSMC Semiconductor Chips, High-Tech Hardware, Transpacific Passengers | Capacity: 35.3M passengers, 2.11M tonnes cargo (2023) / 42.5M pax, 2.25M tonnes (2024) | Semiconductor Supply Chain: #1 Global Airborne Semiconductor Export Hub (2.25M tonnes) | Status: operational | Source: Civil Aeronautics Administration (CAA) Taiwan / ACI World (2024)</description>
+      <Point>
+        <coordinates>121.23,25.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CGO">
+      <name>Zhengzhou Xinzheng International Airport</name>
+      <description>Global &quot;iPhone Aerotropolis&quot;: central China premier dedicated international air cargo hub built adjacent to Foxconn&apos;s largest smartphone assembly complex. | Commodity: Smartphones (iPhones), High-Tech Consumer Electronics, E-Commerce, Automotive Parts | Capacity: 708,000 tonnes cargo, 25.4M passengers (2023-2024) | Dedicated Tech Logistics: World Primary Smartphone Air Export Hub (Cargolux Silk Road) | Status: operational | Source: Civil Aviation Administration of China (CAAC) / Henan Airport Group (2024)</description>
+      <Point>
+        <coordinates>113.84,34.52,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SIN">
+      <name>Singapore Changi Airport</name>
+      <description>Premier Southeast Asian global aviation crossroads and flagship base for Singapore Airlines; universally ranked among the world top airports for efficiency, connectivity, and amenities. | Commodity: Intercontinental Transit Passengers, High-Tech Semiconductor Cargo, Pharmaceuticals, Perishables | Capacity: 58.9M passengers (2023) / 68.3M passengers (2024) | ASEAN Aviation Hub: #1 ASEAN International Aviation Mega-Hub (68.3M passengers) | Status: operational | Source: Civil Aviation Authority of Singapore (CAAS) / Changi Airport Group (2024)</description>
+      <Point>
+        <coordinates>103.99,1.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BKK">
+      <name>Suvarnabhumi Airport (Bangkok)</name>
+      <description>Primary international aviation hub of mainland Southeast Asia and main operational center for Thai Airways, serving as the central crossroads for regional tourism and transit. | Commodity: International Tourism Passengers, Perishable Tropical Fruits, High-Tech Manufacturing | Capacity: 51.7M passengers (2023) / 62.1M passengers (2024) | Mainland ASEAN Hub: 62.1M passengers (Premier Indochina Crossroads) | Status: operational | Source: Airports of Thailand PCL (AOT) / CAAT (2024)</description>
+      <Point>
+        <coordinates>100.75,13.69,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="KUL">
+      <name>Kuala Lumpur International Airport (KLIA)</name>
+      <description>Dual-hub aviation powerhouse hosting full-service carrier Malaysia Airlines (KLIA Terminal 1) and global low-cost mega-carrier AirAsia (KLIA Terminal 2). | Commodity: Budget &amp; Full-Service Passenger Transit, Halal Food Cargo, Electronics | Capacity: 47.2M passengers (2023) / 53.8M passengers (2024) | Low-Cost Mega-Hub: Global Headquarters &amp; Largest Hub for AirAsia Group (53.8M pax) | Status: operational | Source: Civil Aviation Authority of Malaysia (CAAM) / MAHB (2024)</description>
+      <Point>
+        <coordinates>101.71,2.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CGK">
+      <name>Soekarno-Hatta International Airport (Jakarta)</name>
+      <description>Primary domestic and international aviation fortress for the world largest archipelagic nation (Indonesia), connecting over 17,000 islands to the global grid. | Commodity: Archipelago Domestic Passenger Transit, International Business Travel, Belly Freight | Capacity: 49.1M passengers (2023) / 56.5M passengers (2024) | Archipelago Dominance: #1 Domestic Passenger Gateway in Southeast Asia (56.5M pax) | Status: operational | Source: Directorate General of Civil Aviation (DGCA) Indonesia / Angkasa Pura (2024)</description>
+      <Point>
+        <coordinates>106.65,-6.13,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MNL">
+      <name>Ninoy Aquino International Airport (Manila)</name>
+      <description>Primary international aviation hub for the Philippine archipelago, operating under extreme single-runway congestion. | Commodity: OFW Migrant Worker Travel, Island Tourism, Electronic Components, Remittances | Capacity: 45.3M passengers (2023) / 48.5M passengers (2024) | Archipelago Lifeline: 48.5M passengers (Privatized for $3B Modernization in 2024) | Status: operational | Source: Civil Aviation Authority of the Philippines (CAAP) / MIAA (2024)</description>
+      <Point>
+        <coordinates>121.01,14.51,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SGN">
+      <name>Tan Son Nhat International Airport (Ho Chi Minh City)</name>
+      <description>Busiest airport in Vietnam, serving as the primary commercial and economic aviation engine for Southern Vietnam manufacturing. | Commodity: Electronics Exports, Footwear/Garments, Business Passengers, Domestic Trunk Flows | Capacity: 40.7M passengers (2023) / 42.5M passengers (2024) | Route Density: Anchors World #4 Busiest Domestic Air Route (SGN-HAN: 10M+ seats) | Status: operational | Source: Civil Aviation Authority of Vietnam (CAAV) / ACV (2024)</description>
+      <Point>
+        <coordinates>106.65,10.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HAN">
+      <name>Noi Bai International Airport (Hanoi)</name>
+      <description>Premier air cargo export hub of Northern Vietnam, anchoring global supply chains for Samsung Electronics (producing over 50% of Samsung global smartphones in adjacent provinces). | Commodity: Smartphones (Samsung Global Production), Electronics Components, Diplomatic Travel | Capacity: 29.8M passengers, 760,000 tonnes cargo (2024) | Tech Export Hub: Primary Air Export Hub for Global Samsung Smartphone Production | Status: operational | Source: Civil Aviation Authority of Vietnam (CAAV) / ACV (2024)</description>
+      <Point>
+        <coordinates>105.8,21.22,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="VTE">
+      <name>Wattay International Airport (Vientiane)</name>
+      <description>Primary international aviation gateway for landlocked Laos, providing sovereign air transport complementing the Laos-China Railway. | Commodity: Landlocked Sovereign Air Access, Tourism, Mineral Exports | Capacity: 1.8M passengers (2024) | Landlocked Air Access: Primary Sovereign International Airport for Landlocked Laos | Status: operational | Source: Department of Civil Aviation Laos (DCAL) / ICAO (2024)</description>
+      <Point>
+        <coordinates>102.56,17.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="SYD">
+      <name>Sydney Kingsford Smith Airport</name>
+      <description>Premier international aviation gateway to Australia and global headquarters for Qantas, operating under strict urban slot caps and 23:00-06:00 curfew constraints. | Commodity: Transpacific &amp; Kangaroo Route Passengers, High-Value Cargo, Fresh Produce | Capacity: 38.7M passengers (2023) / 41.5M passengers (2024) | Australian Market Share: #1 Busiest Airport in Australia (&gt;40% International Traffic) | Status: operational | Source: Bureau of Infrastructure and Transport Research Economics (BITRE) Australia (2024)</description>
+      <Point>
+        <coordinates>151.18,-33.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MEL">
+      <name>Melbourne Airport (Tullamarine)</name>
+      <description>Australia premier 24-hour curfew-free commercial aviation hub, anchoring the high-density Melbourne-Sydney air corridor (#2 busiest airline route in the world). | Commodity: 24/7 Air Cargo, Domestic Trunk Passengers, Transpacific &amp; Asian Long-Haul | Capacity: 30.8M passengers, 320,000 tonnes cargo (2023-2024) | Curfew-Free Status: Premier 24/7 Curfew-Free Aviation Hub in Australia (31M pax) | Status: operational | Source: BITRE Australia / Melbourne Airport (2024)</description>
+      <Point>
+        <coordinates>144.84,-37.67,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PER">
+      <name>Perth Airport</name>
+      <description>Western Australia Indian Ocean gateway and pioneering hub for non-stop ultra-long-haul flights linking Australia to London, Paris, and Rome. | Commodity: Mining FIFO Personnel Logistics, Non-Stop Europe Flights, Asian Trade | Capacity: 14.2M passengers (2023) / 15.6M passengers (2024) | Non-Stop Europe Air Bridge: Pioneered Direct Non-Stop Flights Connecting Australia to Europe | Status: operational | Source: BITRE Australia / Perth Airport Pty Ltd (2024)</description>
+      <Point>
+        <coordinates>115.97,-31.94,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="AKL">
+      <name>Auckland Airport</name>
+      <description>Primary international aviation gateway for the island nation of New Zealand and global headquarters for Star Alliance carrier Air New Zealand. | Commodity: Island Sovereign Access, Perishable Agro-Exports, Transpacific Passengers | Capacity: 15.9M passengers (2023) / 18.5M passengers (2024) | New Zealand Traffic Share: &gt;75% of New Zealand International Air Traffic (18.5M pax) | Status: operational | Source: Civil Aviation Authority of New Zealand (CAA NZ) / AIAL (2024)</description>
+      <Point>
+        <coordinates>174.79,-37.01,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HNL">
+      <name>Daniel K. Inouye International Airport (Honolulu)</name>
+      <description>Vital mid-Pacific aviation crossroads, tourism lifeline for the Hawaiian Islands, and headquarters for US Indo-Pacific Command (INDOPACOM) military logistics. | Commodity: Island Passenger Lifeline, Tourism, Military Air Logistics, Perishable Air Cargo | Capacity: 21.2M passengers (2023) / 22.0M passengers (2024) | Mid-Pacific Crossroads: Primary Island Lifeline for Hawaii / Key INDOPACOM Air Base | Status: operational | Source: Hawaii Department of Transportation (HIDOT) / FAA (2024)</description>
+      <Point>
+        <coordinates>-157.92,21.32,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="GUM">
+      <name>Antonio B. Won Pat International Airport (Guam)</name>
+      <description>Westernmost commercial aviation hub of the United States and Micronesian aviation crossroads, hosting United Airlines &quot;Island Hopper&quot; network. | Commodity: Micronesian Island Lifeline, Tourism, US Military Transit Logistics | Capacity: 2.2M passengers (2024) | Micronesian Crossroads: Central Island Hopper Hub for Micronesia / US Western Pacific Outpost | Status: operational | Source: Guam International Airport Authority (GIAA) / FAA (2024)</description>
+      <Point>
+        <coordinates>144.8,13.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="NAN">
+      <name>Nadi International Airport (Fiji)</name>
+      <description>Premier aviation crossroads of the South Pacific and flagship hub for oneworld member Fiji Airways, connecting Pacific island nations to North America and Australasia. | Commodity: South Pacific Island Transit, Tourism, Perishable Fish, Emergency Lifeline Cargo | Capacity: 2.1M passengers (2023) / 2.35M passengers (2024) | South Pacific Hub Role: Premier Regional Connecting Hub for South Pacific Island Nations | Status: operational | Source: Civil Aviation Authority of Fiji (CAAF) / Fiji Airports (2024)</description>
+      <Point>
+        <coordinates>177.44,-17.76,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="PPT">
+      <name>Fa&apos;a&apos;ā International Airport (Papeete, Tahiti)</name>
+      <description>Sole primary international aviation gateway for the 118 dispersed islands of French Polynesia, connecting the South Pacific territory to France, the US, and Asia. | Commodity: Remote Island Sovereign Lifeline, High-Value Black Pearls, Luxury Tourism | Capacity: 1.5M passengers (2024) | Archipelago Sovereignty: Sole Intercontinental Gateway for 118 French Polynesian Islands | Status: operational | Source: Direction de l&apos;Aviation Civile (DAC) Polynésie Française / Egis (2024)</description>
+      <Point>
+        <coordinates>-149.61,-17.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="corridor-nat-ots">
+      <name>North Atlantic Organized Track System (NAT-OTS)</name>
+      <description>The world highest-volume oceanic aviation highway, consisting of daily dynamically calculated flexible airway tracks optimized for the North Atlantic jet stream. | Commodity: Transatlantic Passenger &amp; Belly Cargo Corridor | Capacity: Over 500,000 oceanic flights annually (~1,500 daily) | Corridor Traffic Volume: #1 Highest-Volume Oceanic Airway System on Earth | Status: operational | Source: ICAO North Atlantic Systems Planning Group (NAT SPG) / Eurocontrol / FAA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-73.78,40.64,0 -60,46,0 -40,52,0 -20,54,0 -0.46,51.47,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-nopac">
+      <name>North Pacific Route System &amp; PACOTS</name>
+      <description>Primary transpacific airway system connecting East Asian mega-cities (Tokyo, Seoul, Taipei, Shanghai) to North American West Coast gateways and Alaska air cargo hubs. | Commodity: Transpacific Air Freight, E-Commerce, Commercial Passengers | Capacity: Over 150,000 transpacific flights annually | Strategic Function: Primary Asia–North America Great Circle Air Highway | Status: operational | Source: FAA / Japan Civil Aviation Bureau (JCAB) / ICAO APAC (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>139.78,35.55,0 150,45,0 180,51,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,51,0 -170,53,0 -149.99,61.17,0 -123.18,49.19,0 -118.41,33.94,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="corridor-southern-silk">
+      <name>Southern Eurasia Air Corridor (Silk Airway)</name>
+      <description>The primary operational overflight conduit connecting Europe to South, Southeast, and East Asia, bypassing closed Russian and Ukrainian airspace. | Commodity: Europe–Asia Commercial Passenger Transit &amp; Air Freight | Capacity: Over 1,200 daily intercontinental overflights | Geopolitical Detour Volume: Dominant Europe–Asia Bypass Route Post-Russian Airspace Ban | Status: operational | Source: Eurocontrol / ICAO (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>8.57,50.03,0 28.74,41.26,0 44.4,40.15,0 50.05,40.47,0 69.28,41.26,0 77.1,28.56,0 100.75,13.69,0 113.91,22.31,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-gulf-transit">
+      <name>Middle East Intercontinental Transit Corridor</name>
+      <description>The high-density intercontinental crossroads connecting European and North American traffic to Gulf mega-hubs and onward to Asia and Africa. | Commodity: Sixth-Freedom Long-Haul Passenger &amp; Cargo Flows | Capacity: Over 1,800 daily commercial flights | Intercontinental Funnel: Crossroads linking Europe, Africa, South Asia &amp; Far East | Status: operational | Source: ICAO Middle East Regional Office / IATA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>2.55,49.01,0 23.73,37.94,0 35,31,0 45,27,0 55.36,25.25,0 72.87,19.09,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-kangaroo">
+      <name>Kangaroo Route (Europe–Australasia Trunk)</name>
+      <description>Historic and modern flagship intercontinental aviation spine linking the United Kingdom and Europe to Australia and New Zealand via Asian/Gulf transfer nodes. | Commodity: Long-Haul Premium Passengers &amp; Belly Freight | Capacity: Over 60 daily widebody flights Europe–Australia | Historic &amp; Modern Role: Premier Flagship Intercontinental Travel Corridor (10,000+ miles) | Status: operational | Source: IATA / Airservices Australia / Eurocontrol (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-0.46,51.47,0 55.36,25.25,0 103.99,1.36,0 115.97,-31.94,0 151.18,-33.95,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-mid-atlantic">
+      <name>South Atlantic / Mid-Atlantic Air Corridor (SAM)</name>
+      <description>Major oceanic flight corridor connecting Western Europe (Iberian Peninsula, France, UK) to South American economic hubs (Brazil, Argentina, Chile). | Commodity: Europe–Latin America Passenger Transit, Agro-Imports, High-Value Cargo | Capacity: Over 200 daily transatlantic flights | Oceanic Traffic: Dominant Europe–South America Intercontinental Highway | Status: operational | Source: ICAO SAM / ASECNA / DECEA Brazil (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-3.57,40.49,0 -9.14,38.77,0 -17.47,14.69,0 -23.51,14.93,0 -35,-5,0 -46.47,-23.43,0 -58.54,-34.82,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-polar-arctic">
+      <name>Arctic Polar Aviation Corridors (Cross-Polar Routes)</name>
+      <description>High-latitude polar airways linking North American eastern/midwestern hubs (New York, Chicago, Toronto) directly to Asian capitals over the Arctic basin. | Commodity: Ultra-Long-Haul Transpolar Passengers &amp; High-Priority Cargo | Capacity: Constrained post-2022; historically ~15,000 annual flights | Geopolitical Impact: Polar Routes Curtailed for Western Airlines Post-2022 | Status: curtailed | Source: ICAO / FAA / Nav Canada (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-87.9,41.97,0 -95,60,0 -100,80,0 -180,80,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,80,0 120,80,0 126.44,37.46,0 113.91,22.31,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="corridor-trans-tasman">
+      <name>Trans-Tasman Aviation Corridor</name>
+      <description>High-density international flight corridor crossing the Tasman Sea between Australia East Coast metropolitan hubs (Sydney, Melbourne, Brisbane) and New Zealand. | Commodity: Single Aviation Market Passengers, Trans-Tasman Freight | Capacity: Over 150 daily Trans-Tasman flights | Regional Integration: Dominant South Pacific Economic Air Bridge (7M+ passengers) | Status: operational | Source: Airways New Zealand / Airservices Australia / BITRE (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>151.18,-33.95,0 162,-35.5,0 174.79,-37.01,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-trans-saharan">
+      <name>Trans-Saharan Air Corridor</name>
+      <description>Major north-south aviation spine crossing the Sahara Desert, connecting European hubs directly to West, Central, and Southern Africa. | Commodity: Europe–Sub-Saharan Africa Passenger &amp; Cargo Transit | Capacity: Over 400 daily intercontinental flights | North-South Axis: Primary Aviation Spine Linking Europe to Sub-Saharan Africa | Status: operational | Source: ASECNA / ICAO Western and Central Africa (WACAF) Office (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>2.55,49.01,0 3,36.75,0 8,20,0 3.32,6.58,0 13.23,-8.84,0 28.25,-26.13,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-red-sea-spine">
+      <name>Red Sea Air Corridor</name>
+      <description>Crucial north-south airway corridor tracking the Red Sea between Egypt, Saudi Arabia, and the Horn of Africa, linking Europe and the Levant to East and Southern Africa. | Commodity: Europe/Levant–East Africa Passenger &amp; Cargo Transit | Capacity: Over 500 daily commercial flights | Red Sea Air Traffic: Key North-South Airway Linking Levant to East/Southern Africa | Status: operational | Source: ICAO Middle East / GACA Saudi Arabia / EHCAAN Egypt (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>31.41,30.12,0 34,26,0 38,20,0 38.8,8.98,0 36.93,-1.32,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-latam-pacific">
+      <name>Latin American Pacific Spine</name>
+      <description>Primary western South American aviation corridor running north-south along the Pacific coast and Andean spine, linking Panama and Colombia to Peru and Chile. | Commodity: Inter-American Business Passengers, Perishables, Mining Cargo | Capacity: Over 600 daily regional &amp; intercontinental flights | Pan-American Axis: Primary Western Hemisphere North-South Aviation Spine | Status: operational | Source: ICAO SAM / IATA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-79.38,9.07,0 -74.15,4.7,0 -77.11,-12.02,0 -70.79,-33.39,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-east-asia-trunk">
+      <name>East Asian Coastal Trunk Airway</name>
+      <description>The world most flight-dense regional commercial airway, linking Tokyo, Seoul, Shanghai, Taipei, Hong Kong, Guangzhou, Manila, and Singapore. | Commodity: High-Tech Semiconductor Freight, E-Commerce, Intra-Asian Corporate Travel | Capacity: Over 3,000 daily commercial flights | Regional Flight Density: #1 Most Densely Trafficked Regional Airway Corridor in the World | Status: operational | Source: ICAO Asia and Pacific (APAC) Office / IATA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>139.78,35.55,0 126.44,37.46,0 121.81,31.14,0 121.23,25.08,0 113.91,22.31,0 103.99,1.36,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="airspace-russia-western-ban">
+      <name>Russian Federation Airspace Closure to Western Carriers</name>
+      <description>Prohibition imposed in February 2022 by Rosaviatsiya barring airlines from 36+ nations (EU, UK, US, Canada, Japan, etc.) from overflying Russian airspace, in response to Western sanctions. | Commodity: Sovereign Closed Airspace (36+ Nations Banned) | Capacity: Over 17 million km² sovereign airspace restricted to Western carriers | Route Penalty Mechanism: +2.5 to 4.0 Hours Flight Time on Europe–East Asia Routes | Status: sanctioned | Source: Rosaviatsiya / Eurocontrol / FAA / IATA (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>28,60,0 35,70,0 60,75,0 100,78,0 140,75,0 180,68,0 175,60,0 140,50,0 130,42,0 115,50,0 85,50,0 60,52,0 40,48,0 30,55,0 28,60,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-ukraine-notam">
+      <name>Ukrainian Airspace Total Civil Aviation Closure</name>
+      <description>Complete closure of Ukrainian airspace (Dnipro, Kyiv, Lviv, Odesa, and Simferopol FIRs) to all civilian commercial air traffic by NOTAM since 24 February 2022 due to active military conflict. | Commodity: Active War Zone - Closed Airspace to All Civil Aviation | Capacity: Zero civil movements (100% airspace closure) | NOTAM Closure Status: Complete Airspace Closure Since 24 Feb 2022 (Active Conflict) | Status: disrupted | Source: State Aviation Administration of Ukraine / Eurocontrol / EASA CZIB (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>22.1,48.4,0 24,51.5,0 33,52.4,0 38.5,50,0 40.2,48.5,0 38,46.5,0 35,45,0 33,44.4,0 30,45.3,0 28,46,0 22.1,48.4,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-belarus-prohibition">
+      <name>Belarusian Airspace EU &amp; FAA Overflight Prohibition</name>
+      <description>Prohibition barring EU, UK, US, and allied carriers from entering Belarusian airspace following the forced diversion of Ryanair Flight 4978 in May 2021. | Commodity: Sanctioned Sovereign Airspace (EASA Safety Directive SD-2021-02) | Capacity: Closed to Western commercial air carriers | Regulatory Mechanism: EASA Safety Directive SD-2021-02 Mandatory Airspace Avoidance | Status: sanctioned | Source: European Union Aviation Safety Agency (EASA) / FAA (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>23.5,52,0 23.5,54,0 26,55.8,0 31,55.5,0 32.5,53.5,0 30.5,51.5,0 25,51.8,0 23.5,52,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-iran-advisory">
+      <name>Tehran FIR / Iranian Airspace Security Advisory Zone</name>
+      <description>High-tension airspace zone across the Tehran Flight Information Region (FIR), subject to international civil aviation conflict warnings, temporary closures, and carrier reroutings during geopolitical escalations. | Commodity: High-Alert Security Airspace / Strategic Intercontinental Overflight Zone | Capacity: Heavily curtailed by international Western carriers | Conflict Advisory Status: FAA KICZ / EASA CZIB Conflict Advisory Airspace Zone | Status: curtailed | Source: FAA / EASA / Eurocontrol / CAO.IRI (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>45,38,0 48.5,38.5,0 54,37,0 61,36,0 62,31,0 61,25,0 56.5,26.5,0 50,29.5,0 47.5,33,0 45,38,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-syria-prohibition">
+      <name>Damascus FIR / Syrian Airspace Civil Aviation Prohibition</name>
+      <description>Long-standing international civil aviation prohibition prohibiting commercial overflights across the Damascus FIR due to multi-actor armed conflict and active anti-aircraft missile systems. | Commodity: Active Conflict Zone - Prohibited Airspace (SFAR 114) | Capacity: Prohibited to all Western commercial airlines | Regulatory Prohibition: FAA SFAR 114 Mandatory Airspace Prohibition (All Altitudes) | Status: disrupted | Source: FAA / EASA / Eurocontrol (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>36,35.8,0 38.5,37,0 42,37,0 41.5,34,0 38.8,32.5,0 36,32.5,0 35.8,34,0 36,35.8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-yemen-sanaa-fir">
+      <name>Sana&apos;a FIR / Yemeni Airspace Armed Conflict Restrictions</name>
+      <description>Airspace restriction across the Sana&apos;a FIR and Southern Red Sea / Gulf of Aden corridor due to armed conflict, military strikes, and anti-aircraft weapon deployments. | Commodity: Active Military Conflict Zone - Prohibited Airspace (SFAR 115) | Capacity: Prohibited to commercial scheduled air traffic | Security Prohibition: FAA SFAR 115 Prohibition / Red Sea Regional Conflict Zone | Status: disrupted | Source: FAA / EASA / UK DfT (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>42.5,16.5,0 45,18,0 52,17,0 53,13,0 48,12,0 43.5,12.5,0 42.5,16.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-sudan-khartoum-fir">
+      <name>Khartoum FIR / Sudanese Airspace Conflict Closure</name>
+      <description>Sudanese airspace shutdown triggered by armed conflict between the Sudanese Armed Forces (SAF) and Rapid Support Forces (RSF) in April 2023, closing central African airways. | Commodity: Active Civil War Conflict Zone - Closed Airspace | Capacity: Closed to scheduled international commercial overflights | African Airway Disruption: Severed Major North-South Intercontinental Corridor (+45-90 min detour) | Status: disrupted | Source: Sudan Civil Aviation Authority / ICAO / Eurocontrol / ASECNA (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>22,20,0 36,22,0 38,18,0 34,12,0 32,9.5,0 24,10,0 22,15,0 22,20,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-dprk-avoidance">
+      <name>Pyongyang FIR / North Korea Airspace Avoidance Zone</name>
+      <description>Complete commercial aviation avoidance of the Pyongyang FIR (North Korea) and Sea of Japan / East Sea buffer zones due to unannounced ballistic missile tests. | Commodity: Missile Hazard Exclusion Zone - Prohibited Airspace (SFAR 79) | Capacity: Prohibited to international commercial aviation | Missile Test Hazard: FAA SFAR 79 Total Airspace Prohibition (Unannounced Missile Launches) | Status: sanctioned | Source: FAA / ICAO / Ministry of Land, Infrastructure and Transport (MOLIT) South Korea (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>124,40,0 130.5,42.5,0 132,39,0 128.5,37.5,0 124.5,38,0 124,40,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="project-dwc-expansion">
+      <name>Al Maktoum International Airport (DWC) Expansion</name>
+      <description>$35 billion mega-expansion approved in April 2024 to build the world largest airport at Dubai World Central, designed to completely replace DXB. | Commodity: Future World-Largest Aerotropolis &amp; Mega-Hub | Capacity: 260M passengers, 12M tonnes cargo (Target Capacity) | Target Ultimate Capacity: 260M Passengers / 5 Parallel Runways ($35B Investment) | Status: under_construction | Source: Dubai Media Office / Government of Dubai / DAEP (2024-2026)</description>
+      <Point>
+        <coordinates>55.17,24.89,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-king-salman">
+      <name>King Salman International Airport (Riyadh Mega-Project)</name>
+      <description>Massive 57 km² greenfield aerotropolis in Riyadh designed by Foster + Partners under Saudi Vision 2030 to establish a global mega-hub serving 120M passengers by 2030. | Commodity: Future Global Mega-Hub &amp; Sovereign Transformation Nexus | Capacity: 120M passengers (2030 target) / 185M passengers (2050 target) | Target Capacity (2030): 120M Passengers by 2030 / 6 Runways (PIF Vision 2030) | Status: under_construction | Source: Public Investment Fund (PIF) Saudi Arabia / GACA (2024-2026)</description>
+      <Point>
+        <coordinates>46.73,24.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-western-sydney">
+      <name>Western Sydney International Airport (Nancy-Bird Walton, WSI)</name>
+      <description>Greenfield 24/7 curfew-free international airport opening in late 2026 at Badgerys Creek, lifting Sydney&apos;s structural aviation capacity bottlenecks. | Commodity: 24/7 Curfew-Free Domestic &amp; International Passengers &amp; Freight | Capacity: 10M passengers (2026 opening) / 82M passengers (Ultimate Master Plan) | Commissioning Date: Late 2026 Opening (24/7 Curfew-Free Airport for Sydney) | Status: under_construction | Source: Australian Department of Infrastructure, Transport, Regional Development / WSA Co (2024-2026)</description>
+      <Point>
+        <coordinates>150.7,-33.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-warsaw-cpk">
+      <name>Central Communication Port (CPK / Port Polska)</name>
+      <description>Multimodal mega-hub project in Baranów (Central Poland) integrating a greenfield mega-airport with a nationwide High-Speed Rail (HSR) network. | Commodity: Central European Multimodal Aviation &amp; High-Speed Rail Mega-Hub | Capacity: 34M passengers (Opening Target ~2032) / 65M (Phase 2) | Target Commissioning: 34M Passengers Initial Phase (~2032 Target / NATO Strategic Asset) | Status: planned | Source: Ministry of Infrastructure Poland / CPK Sp. z o.o. (2024-2026)</description>
+      <Point>
+        <coordinates>20.48,52.13,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-long-thanh">
+      <name>Long Thanh International Airport (Ho Chi Minh City Replacement)</name>
+      <description>$16 billion mega-airport under construction in Dong Nai Province to replace saturated Tan Son Nhat as the primary international gateway of Southern Vietnam. | Commodity: Future Southeast Asian Mega-Hub, High-Tech Industrial Logistics | Capacity: 25M passengers (Phase 1, 2026) / 100M passengers (Ultimate Master Plan) | Project Scale: 100M Passenger Ultimate Capacity / $16B Greenfield Mega-Project | Status: under_construction | Source: Civil Aviation Authority of Vietnam (CAAV) / ACV (2024-2026)</description>
+      <Point>
+        <coordinates>107.01,10.77,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-noida-jewar">
+      <name>Noida International Airport (Jewar, DXN)</name>
+      <description>Greenfield multi-runway international mega-airport in Uttar Pradesh under construction by Zurich Airport International to serve the National Capital Region (Delhi NCR). | Commodity: Delhi NCR Dual-Hub Aviation, Air Cargo, Manufacturing Logistics | Capacity: 12M passengers (Phase 1, 2025) / 70M passengers (Ultimate Master Plan) | Initial Opening: 12M Passenger Phase 1 (2025 Opening / Zurich Airport Concession) | Status: under_construction | Source: Directorate General of Civil Aviation (DGCA) India / Noida International Airport (2024-2026)</description>
+      <Point>
+        <coordinates>77.58,28.16,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-navi-mumbai">
+      <name>Navi Mumbai International Airport (NMI / DB Patil)</name>
+      <description>Greenfield dual-runway international airport under construction by Adani Airports to create a twin-airport system for the Mumbai Metropolitan Region. | Commodity: Mumbai Twin-Airport System, Financial Capital Corporate Travel, Air Cargo | Capacity: 20M passengers (Phase 1, 2025) / 60M passengers (Ultimate Phase) | Commissioning Timeline: 20M Passengers Phase 1 (2025 Commissioning / Adani Group) | Status: under_construction | Source: Ministry of Civil Aviation India / Adani Airports (2024-2026)</description>
+      <Point>
+        <coordinates>73.07,18.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-techo-takhmao">
+      <name>Techo Takhmao International Airport (Phnom Penh)</name>
+      <description>Greenfield 4F-class mega-airport designed by Foster + Partners under construction in Kandal Province, 20 km south of Phnom Penh, opening in 2025. | Commodity: Cambodian Flagship Intercontinental Gateway, Garment Exports, Tourism | Capacity: 13M passengers (Phase 1, 2025) / 50M passengers (Ultimate Master Plan) | Target Opening: 2025 Commissioning (4F Greenfield Airport for Cambodia) | Status: under_construction | Source: State Secretariat of Civil Aviation (SSCA) Cambodia / CAIC (2024-2026)</description>
+      <Point>
+        <coordinates>104.91,11.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-bulacan-manila">
+      <name>New Manila International Airport (Bulacan Aerotropolis)</name>
+      <description>$15 billion four-runway mega-aerotropolis under construction by San Miguel Corporation in Bulakan, 35 km north of Manila. | Commodity: Philippine Flagship Aerotropolis, Transpacific Transit, Global E-Commerce | Capacity: 35M passengers (Phase 1) / 100M passengers (Ultimate Master Plan) | Project Scale: 100M Passenger Capacity / 4 Parallel Runways ($15B Concession) | Status: under_construction | Source: Department of Transportation (DOTr) Philippines / San Miguel Corp (2024-2026)</description>
+      <Point>
+        <coordinates>120.89,14.77,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-changi-t5">
+      <name>Singapore Changi Airport Terminal 5 (Changi East)</name>
+      <description>Massive 1,080-hectare Changi East expansion adding 50 million passenger capacity to Singapore Changi Airport, designed by KPF and Heatherwick Studio. | Commodity: Next-Generation Global Aviation Megahub | Capacity: 50M additional passengers (Total Changi Capacity: 140M passengers) | Capacity Expansion: +50M Passenger Mega-Terminal (Total 140M Capacity by mid-2030s) | Status: under_construction | Source: Civil Aviation Authority of Singapore (CAAS) / Ministry of Transport (2024-2026)</description>
+      <Point>
+        <coordinates>104.02,1.37,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-bugesera">
+      <name>Bugesera International Airport (Rwanda)</name>
+      <description>$1.3 billion greenfield airport in Bugesera District, backed by a 60% equity investment from Qatar Airways Group to serve as a premier East African hub. | Commodity: East African Intercontinental Hub, Sovereign Landlocked Air Bridge | Capacity: 8.2M passengers (Phase 1, ~2027) / 14M passengers (Phase 2) | Sovereign Hub Scale: 8.2M Passenger Capacity (Qatar Airways $1.3B Strategic Investment) | Status: under_construction | Source: Rwanda Ministry of Infrastructure (MININFRA) / Qatar Airways (2024-2026)</description>
+      <Point>
+        <coordinates>30.18,-2.18,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-bishoftu-ethiopia">
+      <name>Bishoftu International Mega-Airport (Addis Ababa Alternative)</name>
+      <description>$6 billion four-runway mega-airport planned in Bishoftu (Abusera), 40 km south of Addis Ababa, designed to serve 110 million passengers for Ethiopian Airlines. | Commodity: Future Largest Airport in Africa / Pan-African Mega-Hub | Capacity: 60M passengers (Phase 1 ~2029) / 110M passengers (Ultimate Master Plan) | Scale in Africa: 110M Passenger Target (Slated to be Africa Largest Airport) | Status: planned | Source: Ethiopian Airlines Group / Ethiopian Civil Aviation Authority (2024-2026)</description>
+      <Point>
+        <coordinates>38.98,8.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="corridor-central-asian-transit">
+      <name>Central Asian Trans-Eurasian Transit Airway</name>
+      <description>Vital high-altitude transcontinental airway crossing Kazakhstan, Uzbekistan, and Turkmenistan, linking Caucasus detours with Chinese airspace. | Commodity: Trans-Eurasian Long-Haul Widebody Transit | Capacity: 500+ daily widebody overflights (Post-2022 Surge) | Flight Density: 500+ Daily Long-Haul Transits (Post-2022 Surge) | Status: operational | Source: ICAO European and North Atlantic (EUR/NAT) Office / Eurocontrol (2024-2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.05,40.47,0 53.5,41.2,0 59,41.8,0 69.28,41.26,0 76.95,43.35,0 87.47,43.91,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-antarctic-airbridge">
+      <name>Antarctic Scientific &amp; Logistic Airbridge</name>
+      <description>Intercontinental high-latitude polar airbridge connecting Southern South America (Punta Arenas / Ushuaia) and New Zealand (Christchurch) with Antarctic research stations. | Commodity: Polar Expeditionary Logistics, Scientific Teams, Deep-Field Emergency Airlift | Capacity: Seasonal Heavy Blue-Ice Runway Airlift | Logistic Route: Blue-Ice Intercontinental Airbridge (Chile/NZ to Antarctica) | Status: operational | Source: Council of Managers of National Antarctic Programs (COMNAP) (2024-2026)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-70.92,-53,0 -75,-65,0 -79.8,-79.7,0 -180,-78.07,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,-78.07,0 166.67,-77.85,0 172.53,-43.49,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="corridor-trans-caribbean">
+      <name>Trans-Caribbean &amp; Isthmus Airway Spine</name>
+      <description>Primary north-south airway spine linking Eastern North America through the Florida Straits and Caribbean Sea to the Central American Isthmus and South America. | Commodity: Inter-American Passenger &amp; Perishable Express Transit | Capacity: 1,200+ Daily Flights across Caribbean Basin | Traffic Volume: 1,200+ Daily Inter-American Flights | Status: operational | Source: COCESNA / FAA / ALTA (2024-2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-80.29,25.8,0 -81.5,22,0 -81,15,0 -79.38,9.07,0 -74.15,4.7,0 -77.11,-12.02,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="corridor-polar-arctic-cross">
+      <name>Cross-Polar Trans-Arctic Great Circle Airway</name>
+      <description>Historic polar navigation routes crossing the Arctic Basin that enabled non-stop flights between North America and Asia/Middle East, currently heavily curtailed by geopolitical fractures. | Commodity: Ultra-Long-Haul Transpolar Widebody Transit | Capacity: Curtailed for Western carriers; active for Chinese/Gulf operators | Geopolitical Status: Curtailed for Western Airlines (Active for Asian/Gulf Carriers) | Status: curtailed | Source: ICAO / FAA / Nav Canada (2024-2026)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-87.9,41.97,0 -95,60,0 -100,75,0 -140,85,0 -180,81,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>180,81,0 120,75,0 116.59,40.08,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="airspace-libya-tripoli-fir">
+      <name>Libyan Airspace Conflict Zone Advisory (Tripoli FIR / HLLL)</name>
+      <description>Active international civil aviation conflict advisory across Tripoli FIR due to surface-to-air weapon risks, uncoordinated military operations, and civil instability. | Commodity: Airspace Hazard Zone / Central Mediterranean Detour Area | Capacity: Avoided by major Western airlines; limited regional overflights | Safety Advisory: EASA / FAA Prohibition below FL300 (Surface-to-Air Threat) | Status: curtailed | Source: EASA Conflict Zone Information Bulletin (CZIB) / FAA SFAR 112 (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>9.5,30,0 12,33.5,0 15,34,0 20,34,0 25,32.5,0 25,22,0 20,20,0 15,23.5,0 10,26,0 9.5,30,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-sahel-niger-closure">
+      <name>Sahel / Niger Airspace Military Tension Zone (Niamey FIR / DRRR)</name>
+      <description>Strategic airspace bottleneck in the Sahel subject to abrupt closures and route restrictions following the 2023 military coup in Niger. | Commodity: Critical Trans-Saharan North-South Transit Bottleneck | Capacity: Subject to political closures and operational detours | Detour Penalty: +1,000 km Detour Penalty during Peak Closures | Status: curtailed | Source: ASECNA NOTAMs / EASA / Air France Operational Notices (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>0.2,15,0 4,19.5,0 11,23,0 15.5,23,0 16,13,0 11.5,13,0 3.5,11.5,0 0.2,15,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-taiwan-strait-tension">
+      <name>Taiwan Strait ADIZ Military Tension Zone</name>
+      <description>High-density commercial airspace corridor over the Taiwan Strait subject to recurring military exclusion zones and live-fire exercises. | Commodity: High-Density First Island Chain Air Corridor | Capacity: 1,000+ Daily Flights (Subject to Military Closure Notices) | Geopolitical Risk: Live-Fire Exercise Temporary Closure Risk | Status: curtailed | Source: Civil Aeronautics Administration Taiwan (CAA) / NOTAM Notices (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>118,26.5,0 121.5,26.5,0 122.5,24.5,0 121.5,21.5,0 119,21.5,0 117.5,23.5,0 118,26.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="airspace-yemen-war-risk-oysc">
+      <name>Yemen Airspace War Risk Zone (Sanaa FIR / OYSC)</name>
+      <description>War risk airspace over Yemen and the southern Red Sea/Bab el-Mandeb strait due to armed conflict, ballistic missile launches, and drone warfare. | Commodity: Red Sea &amp; Bab el-Mandeb Aviation Risk Area | Capacity: Avoided below FL320; strict offshore routing only | Security Prohibition: FAA SFAR 115 / EASA CZIB Armed Conflict Prohibition | Status: disrupted | Source: FAA NOTAM SFAR 115 / EASA CZIB Yemen (2024-2026)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>42.5,16.5,0 45.5,17.5,0 52,17,0 53.5,13,0 48,12,0 43.5,12.5,0 42.5,14,0 42.5,16.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="project-incheon-t2-phase4">
+      <name>Seoul Incheon Terminal 2 Phase 4 Megaproject</name>
+      <description>4.8 trillion KRW ($3.6B) expansion adding a fourth runway and massive expansion of Terminal 2, elevating Incheon annual capacity to 106 million passengers. | Commodity: Northeast Asia Megahub &amp; High-Tech Semiconductor Logistics Portal | Capacity: 106M passengers &amp; 6.3M tonnes cargo capacity upon late 2024 commissioning | Target Capacity: 106M Passengers &amp; 6.3M Tonnes Cargo (Phase 4 Masterplan) | Status: under_construction | Source: Incheon International Airport Corporation (IIAC) / MOLIT (2024-2026)</description>
+      <Point>
+        <coordinates>126.44,37.46,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-lima-jorge-chavez-t2">
+      <name>Lima Jorge Chávez New Terminal &amp; Second Runway Expansion</name>
+      <description>$2.0 billion transformation constructing a brand new single centralized passenger terminal and second independent runway, doubling capacity for Peru. | Commodity: South American Pacific Megahub &amp; LATAM Andean Connecting Center | Capacity: 30M passengers (Opening ~2025) / 40M passengers (2030 Masterplan) | Investment Scale: $2.0B Megaproject (New Central Terminal &amp; 2nd Runway) | Status: under_construction | Source: Lima Airport Partners (LAP) / Fraport AG / OSITRAN Peru (2024-2026)</description>
+      <Point>
+        <coordinates>-77.11,-12.02,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-jfk-new-t1">
+      <name>New York JFK New Terminal One (NTO) Megaproject</name>
+      <description>$9.5 billion world-class 2.4 million sq ft international terminal redevelopment replacing Terminals 1, 2, and 3 with 23 international widebody gates. | Commodity: Premier US Transatlantic &amp; Global Flagship International Terminal | Capacity: 23 widebody international gates; Phase 1 opening in 2026 | Project Cost: $9.5B Private Investment (23 New Widebody Gates) | Status: under_construction | Source: Port Authority of NY &amp; NJ (PANYNJ) / New Terminal One (2024-2026)</description>
+      <Point>
+        <coordinates>-73.78,40.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="project-heathrow-r3">
+      <name>London Heathrow Third Runway &amp; Northwest Expansion</name>
+      <description>Controversial £14+ billion expansion project proposing a 3,200m third runway northwest of Heathrow to unlock 260,000 additional annual flight movements. | Commodity: UK Global Long-Haul Connectivity &amp; Trade Gateway | Capacity: Target: 130M passengers &amp; 740,000 annual flight movements | Capacity Expansion: +260,000 Annual Flights / 130M Passenger Target | Status: planned | Source: UK Department for Transport / Heathrow Airport Ltd / UK CAA (2024-2026)</description>
+      <Point>
+        <coordinates>-0.48,51.49,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="KBL">
+      <name>Kabul Hamid Karzai International Airport</name>
+      <description>Sole major international air gateway for landlocked Afghanistan, surrounded by rugged Hindu Kush terrain and lacking sovereign maritime access. | Commodity: Landlocked Humanitarian &amp; Sovereign Passenger Lifeline | Capacity: 2.5M passengers | Strategic Function: Sole Sovereign Air Gateway for Landlocked Afghanistan | Status: operational | Source: ICAO / Afghanistan Ministry of Transport and Civil Aviation / GAAC (2024-2026)</description>
+      <Point>
+        <coordinates>69.21,34.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="FRU">
+      <name>Manas International Airport (Bishkek)</name>
+      <description>Primary international airport of the landlocked Kyrgyz Republic, providing vital high-altitude connectivity in the Tien Shan mountain region. | Commodity: Central Asian Mountain Republic Sovereign Air Gateway | Capacity: 4.5M passengers | Sovereign Role: Primary International Portal for Kyrgyz Republic | Status: operational | Source: Civil Aviation Agency of the Kyrgyz Republic / Manas Airport (2024-2026)</description>
+      <Point>
+        <coordinates>74.48,43.06,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DYU">
+      <name>Dushanbe International Airport</name>
+      <description>Primary international aviation hub for landlocked, mountainous Tajikistan, providing critical links across the Pamir mountain ranges. | Commodity: Sovereign Landlocked Gateway &amp; Labor Remittance Air Corridor | Capacity: 3.0M passengers | Sovereign Access: Sovereign International Lifeline for Mountainous Tajikistan | Status: operational | Source: Civil Aviation Agency under the Government of the Republic of Tajikistan (2024-2026)</description>
+      <Point>
+        <coordinates>68.83,38.54,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ASG">
+      <name>Ashgabat International Airport (Oguz Han)</name>
+      <description>Massive falcon-shaped international gateway of Turkmenistan, designed to serve as a Central Asian transit hub and sovereign showcase. | Commodity: Central Asian Sovereign Transit &amp; Hydrocarbon Corridor Gateway | Capacity: 14M passengers &amp; 200,000 tonnes cargo | Infrastructure Scale: $2.3B Infrastructure Asset (Dual CAT IIIb 3,800m Runways) | Status: operational | Source: State Civil Aviation Service of Turkmenistan (2024-2026)</description>
+      <Point>
+        <coordinates>58.36,37.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="WDH">
+      <name>Hosea Kutako International Airport (Windhoek)</name>
+      <description>Primary international airport of Namibia, providing long-haul tourism and mining trade connectivity across the vast, arid Southwest African territory. | Commodity: Southern African Sovereign Tourism &amp; Mineral Export Gateway | Capacity: 2.0M passengers | National Importance: Sole Long-Haul Widebody Gateway for Namibia | Status: operational | Source: Namibia Airports Company (NAC) / Namibia NCAA (2024-2026)</description>
+      <Point>
+        <coordinates>17.47,-22.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LUN">
+      <name>Kenneth Kaunda International Airport (Lusaka)</name>
+      <description>Modernized international gateway of landlocked Zambia, supporting the Copperbelt industrial mining heartland and regional Southern African transit. | Commodity: Landlocked Copperbelt Industrial &amp; Sovereign Air Gateway | Capacity: 4.0M passengers | Sovereign Lifeline: Landlocked Mining Gateway (New $360M Terminal 2) | Status: operational | Source: Zambia Airports Corporation Limited (ZACL) / ZCAA (2024-2026)</description>
+      <Point>
+        <coordinates>28.45,-15.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HRE">
+      <name>Robert Gabriel Mugabe International Airport (Harare)</name>
+      <description>Primary international airport of landlocked Zimbabwe, recently expanded to 6 million passenger capacity to restore regional connectivity. | Commodity: Landlocked Sovereign Air Portal &amp; High-Altitude Runway Node | Capacity: 6.0M passengers | Runway Capability: 4,725m Runway (One of Longest Civil Runways in Africa) | Status: operational | Source: Airports Company of Zimbabwe (ACZ) / CAAZ (2024-2026)</description>
+      <Point>
+        <coordinates>31.1,-17.93,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="TNR">
+      <name>Ivato International Airport (Antananarivo)</name>
+      <description>Primary intercontinental airport of Madagascar, anchoring sovereign air links for the world fourth-largest island across the Indian Ocean. | Commodity: Indian Ocean Sovereign Island Gateway &amp; High-Value Vanilla Export Portal | Capacity: 2.5M passengers | Island Lifeline: Primary Intercontinental Gateway for Island Nation of 30M | Status: operational | Source: Aviation Civile de Madagascar (ACM) / Ravinala Airports (2024-2026)</description>
+      <Point>
+        <coordinates>47.48,-18.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="LYR">
+      <name>Svalbard Airport, Longyearbyen</name>
+      <description>Status: operational | Source: Avinor Official Statistics &amp; Norwegian Civil Aviation Authority (Luftfartstilsynet) (2026-03-01)</description>
+      <Point>
+        <coordinates>15.465,78.246,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ALG">
+      <name>Houari Boumediene International Airport</name>
+      <description>Algeria&apos;s largest airport and Air Algérie&apos;s home base, 16 km east of Algiers. The 2019 Terminal 4 nearly doubled national capacity; an eastern terminal project has since been announced. | Commodity: Intercontinental and regional passenger traffic | Capacity: 22 million passengers/year (post-T4) | Terminal capacity: 10M pax/year (T4, 2019) | Status: operational | Source: Air Journal (2024)</description>
+      <Point>
+        <coordinates>3.215,36.691,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ORN">
+      <name>Ahmed Ben Bella International Airport</name>
+      <description>Western Algeria&apos;s international gateway at Es Sénia, rebuilt around a new terminal inaugurated in June 2022 ahead of the Mediterranean Games. | Commodity: Regional and European passenger traffic | Capacity: 3.5 million passengers/year (new terminal, extensible to 6 million) | New terminal capacity: 3.5M pax/year (extensible to 6M) | Status: operational | Source: Airport Information / Cosider inauguration (2022)</description>
+      <Point>
+        <coordinates>-0.6211,35.6239,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CZL">
+      <name>Mohamed Boudiaf International Airport (Constantine)</name>
+      <description>Principal airport of eastern Algeria&apos;s Constantine region; managed by EGSA Constantine within a seven-airport eastern portfolio. | Commodity: Eastern Algeria passenger gateway | Capacity: CZL-specific annual outturn not published separately this run; EGSA Constantine network aggregate 2,820,282 passengers (2025) across 7 airports — NOT attributed to CZL alone | Eastern Network Flagship: EGSA Constantine flagship (CZL) | Status: operational | Source: ENNA AIP; EGSA Constantine (2025)</description>
+      <Point>
+        <coordinates>6.619167,36.285278,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="AAE">
+      <name>Rabah Bitat Airport (Annaba)</name>
+      <description>Northeastern coastal international airport of Annaba, operated by EGSA Constantine. | Commodity: Northeastern passenger gateway | Capacity: Airport-specific annual passenger outturn not retrieved this run | Northeast Coastal Gateway: EGSA Constantine portfolio (Annaba) | Status: operational | Source: ENNA AIP; EGSA Constantine (2026-09-08)</description>
+      <Point>
+        <coordinates>7.809375,36.822292,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="HME">
+      <name>Oued Irara–Krim Belkacem Airport (Hassi Messaoud)</name>
+      <description>Civil aerodrome serving the Hassi Messaoud hydrocarbon basin; listed among EGSA Alger international airports. Cargo tonnage outturn not retrieved — classification reflects logistics role, not a published tonne series. | Commodity: Hydrocarbon-basin passenger and logistics traffic (tonnage outturn not retrieved) | Capacity: Cargo/passenger annual outturns not retrieved from operator publications this run | Hydrocarbon Basin Aerodrome: EGSA Alger portfolio — Hassi Messaoud | Status: operational | Source: ENNA AIP; EGSA Alger (2026-09-08)</description>
+      <Point>
+        <coordinates>6.140556,31.673889,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ADR">
+      <name>Adrar — Touat Cheikh Sidi Mohamed Belkebir Airport</name>
+      <description>Algerian regional aerodrome recording 5,349 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 5,349 aircraft movements (2023, ENNA) | Aircraft movements (2023): 5,349 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>-0.19,27.84,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="TMR">
+      <name>Tamanrasset — Aguenar Hadj Bey Akhamok Airport</name>
+      <description>Algerian regional aerodrome recording 4,492 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 4,492 aircraft movements (2023, ENNA) | Aircraft movements (2023): 4,492 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>5.45,22.81,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BAT">
+      <name>Batna — Mostefa Ben Boulaid Airport</name>
+      <description>Algerian regional aerodrome recording 8,191 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 8,191 aircraft movements (2023, ENNA) | Aircraft movements (2023): 8,191 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>6.31,35.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="OGX">
+      <name>Ouargla — Ain Beida Airport</name>
+      <description>Algerian regional aerodrome recording 3,262 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 3,262 aircraft movements (2023, ENNA) | Aircraft movements (2023): 3,262 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>5.41,31.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="DJG">
+      <name>Djanet — Tiska Airport</name>
+      <description>Algerian regional aerodrome recording 2,677 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 2,677 aircraft movements (2023, ENNA) | Aircraft movements (2023): 2,677 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>9.45,24.29,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="TIN">
+      <name>Tindouf Airport</name>
+      <description>Algerian regional aerodrome recording 2,602 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 2,602 aircraft movements (2023, ENNA) | Aircraft movements (2023): 2,602 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>-8.17,27.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="CBH">
+      <name>Béchar — Boudghene Ben Ali Lotfi Airport</name>
+      <description>Algerian regional aerodrome recording 2,536 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 2,536 aircraft movements (2023, ENNA) | Aircraft movements (2023): 2,536 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>-2.27,31.65,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="IAM">
+      <name>In Amenas Airport</name>
+      <description>Algerian regional aerodrome recording 4,027 aircraft movements in 2023 (ENNA). Passenger and cargo outturns not published in the cited series. | Commodity: Domestic passenger and regional logistics traffic | Capacity: 4,027 aircraft movements (2023, ENNA) | Aircraft movements (2023): 4,027 | Status: operational | Source: ENNA (Établissement National de la Navigation Aérienne) (2023)</description>
+      <Point>
+        <coordinates>9.64,28.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="NDJ">
+      <name>N&apos;Djamena — Hassan Djamous International Airport</name>
+      <description>Primary international aviation gateway and dual civil-military airhead for landlocked Chad, handling over 95% of the country&apos;s international air passenger and air freight movements under ASECNA air navigation management. | Commodity: International passenger transit, diplomatic &amp; humanitarian airlift | Capacity: ~215,000 passengers / 4,812 aircraft movements (2023, ASECNA) | Passenger &amp; Movement Throughput (2023): 215K pax / 4,812 movements | Status: operational | Source: ASECNA / Autorité de l&apos;Aviation Civile du Tchad (ADAC) (2023)</description>
+      <Point>
+        <coordinates>15.034,12.1337,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="AEH">
+      <name>Abéché Airport</name>
+      <description>Eastern Chadian regional aerodrome and primary humanitarian logistics airhead serving Ouaddaï and the Sudan border corridor. Commercial passenger and cargo tonnage outturns are not disaggregated in public ASECNA tables (identity and movement presence only, E11). | Commodity: Humanitarian airlift &amp; domestic regional connectivity | Capacity: 2,800m paved runway (ICAO FTTC; commercial passenger total not separately published) | Runway &amp; Operational Role: 2,800m paved airhead (no public pax series) | Status: operational | Source: ADAC Tchad / ASECNA AIP (2024)</description>
+      <Point>
+        <coordinates>20.8443,13.847,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="MUC">
+      <name>Munich Airport (Franz Josef Strauß)</name>
+      <description>Germany&apos;s second-busiest international aviation hub and Lufthansa&apos;s secondary intercontinental Star Alliance fortress hub in Bavaria, handling 41.6 million passengers and 292,000 tonnes of air freight in 2024. | Commodity: Intercontinental passenger transit &amp; high-value belly cargo | Capacity: 41.6M passengers / 292K tonnes cargo (2024, ADV) | Passenger Throughput (2024): 41.6M passengers (Germany #2) | Status: operational | Source: ADV (Arbeitsgemeinschaft Deutscher Verkehrsflughäfen) (2024)</description>
+      <Point>
+        <coordinates>11.7861,48.3538,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="BER">
+      <name>Berlin Brandenburg Airport (Willy Brandt)</name>
+      <description>Consolidated international capital airport for Berlin and Brandenburg, commissioned in October 2020 (replacing Tegel TXL and Schönefeld SXF) and handling 25.5 million passengers in 2024. | Commodity: European capital passenger traffic, diplomatic transit &amp; belly freight | Capacity: 25.5M passengers / 43K tonnes cargo (2024, ADV) | Passenger Throughput (2024): 25.5M passengers (Germany #3) | Status: operational | Source: ADV (Arbeitsgemeinschaft Deutscher Verkehrsflughäfen) (2024)</description>
+      <Point>
+        <coordinates>13.5033,52.3667,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

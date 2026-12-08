@@ -1,0 +1,19 @@
+{
+  "buildId": "fb29214e2183",
+  "manifest": {
+    "trade": "chunks/trade-45945c95.js",
+    "migration/migrant-stock": "chunks/migration-stock-089cedaf.js",
+    "migration/refugees": "chunks/migration-refugees-212875e5.js",
+    "migration/students": "chunks/migration-students-2fbbcc54.js",
+    "migration/asylum": "chunks/migration-asylum-3c752b97.js",
+    "migration/inflows": "chunks/migration-inflows-585c6ec5.js",
+    "overlays": "chunks/overlays-b0e6f615.js",
+    "capital/fdi": "chunks/capital-fdi-b35bbb3a.js",
+    "capital/portfolio": "chunks/capital-portfolio-88d68631.js",
+    "context/demographics": "chunks/context-demographics-24eccc6e.js",
+    "context/economy-labor": "chunks/context-economy-7edf4ff1.js",
+    "context/military": "chunks/context-military-0803b346.js",
+    "context/health": "chunks/context-health-d9cdbf63.js",
+    "tourism/visitor-origins": "chunks/tourism-visitor-origins-c5943f68.js"
+  }
+}

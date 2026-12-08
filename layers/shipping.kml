@@ -1,0 +1,1091 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Maritime Lanes &amp; Chokepoints</name>
+    <Placemark id="suez-canal">
+      <name>Suez Canal</name>
+      <description>193 km artificial sea-level waterway cutting across the Isthmus of Suez in Egypt. Provides the primary container lifeline between Asian industrial hubs and Northwest Europe. | Global Trade Exposure: ~12% of world seaborne trade volume | Status: disrupted | Source: Suez Canal Authority (SCA) / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>32.34,30.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="panama-canal">
+      <name>Panama Canal</name>
+      <description>82 km freshwater lock canal system connecting the Atlantic (Caribbean Sea) and Pacific oceans across the Isthmus of Panama. Features original Panamax and Expanded Neopanamax locks. | World Trade Share: ~5% of global seaborne commerce | Status: operational | Source: Autoridad del Canal de Panamá (ACP) / US EIA (2024)</description>
+      <Point>
+        <coordinates>-79.91,9.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kiel-canal">
+      <name>Kiel Canal (Nord-Ostsee-Kanal)</name>
+      <description>98 km sea-level canal linking Brunsbüttel on the North Sea to Kiel-Holtenau on the Baltic Sea, allowing vessels to bypass the stormy Skagen route around Denmark. | Annual Vessel Transits: ~28,000 transits/year | Status: operational | Source: Federal Waterways and Shipping Administration (WSV Germany) (2024)</description>
+      <Point>
+        <coordinates>9.55,54.22,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="strait-of-hormuz">
+      <name>Strait of Hormuz</name>
+      <description>Narrow oceanic gateway between Oman and Iran connecting the Persian Gulf to the Gulf of Oman and Arabian Sea. The most heavily fortified and monitored maritime energy corridor on Earth. | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>56.32,26.56,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="strait-of-malacca">
+      <name>Strait of Malacca</name>
+      <description>800 km long narrow waterway between the Malay Peninsula and the Indonesian island of Sumatra. The primary conveyor belt for Persian Gulf energy moving to East Asia and Asian exports moving West. | Status: operational | Source: U.S. Energy Information Administration (EIA) / IMO (2024)</description>
+      <Point>
+        <coordinates>101.4,2.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="singapore-strait">
+      <name>Singapore Strait</name>
+      <description>113 km long and 19 km wide strait providing the deepwater passage to the Port of Singapore and the South China Sea. | Status: operational | Source: Maritime and Port Authority of Singapore (MPA) (2024)</description>
+      <Point>
+        <coordinates>103.85,1.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bab-el-mandeb">
+      <name>Bab el-Mandeb Strait</name>
+      <description>Strait separating Yemen on the Arabian Peninsula from Djibouti and Eritrea in the Horn of Africa, linking the Gulf of Aden to the Red Sea. | Status: disrupted | Source: U.S. Energy Information Administration (EIA) / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>43.35,12.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="strait-of-gibraltar">
+      <name>Strait of Gibraltar</name>
+      <description>Narrow strait separating southern Spain from northern Morocco. Controls all maritime ingress and egress between the Atlantic Ocean and Mediterranean basin. | Status: operational | Source: Spanish Maritime Safety Agency (SASEMAR) / IMO (2024)</description>
+      <Point>
+        <coordinates>-5.6,35.96,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="turkish-straits">
+      <name>Turkish Straits (Bosporus &amp; Dardanelles)</name>
+      <description>Two narrow international straits in northwestern Turkey (the Bosporus and Dardanelles) separated by the Sea of Marmara, connecting the Black Sea to the Aegean and Mediterranean seas. | Status: operational | Source: U.S. Energy Information Administration (EIA) / Turkish Ministry of Transport (2024)</description>
+      <Point>
+        <coordinates>29.04,41.12,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="danish-straits">
+      <name>Danish Straits (Storebælt &amp; Øresund)</name>
+      <description>Three navigational channels (Storebælt, Lillebælt, and Øresund) linking the Baltic Sea to the Kattegat and North Sea. | Status: operational | Source: U.S. Energy Information Administration (EIA) / Danish Maritime Authority (2024)</description>
+      <Point>
+        <coordinates>11,55.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dover-strait">
+      <name>Dover Strait / English Channel</name>
+      <description>Narrowest part of the English Channel separating Great Britain from continental France, linking the North Sea to the Atlantic Ocean. | Status: operational | Source: UK Maritime and Coastguard Agency (MCA) / French Maritime Prefecture (2024)</description>
+      <Point>
+        <coordinates>1.45,51.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="taiwan-strait">
+      <name>Taiwan Strait</name>
+      <description>180 km wide strait separating the island of Taiwan from the Asian mainland, connecting the South China Sea to the East China Sea. | Status: operational | Source: Center for Strategic and International Studies (CSIS) / Bloomberg Shipping Data (2024)</description>
+      <Point>
+        <coordinates>119.8,24.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="luzon-strait">
+      <name>Luzon Strait</name>
+      <description>Strait connecting the Philippine Sea to the South China Sea between Taiwan and the Philippine island of Luzon. | Status: operational | Source: US Naval War College / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>121.2,20.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sunda-strait">
+      <name>Sunda Strait</name>
+      <description>Strait between the Indonesian islands of Java and Sumatra connecting the Java Sea to the Indian Ocean. | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>105.8,-5.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="lombok-strait">
+      <name>Lombok Strait &amp; Makassar Strait</name>
+      <description>Strait between Bali and Lombok connecting the Indian Ocean to the Flores Sea and Makassar Strait, offering unlimited draft for the world&apos;s largest bulk and tanker vessels. | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>115.75,-8.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cape-of-good-hope">
+      <name>Cape of Good Hope Diversion Route</name>
+      <description>Southern tip of the African continent separating the Atlantic and Indian Oceans. The primary bypass route for global container and tanker traffic circumnavigating Africa. | Status: operational | Source: U.S. Energy Information Administration (EIA) / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>18.47,-34.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mozambique-channel">
+      <name>Mozambique Channel</name>
+      <description>1,600 km waterway between mainland Southeast Africa and the island of Madagascar. | Status: operational | Source: UNCTAD / Maritime Security Centre - Indian Ocean (2024)</description>
+      <Point>
+        <coordinates>41.5,-16.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bering-strait">
+      <name>Bering Strait</name>
+      <description>Narrow strait between Cape Dezhnev in Russia and Cape Prince of Wales in Alaska, linking the Bering Sea (Pacific) to the Chukchi Sea (Arctic). | Status: operational | Source: US Coast Guard / Arctic Council PAME (2024)</description>
+      <Point>
+        <coordinates>-168.9,65.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="torres-strait">
+      <name>Torres Strait</name>
+      <description>Navigational strait linking the Arafura Sea to the Coral Sea between Queensland and Papua New Guinea. | Status: operational | Source: Australian Maritime Safety Authority (AMSA) (2024)</description>
+      <Point>
+        <coordinates>142.3,-10.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-shanghai">
+      <name>Port of Shanghai (incl. Yangshan)</name>
+      <description>Mega-port situated at the mouth of the Yangtze River comprising river terminals and the offshore Yangshan deepwater port complex. | Status: operational | Source: Shanghai International Port Group (SIPG) / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>121.65,31.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-ningbo-zhoushan">
+      <name>Port of Ningbo-Zhoushan</name>
+      <description>Expansive deepwater seaport complex along the coast of Zhejiang province facing the East China Sea. | Status: operational | Source: Ningbo Zhoushan Port Group / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>121.85,29.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-shenzhen">
+      <name>Port of Shenzhen (Yantian &amp; Shekou)</name>
+      <description>Deepwater container port network on the southern coastline of Guangdong province adjacent to Hong Kong. | Status: operational | Source: Shenzhen Port Authority / Hutchison Ports (2024)</description>
+      <Point>
+        <coordinates>114.28,22.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-guangzhou">
+      <name>Port of Guangzhou (Nansha)</name>
+      <description>Comprehensive multi-purpose seaport located at the mouth of the Pearl River with deepwater terminals at Nansha. | Status: operational | Source: Guangzhou Port Group / AAPA (2024)</description>
+      <Point>
+        <coordinates>113.6,22.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-qingdao">
+      <name>Port of Qingdao</name>
+      <description>Major natural deepwater seaport on the Yellow Sea in Shandong province. | Status: operational | Source: Shandong Port Group / Lloyd&apos;s List One Hundred Ports (2024)</description>
+      <Point>
+        <coordinates>120.32,36.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-tianjin">
+      <name>Port of Tianjin</name>
+      <description>Largest artificial deepwater seaport in Northern China, situated on the western shore of Bohai Bay. | Status: operational | Source: Tianjin Port Group / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>117.75,38.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-hong-kong">
+      <name>Port of Hong Kong (Kwai Tsing)</name>
+      <description>Deepwater container port situated in Victoria Harbour and Kwai Chung, Hong Kong. | Status: operational | Source: Hong Kong Maritime and Port Board (2024)</description>
+      <Point>
+        <coordinates>114.12,22.34,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-xiamen">
+      <name>Port of Xiamen</name>
+      <description>Deepwater port on Xiamen Island and the adjacent mainland coast in Fujian province. | Status: operational | Source: Xiamen Port Authority (2024)</description>
+      <Point>
+        <coordinates>118.06,24.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-busan">
+      <name>Port of Busan (incl. Busan New Port)</name>
+      <description>South Korea&apos;s largest seaport located at the southeastern tip of the Korean peninsula facing the Korea Strait. | Status: operational | Source: Busan Port Authority (BPA) (2024)</description>
+      <Point>
+        <coordinates>129.04,35.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-gwangyang">
+      <name>Port of Gwangyang (incl. POSCO Steel Terminal)</name>
+      <description>Deepwater industrial port on Gwangyang Bay on the south coast of South Korea. | Status: operational | Source: Yeosu Gwangyang Port Authority (YGPA) (2024)</description>
+      <Point>
+        <coordinates>127.7,34.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-kaohsiung">
+      <name>Port of Kaohsiung</name>
+      <description>Major deepwater port situated on the southwestern coast of Taiwan, comprising modern automated container terminals and petrochemical docks. | Status: operational | Source: Taiwan International Ports Corporation (TIPC) (2024)</description>
+      <Point>
+        <coordinates>120.28,22.61,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-nagoya">
+      <name>Port of Nagoya</name>
+      <description>Largest commercial port in Japan by total value, located at the head of Ise Bay in central Honshu. | Status: operational | Source: Nagoya Port Authority / MLIT Japan (2024)</description>
+      <Point>
+        <coordinates>136.88,35.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-tokyo-yokohama">
+      <name>Port of Tokyo-Yokohama (Keihin)</name>
+      <description>Integrated port complex lining western Tokyo Bay comprising Tokyo, Yokohama, and Kawasaki harbors. | Status: operational | Source: Yokohama-Kawasaki International Port Corporation (YKIP) / Tokyo Port (2024)</description>
+      <Point>
+        <coordinates>139.65,35.45,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-singapore">
+      <name>Port of Singapore (incl. Tuas Mega Port)</name>
+      <description>Global mega-hub port complex spanning the southern coastline of Singapore along the Singapore Strait. | Bunker Fuel Sales: 51.8 million tonnes (World #1) | Status: operational | Source: Maritime and Port Authority of Singapore (MPA) (2024)</description>
+      <Point>
+        <coordinates>103.76,1.27,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-klang">
+      <name>Port Klang (Northport &amp; Westport)</name>
+      <description>Principal seaport of Malaysia located on the west coast of the Malay Peninsula in the Strait of Malacca. | Status: operational | Source: Port Klang Authority (PKA) / Westports Malaysia (2024)</description>
+      <Point>
+        <coordinates>101.39,2.99,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-tanjung-pelepas">
+      <name>Port of Tanjung Pelepas (PTP)</name>
+      <description>Deepwater container transshipment hub port located at the mouth of the Pulai River in southwestern Johor, Malaysia. | Status: operational | Source: Port of Tanjung Pelepas / APM Terminals (2024)</description>
+      <Point>
+        <coordinates>103.55,1.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-tanjung-priok">
+      <name>Port of Tanjung Priok (Jakarta)</name>
+      <description>Premier seaport of Indonesia located in North Jakarta on the Java Sea. | Status: operational | Source: PT Pelindo / World Bank Port Performance Data (2024)</description>
+      <Point>
+        <coordinates>106.88,-6.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-laem-chabang">
+      <name>Port of Laem Chabang</name>
+      <description>Deepwater port on the eastern shore of the Gulf of Thailand in Chonburi Province. | Status: expanding | Source: Port Authority of Thailand (PAT) (2024)</description>
+      <Point>
+        <coordinates>100.89,13.08,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-cai-mep">
+      <name>Cai Mep-Thi Vai Port Complex</name>
+      <description>Deepwater estuary seaport complex located 50 km southeast of Ho Chi Minh City along the Cai Mep River. | Status: operational | Source: Vietnam Maritime Administration (Vinamarine) (2024)</description>
+      <Point>
+        <coordinates>107.03,10.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-hai-phong">
+      <name>Port of Hai Phong (incl. Lach Huyen Deepwater)</name>
+      <description>Major seaport complex located on the Cam River and Cat Ba Island in northeastern Vietnam. | Status: expanding | Source: Vietnam Maritime Administration (Vinamarine) (2024)</description>
+      <Point>
+        <coordinates>106.72,20.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-bintulu">
+      <name>Port of Bintulu</name>
+      <description>Deepwater industrial energy port located on the coast of Sarawak in East Malaysia. | LNG Export Volume: ~30 Mtpa liquefaction capacity | Status: operational | Source: Bintulu Port Holdings / Petronas Annual Report (2024)</description>
+      <Point>
+        <coordinates>113.06,3.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-colombo">
+      <name>Port of Colombo</name>
+      <description>Deepwater artificial harbor in southwestern Sri Lanka situated on the main East-West shipping lane between the Malacca Strait and Suez Canal. | Status: operational | Source: Sri Lanka Ports Authority (SLPA) / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>79.85,6.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-nhava-sheva">
+      <name>Jawaharlal Nehru Port (JNPT / Nhava Sheva)</name>
+      <description>Major container seaport located in Navi Mumbai, Maharashtra, across Mumbai Harbor on the Arabian Sea. | Status: operational | Source: Jawaharlal Nehru Port Authority (JNPA) / Indian Ministry of Ports (2024)</description>
+      <Point>
+        <coordinates>72.95,18.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-mundra">
+      <name>Port of Mundra</name>
+      <description>Deepwater, all-weather multi-purpose private seaport on the north shores of the Gulf of Kutch in Gujarat. | Status: operational | Source: Adani Ports and Special Economic Zone (APSEZ) (2024)</description>
+      <Point>
+        <coordinates>69.7,22.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-paradip">
+      <name>Port of Paradip</name>
+      <description>Deepwater artificial lagoon port on the coast of Odisha near the mouth of the Mahanadi River. | Status: operational | Source: Paradip Port Authority / Ministry of Ports, Shipping and Waterways (2024)</description>
+      <Point>
+        <coordinates>86.67,20.26,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-chittagong">
+      <name>Port of Chittagong (Chattogram)</name>
+      <description>Principal seaport of Bangladesh located on the banks of the Karnaphuli River near the Bay of Bengal. | Status: operational | Source: Chittagong Port Authority (CPA) (2024)</description>
+      <Point>
+        <coordinates>91.81,22.32,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-karachi">
+      <name>Port of Karachi (incl. Port Qasim)</name>
+      <description>Deep natural harbor on the Arabian Sea in Karachi, Sindh province, Pakistan. | Status: operational | Source: Karachi Port Trust (KPT) / Ministry of Maritime Affairs Pakistan (2024)</description>
+      <Point>
+        <coordinates>66.98,24.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-jebel-ali">
+      <name>Port of Jebel Ali (Dubai)</name>
+      <description>Massive deepwater seaport complex 35 km southwest of downtown Dubai on the Persian Gulf. | Status: operational | Source: DP World / UNCTAD (2024)</description>
+      <Point>
+        <coordinates>55.03,25.01,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-fujairah">
+      <name>Port of Fujairah</name>
+      <description>Multi-purpose deepwater port and massive offshore tanker anchorage on the eastern seaboard of the United Arab Emirates. | Bunker &amp; Crude Volume: ~10 million tonnes bunkers / 1.5M bpd bypass export | Status: operational | Source: Port of Fujairah / S&amp;P Global Platts (2024)</description>
+      <Point>
+        <coordinates>56.36,25.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ras-laffan">
+      <name>Ras Laffan Port</name>
+      <description>Specialized industrial port 80 km north of Doha designed specifically to handle Qatari liquefied natural gas exports. | LNG Export Volume: 77.5 Mtpa (Expanding to 142 Mtpa) | Status: expanding | Source: QatarEnergy / GIIGNL (2024)</description>
+      <Point>
+        <coordinates>51.58,25.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ras-tanura">
+      <name>Ras Tanura Terminal</name>
+      <description>Offshore crude oil terminal complex located on a peninsula extending into the Persian Gulf north of Dammam. | Crude Loading Capacity: 6.5+ million bpd crude export capacity | Status: operational | Source: Saudi Aramco / US EIA (2024)</description>
+      <Point>
+        <coordinates>50.17,26.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-salalah">
+      <name>Port of Salalah</name>
+      <description>Deepwater transshipment container terminal on the southern coast of Oman facing the Arabian Sea. | Status: operational | Source: Port of Salalah / APM Terminals (2024)</description>
+      <Point>
+        <coordinates>54.01,16.94,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-duqm">
+      <name>Port of Duqm</name>
+      <description>Modern deepwater multipurpose commercial and naval port on the central coast of Oman. | Status: expanding | Source: Special Economic Zone Authority at Duqm (SEZAD) (2024)</description>
+      <Point>
+        <coordinates>57.72,19.67,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-gwadar">
+      <name>Port of Gwadar</name>
+      <description>Deepwater, warm-water seaport located on the southwestern coast of Balochistan, Pakistan, near the entrance to the Persian Gulf. | Status: operational | Source: Gwadar Port Authority (GPA) / CPEC Secretariat (2024)</description>
+      <Point>
+        <coordinates>62.33,25.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-chabahar">
+      <name>Chabahar Port (Shahid Beheshti Terminal)</name>
+      <description>Deepwater seaport in southeastern Iran on the Gulf of Oman. | Status: operational | Source: Indian Ministry of Ports, Shipping and Waterways / PMO Iran (2024)</description>
+      <Point>
+        <coordinates>60.62,25.29,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-jeddah">
+      <name>Jeddah Islamic Port</name>
+      <description>Historic and modern deepwater port located in Jeddah on the Red Sea coast. | Status: operational | Source: Saudi Ports Authority (Mawani) (2024)</description>
+      <Point>
+        <coordinates>39.16,21.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-yanbu">
+      <name>King Fahad Industrial Port (Yanbu)</name>
+      <description>Massive industrial port extending 15 miles along the Red Sea coast in Yanbu. | Pipeline Bypass Capacity: 5.0 million bpd crude export capacity (Bypassing Hormuz) | Status: operational | Source: Saudi Aramco / US EIA (2024)</description>
+      <Point>
+        <coordinates>38.05,23.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="mina-al-ahmadi">
+      <name>Mina Al Ahmadi Terminal</name>
+      <description>Specialized petroleum export terminal and refinery complex south of Kuwait City on the Persian Gulf. | Crude Export Volume: 2.0+ million bpd crude and products | Status: operational | Source: Kuwait Petroleum Corporation (KPC) / US EIA (2024)</description>
+      <Point>
+        <coordinates>48.16,29.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="al-basrah-oil-terminal">
+      <name>Al Basrah Oil Terminal (ABOT)</name>
+      <description>Deepwater offshore crude oil loading platform located 50 km offshore in the northern Persian Gulf. | Crude Loading Rate: 3.2+ million bpd crude exports | Status: operational | Source: Iraqi Ministry of Oil / State Oil Marketing Organization (SOMO) (2024)</description>
+      <Point>
+        <coordinates>48.8,29.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-rotterdam">
+      <name>Port of Rotterdam (incl. Maasvlakte 2)</name>
+      <description>Massive port and industrial complex stretching 42 km from downtown Rotterdam to the reclaimed Maasvlakte 2 directly on the North Sea. | Status: operational | Source: Port of Rotterdam Authority (2024)</description>
+      <Point>
+        <coordinates>4.15,51.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-antwerp-bruges">
+      <name>Port of Antwerp-Bruges</name>
+      <description>Merged Belgian mega-port comprising deep inland tidal docks along the Scheldt River in Antwerp and coastal deepwater facilities in Zeebrugge. | Status: operational | Source: Port of Antwerp-Bruges Authority (2024)</description>
+      <Point>
+        <coordinates>4.33,51.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-hamburg">
+      <name>Port of Hamburg</name>
+      <description>Deep inland tidal seaport located on the River Elbe, 110 km from the North Sea. | Status: operational | Source: Hamburg Port Authority (HPA) / Hafen Hamburg Marketing (2024)</description>
+      <Point>
+        <coordinates>9.97,53.53,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-bremerhaven">
+      <name>Ports of Bremen and Bremerhaven</name>
+      <description>Deepwater seaport complex on the Weser Estuary directly facing the North Sea. | Status: operational | Source: bremenports / Eurogate (2024)</description>
+      <Point>
+        <coordinates>8.57,53.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-valencia">
+      <name>Port of Valencia</name>
+      <description>Major deepwater commercial seaport located on the western Mediterranean coast of Spain. | Status: operational | Source: Autoridad Portuaria de Valencia (Valenciaport) (2024)</description>
+      <Point>
+        <coordinates>-0.32,39.45,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-marseille-fos">
+      <name>Port of Marseille Fos</name>
+      <description>Major industrial port complex comprising historic city docks in Marseille and massive deepwater industrial terminals at Fos-sur-Mer. | Status: operational | Source: Grand Port Maritime de Marseille (GPMM) (2024)</description>
+      <Point>
+        <coordinates>4.9,43.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-genoa">
+      <name>Ports of Genoa and Vado Ligure</name>
+      <description>Comprehensive natural deepwater port network on the Ligurian Sea comprising Genoa, Pra&apos;, and Vado Ligure. | Status: expanding | Source: Port Authority of the Western Ligurian Sea (2024)</description>
+      <Point>
+        <coordinates>8.93,44.41,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-trieste">
+      <name>Port of Trieste</name>
+      <description>Historic deepwater natural harbor situated at the northernmost point of the Adriatic Sea. | TAL Pipeline Supply: ~750,000 bpd crude to Germany &amp; Austria | Status: operational | Source: Port of Trieste / TAL Group (2024)</description>
+      <Point>
+        <coordinates>13.76,45.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-gdansk">
+      <name>Port of Gdansk (incl. Baltic Hub / DCT)</name>
+      <description>Deepwater seaport located in the Gulf of Gdansk on the southern coast of the Baltic Sea. | Status: expanding | Source: Port of Gdansk Authority / Baltic Hub (2024)</description>
+      <Point>
+        <coordinates>18.67,54.38,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-felixstowe">
+      <name>Port of Felixstowe</name>
+      <description>Deepwater container port in Suffolk on the east coast of England. | Status: operational | Source: Hutchison Ports Felixstowe / UK Department for Transport (2024)</description>
+      <Point>
+        <coordinates>1.31,51.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-said">
+      <name>Port of Port Said (East Port Said)</name>
+      <description>Deepwater container transshipment hub situated on the Sinai side of the northern entrance to the Suez Canal. | Status: operational | Source: Suez Canal Container Terminal / SCZone (2024)</description>
+      <Point>
+        <coordinates>32.33,31.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-primorsk">
+      <name>Port of Primorsk</name>
+      <description>Specialized deepwater oil export port in the Gulf of Finland, 140 km northwest of Saint Petersburg. | Crude Export Volume: ~1.1 million bpd crude exports | Status: operational | Source: Transneft / ASOP Russia (2024)</description>
+      <Point>
+        <coordinates>28.62,60.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-ust-luga">
+      <name>Port of Ust-Luga</name>
+      <description>Large, deepwater, ice-free commercial and energy seaport in Luga Bay on the Gulf of Finland. | Status: operational | Source: Novatek / ASOP Russia (2024)</description>
+      <Point>
+        <coordinates>28.32,59.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-los-angeles">
+      <name>Port of Los Angeles</name>
+      <description>Major deepwater container seaport complex located in San Pedro Bay, 20 miles south of downtown Los Angeles. | Status: operational | Source: Port of Los Angeles (2024)</description>
+      <Point>
+        <coordinates>-118.25,33.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-long-beach">
+      <name>Port of Long Beach</name>
+      <description>Deepwater seaport adjacent to the Port of Los Angeles in San Pedro Bay. | Status: operational | Source: Port of Long Beach (2024)</description>
+      <Point>
+        <coordinates>-118.2,33.76,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-new-york-new-jersey">
+      <name>Port of New York and New Jersey</name>
+      <description>Comprehensive multi-terminal seaport complex in New York Harbor and Newark Bay. | Status: operational | Source: Port Authority of NY &amp; NJ (2024)</description>
+      <Point>
+        <coordinates>-74.15,40.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-savannah">
+      <name>Port of Savannah (Garden City Terminal)</name>
+      <description>Major riverine deepwater container port situated on the Savannah River, 18 miles from the Atlantic Ocean. | Status: expanding | Source: Georgia Ports Authority (GPA) (2024)</description>
+      <Point>
+        <coordinates>-81.14,32.12,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-houston">
+      <name>Port of Houston</name>
+      <description>52-mile inland deepwater ship channel and port complex linking Houston to Galveston Bay and the Gulf of Mexico. | Status: expanding | Source: Port Houston / US Army Corps of Engineers (USACE) (2024)</description>
+      <Point>
+        <coordinates>-95.27,29.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-corpus-christi">
+      <name>Port of Corpus Christi</name>
+      <description>Deepwater energy port located on Corpus Christi Bay in South Texas on the western Gulf of Mexico. | Crude Export Volume: 2.3+ million bpd crude exports (World leading export node) | Status: operational | Source: Port of Corpus Christi / US EIA (2024)</description>
+      <Point>
+        <coordinates>-97.4,27.81,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-south-louisiana">
+      <name>Port of South Louisiana / New Orleans</name>
+      <description>Expansive 54-mile port district along the Mississippi River between New Orleans and Baton Rouge. | US Grain Export Share: &gt;55% of total US agricultural exports | Status: operational | Source: Port of South Louisiana / USDA Agricultural Marketing Service (2024)</description>
+      <Point>
+        <coordinates>-90.48,30.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sabine-pass-lng">
+      <name>Sabine Pass LNG Terminal Complex</name>
+      <description>Giant liquefied natural gas export terminal complex on the Sabine Pass navigation channel in Cameron Parish, Louisiana. | LNG Export Capacity: 30.0 Mtpa (~4.0 Bcf/d gas export capacity) | Status: operational | Source: Cheniere Energy / US Department of Energy (DOE) (2024)</description>
+      <Point>
+        <coordinates>-93.87,29.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-vancouver">
+      <name>Port of Vancouver (Metro Vancouver)</name>
+      <description>Large natural deepwater harbor and delta terminals located in southwestern British Columbia. | Status: operational | Source: Vancouver Fraser Port Authority (2024)</description>
+      <Point>
+        <coordinates>-123.11,49.29,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-prince-rupert">
+      <name>Port of Prince Rupert (Fairview Terminal)</name>
+      <description>Deepwater seaport located on Kaien Island in northwestern British Columbia. | Status: expanding | Source: Prince Rupert Port Authority (PRPA) / DP World (2024)</description>
+      <Point>
+        <coordinates>-130.33,54.31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-santos">
+      <name>Port of Santos</name>
+      <description>Estuary seaport located in the city of Santos, São Paulo state, 70 km south of São Paulo city. | Status: operational | Source: Santos Port Authority (APS) / ANTAQ (2024)</description>
+      <Point>
+        <coordinates>-46.31,-23.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ponta-da-madeira">
+      <name>Ponta da Madeira Maritime Terminal</name>
+      <description>Private deepwater bulk maritime terminal owned by Vale on São Marcos Bay, São Luís, Maranhão. | Iron Ore Export Volume: 180+ million tonnes/year iron ore | Status: operational | Source: Vale S.A. / ANTAQ (2024)</description>
+      <Point>
+        <coordinates>-44.37,-2.57,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tubarao-terminal">
+      <name>Port of Tubarão</name>
+      <description>Deepwater bulk maritime terminal located in the city of Vitória, Espírito Santo. | Status: operational | Source: Vale S.A. / ANTAQ (2024)</description>
+      <Point>
+        <coordinates>-40.24,-20.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-colon">
+      <name>Port of Colón (Manzanillo &amp; Cristóbal)</name>
+      <description>Cluster of deepwater container terminals situated at the northern Caribbean terminus of the Panama Canal. | Status: operational | Source: Panama Maritime Authority (AMP) (2024)</description>
+      <Point>
+        <coordinates>-79.88,9.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-chancay">
+      <name>Mega-Port of Chancay</name>
+      <description>Brand-new, state-of-the-art deepwater automated port located 80 km north of Lima, Peru. | Status: operational | Source: COSCO Shipping Ports / National Port Authority of Peru (APN) (2024)</description>
+      <Point>
+        <coordinates>-77.27,-11.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-san-antonio">
+      <name>Port of San Antonio &amp; Valparaíso</name>
+      <description>Primary twin commercial seaports of central Chile situated 100 km west of Santiago on the Pacific Ocean. | Status: operational | Source: Empresa Portuaria San Antonio / Ministry of Transport Chile (2024)</description>
+      <Point>
+        <coordinates>-71.62,-33.59,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-djibouti">
+      <name>Port of Djibouti (Doraleh)</name>
+      <description>Deepwater port and free zone complex on the Gulf of Tadjoura at the southern entrance to the Red Sea. | Status: operational | Source: Djibouti Ports &amp; Free Zones Authority (DPFZA) / World Bank (2024)</description>
+      <Point>
+        <coordinates>43.14,11.6,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-durban">
+      <name>Port of Durban</name>
+      <description>Natural deepwater harbor located on the east coast of South Africa facing the Indian Ocean. | Status: operational | Source: Transnet National Ports Authority (TNPA) (2024)</description>
+      <Point>
+        <coordinates>31.03,-29.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="richards-bay-coal-terminal">
+      <name>Port of Richards Bay (incl. RBCT)</name>
+      <description>Deepwater commercial bulk port and coal terminal located 160 km north of Durban on the Indian Ocean. | Coal Export Volume: 60-70 million tonnes/year coal | Status: operational | Source: Richards Bay Coal Terminal (RBCT) / TNPA (2024)</description>
+      <Point>
+        <coordinates>32.04,-28.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-mombasa">
+      <name>Port of Mombasa (Kilindini Harbour)</name>
+      <description>Natural deepwater harbor on the Kenyan coast of the Indian Ocean. | Status: operational | Source: Kenya Ports Authority (KPA) (2024)</description>
+      <Point>
+        <coordinates>39.65,-4.06,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-dar-es-salaam">
+      <name>Port of Dar es Salaam</name>
+      <description>Natural deepwater port in an enclosed tidal inlet on the Indian Ocean coast of Tanzania. | Status: operational | Source: Tanzania Ports Authority (TPA) / DP World (2024)</description>
+      <Point>
+        <coordinates>39.29,-6.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-lekki">
+      <name>Lekki Deep Sea Port (Lagos)</name>
+      <description>State-of-the-art multi-purpose deepwater seaport located 65 km east of Lagos inside the Lagos Free Zone. | Status: operational | Source: Nigerian Ports Authority (NPA) / Lekki Port LFTZ Enterprise (2024)</description>
+      <Point>
+        <coordinates>3.97,6.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-moribayah">
+      <name>Port of Moribayah (Simandou Terminus)</name>
+      <description>Deepwater mineral export port located in Forécariah Prefecture on the Atlantic coast of Guinea. | Status: under_construction | Source: Winning Consortium Simandou / Rio Tinto / Ministry of Mines Guinea (2024)</description>
+      <Point>
+        <coordinates>-13.3,9.38,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-walvis-bay">
+      <name>Port of Walvis Bay</name>
+      <description>Natural deepwater harbor sheltered by Pelican Point sand spit on the Atlantic coast of Namibia. | Status: operational | Source: Namibian Ports Authority (Namport) (2024)</description>
+      <Point>
+        <coordinates>14.5,-22.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-abidjan">
+      <name>Port of Abidjan (Côte d&apos;Ivoire)</name>
+      <description>Deep lagoon port connected to the Atlantic Ocean via the Vridi Canal in Abidjan. | Status: operational | Source: Port Autonome d&apos;Abidjan (PAA) (2024)</description>
+      <Point>
+        <coordinates>-4.01,5.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-hedland">
+      <name>Port Hedland</name>
+      <description>Tidal deepwater bulk export port located on the northwest coast of Western Australia. | Iron Ore Export Volume: 550+ million tonnes/year | Status: operational | Source: Pilbara Ports Authority (PPA) (2024)</description>
+      <Point>
+        <coordinates>118.57,-20.31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-dampier">
+      <name>Port of Dampier</name>
+      <description>Natural deepwater harbor located on Mermaid Sound in the Pilbara region of Western Australia. | Status: operational | Source: Pilbara Ports Authority (PPA) / Woodside Energy (2024)</description>
+      <Point>
+        <coordinates>116.71,-20.66,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-newcastle">
+      <name>Port of Newcastle</name>
+      <description>Major deepwater port at the mouth of the Hunter River in Newcastle, New South Wales. | Status: operational | Source: Port of Newcastle / Minerals Council of Australia (2024)</description>
+      <Point>
+        <coordinates>151.78,-32.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hay-point-dalrymple-bay">
+      <name>Hay Point &amp; Dalrymple Bay Coal Terminals</name>
+      <description>Two offshore deepwater coal export terminals (HPCT and DBCT) located 40 km south of Mackay, Queensland. | Status: operational | Source: Dalrymple Bay Infrastructure (DBI) / NQBP (2024)</description>
+      <Point>
+        <coordinates>149.3,-21.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-melbourne">
+      <name>Port of Melbourne</name>
+      <description>Major seaport located at the mouth of the Yarra River on Port Phillip Bay, Victoria. | Status: operational | Source: Port of Melbourne / Australian Bureau of Statistics (2024)</description>
+      <Point>
+        <coordinates>144.91,-37.84,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-norfolk-virginia">
+      <name>Port of Virginia (Norfolk / Hampton Roads)</name>
+      <description>Deep natural ice-free harbor complex at the mouth of the Chesapeake Bay in Hampton Roads, Virginia. | Status: operational | Source: Virginia Port Authority (VPA) (2024)</description>
+      <Point>
+        <coordinates>-76.32,36.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-charleston">
+      <name>Port of Charleston (Wando Welch &amp; Hugh Leatherman)</name>
+      <description>Deepwater commercial port on Charleston Harbor, South Carolina. | Status: operational | Source: South Carolina Ports Authority (SC Ports) (2024)</description>
+      <Point>
+        <coordinates>-79.92,32.78,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-baltimore">
+      <name>Port of Baltimore (Helen Delich Bentley)</name>
+      <description>Deep inland seaport at the head of the Chesapeake Bay on the Patapsco River in Baltimore, Maryland. | Status: operational | Source: Maryland Port Administration (MPA) / USACE (2024)</description>
+      <Point>
+        <coordinates>-76.58,39.26,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-seattle-tacoma">
+      <name>The Northwest Seaport Alliance (Seattle &amp; Tacoma)</name>
+      <description>Integrated container and multi-purpose port complex spanning Seattle and Tacoma on Puget Sound. | Status: operational | Source: The Northwest Seaport Alliance (NWSA) (2024)</description>
+      <Point>
+        <coordinates>-122.35,47.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-oakland">
+      <name>Port of Oakland</name>
+      <description>Deepwater container port located on the eastern shore of San Francisco Bay in Oakland, California. | Status: operational | Source: Port of Oakland (2024)</description>
+      <Point>
+        <coordinates>-122.31,37.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-montreal">
+      <name>Port of Montreal</name>
+      <description>Deepwater inland seaport located along the St. Lawrence River, 1,600 km inland from the Atlantic Ocean. | Status: operational | Source: Montreal Port Authority (MPA) (2024)</description>
+      <Point>
+        <coordinates>-73.54,45.52,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-manzanillo-mexico">
+      <name>Port of Manzanillo (Mexico)</name>
+      <description>Deepwater commercial seaport on the Pacific coast of Mexico in the state of Colima. | Status: operational | Source: ASIPONA Manzanillo / SEMAR Mexico (2024)</description>
+      <Point>
+        <coordinates>-104.31,19.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-lazaro-cardenas">
+      <name>Port of Lázaro Cárdenas</name>
+      <description>Deepwater seaport at the mouth of the Balsas River on the Pacific coast of Michoacán, Mexico. | Status: operational | Source: ASIPONA Lázaro Cárdenas / CPKC Railway (2024)</description>
+      <Point>
+        <coordinates>-102.18,17.94,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-callao">
+      <name>Port of Callao</name>
+      <description>Natural deepwater harbor on the Pacific coast adjacent to Lima, Peru. | Status: operational | Source: Autoridad Portuaria Nacional del Perú (APN) / DP World (2024)</description>
+      <Point>
+        <coordinates>-77.15,-12.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-paranagua">
+      <name>Port of Paranaguá</name>
+      <description>Estuary seaport located on Paranaguá Bay in the southern Brazilian state of Paraná. | Status: operational | Source: Portos do Paraná / ANTAQ (2024)</description>
+      <Point>
+        <coordinates>-48.51,-25.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-cartagena">
+      <name>Port of Cartagena (SPRC &amp; Contecar)</name>
+      <description>Deepwater sheltered bay port located on the Caribbean coast of Colombia. | Status: operational | Source: Puerto de Cartagena / Supertransporte Colombia (2024)</description>
+      <Point>
+        <coordinates>-75.52,10.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-kingston">
+      <name>Port of Kingston (Kingston Freeport Terminal)</name>
+      <description>Seventh largest natural harbor in the world, located on the south coast of Jamaica. | Status: operational | Source: Port Authority of Jamaica (PAJ) / CMA CGM (2024)</description>
+      <Point>
+        <coordinates>-76.81,17.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-le-havre">
+      <name>Port of Le Havre (HAROPA Port)</name>
+      <description>Deepwater seaport at the mouth of the Seine River on the English Channel in Normandy, France. | Status: operational | Source: HAROPA Port Authority (2024)</description>
+      <Point>
+        <coordinates>0.15,49.48,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-barcelona">
+      <name>Port of Barcelona</name>
+      <description>Commercial seaport located in Barcelona, Catalonia, between the mouth of the Llobregat River and Montjuïc. | Status: operational | Source: Port Authority of Barcelona (2024)</description>
+      <Point>
+        <coordinates>2.17,41.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-marsaxlokk">
+      <name>Malta Freeport (Marsaxlokk)</name>
+      <description>Deepwater container transshipment terminal located on Marsaxlokk Bay in southeastern Malta. | Status: operational | Source: Malta Freeport Authority (2024)</description>
+      <Point>
+        <coordinates>14.54,35.82,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-constanta">
+      <name>Port of Constanța</name>
+      <description>Deepwater commercial seaport on the western coast of the Black Sea, south of the mouth of the Danube River. | Status: operational | Source: Constanța Port Authority / Romanian Ministry of Transport (2024)</description>
+      <Point>
+        <coordinates>28.66,44.15,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-wilhelmshaven">
+      <name>JadeWeserPort (Wilhelmshaven)</name>
+      <description>Deepwater container port and energy terminal complex on the Jade Bight on the North Sea in Wilhelmshaven, Germany. | Status: operational | Source: JadeWeserPort / Uniper / Federal Ministry for Economic Affairs (BMWK) (2024)</description>
+      <Point>
+        <coordinates>8.15,53.59,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ceyhan-marine-terminal">
+      <name>Ceyhan Marine Terminal (Baku-Tbilisi-Ceyhan &amp; Iraq)</name>
+      <description>Major deepwater crude oil tanker loading terminal located on the Gulf of Iskenderun in southern Turkey. | Crude Loading Capacity: 1.5+ million bpd crude export capacity | Status: operational | Source: BOTAŞ International Limited (BIL) / BP Caspian (2024)</description>
+      <Point>
+        <coordinates>35.88,36.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-gladstone">
+      <name>Port of Gladstone (Curtis Island LNG)</name>
+      <description>Natural deepwater harbor and LNG liquefaction island complex in Central Queensland. | LNG Export Volume: ~25 Mtpa LNG to Asia-Pacific | Status: operational | Source: Gladstone Ports Corporation (GPC) / Australian Energy Regulator (2024)</description>
+      <Point>
+        <coordinates>151.27,-23.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-botany-sydney">
+      <name>Port Botany (Sydney)</name>
+      <description>Deepwater container and bulk liquids port located on Botany Bay, 12 km south of downtown Sydney. | Status: operational | Source: NSW Ports (2024)</description>
+      <Point>
+        <coordinates>151.21,-33.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-of-tauranga">
+      <name>Port of Tauranga</name>
+      <description>Natural deepwater port located in the sheltered Tauranga Harbour on the northeast coast of New Zealand&apos;s North Island. | Status: operational | Source: Port of Tauranga Limited / Statistics New Zealand (2024)</description>
+      <Point>
+        <coordinates>176.18,-37.66,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="lane-asia-europe-suez">
+      <name>Asia–Europe Mainline (via Suez Canal)</name>
+      <description>Primary maritime trunk route connecting Shanghai, Ningbo, Shenzhen, and Singapore through the Strait of Malacca, Indian Ocean, Bab el-Mandeb, Suez Canal, and Gibraltar to Rotterdam and Hamburg. | Annual Volume: ~25 million TEU capacity | Status: disrupted | Source: UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>121.6,31.3,0 114.2,22.4,0 103.8,1.3,0 98,5,0 80,6,0 65,10,0 50,12,0 43.3,12.6,0 37,20,0 32.3,30.7,0 25,34.5,0 15,36,0 -5.6,36,0 -9.5,43,0 -4,48.5,0 3.5,51.5,0 4.1,51.9,0 9.9,53.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-asia-europe-cape">
+      <name>Asia–Europe Diverted Mainline (via Cape of Good Hope)</name>
+      <description>Alternative container trunk line routing from East Asian manufacturing ports around the Cape of Good Hope, up the West Coast of Africa, to Northern Europe. | Rerouted Capacity: &gt;60% of Eurasian container flows | Status: operational | Source: UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>121.6,31.3,0 103.8,1.3,0 80,0,0 55,-15,0 32,-30,0 18.5,-34.4,0 5,-25,0 -5,-10,0 -15,15,0 -12,35,0 -9,44,0 3.5,51.5,0 4.1,51.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-transpacific-north">
+      <name>Transpacific Northern Great Circle Expressway</name>
+      <description>Great circle container route crossing the North Pacific between East Asian manufacturing hubs and the West Coast of North America. | Annual Volume: ~22 million TEU/year | Status: operational | Source: UNCTAD (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>121.6,31.3,0 129,35.1,0 140,36,0 160,42,0 180,46,0 180,46,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,46,0 -160,46,0 -140,42,0 -125,38,0 -118.25,33.74,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="lane-transpacific-panama">
+      <name>Transpacific All-Water Corridor (via Panama Canal)</name>
+      <description>All-water container lane traversing the Pacific Ocean, through the Panama Canal, and up the North American eastern seaboard. | Annual Capacity: ~7 million TEU/year | Status: operational | Source: UNCTAD / ACP (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>114.2,22.4,0 135,20,0 160,18,0 180,18,0 180,18,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,18,0 -150,15,0 -110,10,0 -79.9,9.1,0 -75,25,0 -80,32,0 -74.1,40.7,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="lane-transpacific-south">
+      <name>Asia to South America Direct Pacific Trunk Lane</name>
+      <description>Southern Pacific maritime trunk route linking East Asian ports directly with Pacific South America. | Status: operational | Source: UNCTAD / ECLAC (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>121.6,31.3,0 140,15,0 170,5,0 180,0,0 180,0,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,0,0 -150,-10,0 -110,-15,0 -77.3,-11.6,0 -71.6,-33.6,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="lane-gulf-asia-energy">
+      <name>Persian Gulf to East Asia Energy Expressway</name>
+      <description>High-density crude oil and LNG tanker arterial running from the Persian Gulf, through the Strait of Hormuz, across the Indian Ocean, through the Strait of Malacca, and across the South China Sea. | Petroleum Transit: &gt;18 million bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.2,26.7,0 56.3,26.6,0 65,20,0 75,10,0 85,5,0 98,4,0 101.4,2.5,0 103.8,1.3,0 110,10,0 119.8,24.2,0 121.8,30,0 129,35.1,0 139.6,35.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-gulf-india-energy">
+      <name>Persian Gulf to India Crude Shuttle Lane</name>
+      <description>High-density crude oil and gas shuttle lane connecting Saudi Arabia, UAE, Iraq, and Qatar across the Arabian Sea to Gujarat and Maharashtra. | Crude Flow: ~4.5 million bpd to Indian refineries | Status: operational | Source: Indian Ministry of Petroleum and Natural Gas / US EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.2,26.7,0 56.3,26.6,0 62,23,0 69.7,22.75,0 72.95,18.95,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-usgulf-europe-energy">
+      <name>US Gulf to Europe Crude &amp; LNG Shuttle Route</name>
+      <description>Transatlantic energy corridor linking the US Gulf Coast petroleum and LNG export terminals directly to Rotterdam, Le Havre, and Wilhelmshaven. | Transatlantic Energy Flow: &gt;2.0M bpd crude / &gt;60 Mtpa LNG | Status: operational | Source: US Energy Information Administration (EIA) / Eurostat (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-97.4,27.8,0 -93.9,29.7,0 -85,24,0 -75,30,0 -50,40,0 -20,48,0 -5,49,0 4.15,51.95,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-gulf-europe-energy-suez">
+      <name>Persian Gulf to Mediterranean/Europe Tanker Lane (via Red Sea)</name>
+      <description>Key northbound energy corridor from Persian Gulf and Red Sea loading ports through Suez to Europe. | Petroleum Flow: ~4.5 million bpd northbound energy flow | Status: disrupted | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.2,26.7,0 56.3,26.6,0 58,20,0 50,13,0 43.3,12.6,0 38,22,0 32.3,30.7,0 20,35,0 8.9,44.4,0 4.9,43.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-australia-china-bulk">
+      <name>Western Australia to China Iron Ore Trunk Lane</name>
+      <description>Heavy bulk shipping corridor carrying Western Australian iron ore to discharging terminals at Ningbo-Zhoushan, Qingdao, and Shanghai. | Annual Volume: &gt;500 million tonnes iron ore | Status: operational | Source: Pilbara Ports Authority / UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>118.5,-20.3,0 116,-15,0 115.8,-8.5,0 118.5,-3,0 120,10,0 121.5,20,0 121.8,29.9,0 120.3,36.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-australia-eastasia-coal-lng">
+      <name>Eastern Australia to Japan/Korea Coal &amp; LNG Corridor</name>
+      <description>Pacific bulk corridor connecting Newcastle, Hay Point, and Gladstone to Tokyo Bay, Nagoya, Osaka, and Busan. | Annual Volume: &gt;250 million tonnes coal &amp; LNG | Status: operational | Source: Minerals Council of Australia / METI Japan (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>151.8,-32.9,0 149.3,-21.3,0 153,-15,0 155,0,0 150,15,0 142,28,0 139.6,35.4,0 129,35.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-brazil-china-valemax">
+      <name>Brazil to China Valemax Bulk Iron Ore Corridor</name>
+      <description>Inter-oceanic bulk corridor routing Brazilian iron ore across the South Atlantic, around the Cape of Good Hope, across the Indian Ocean and Sunda/Lombok Straits to China. | Annual Volume: &gt;180 million tonnes high-grade ore | Status: operational | Source: Vale S.A. / UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-44.3,-2.5,0 -25,-15,0 -10,-30,0 18.5,-34.4,0 55,-25,0 80,-10,0 104,-5,0 115.8,-8.5,0 120,10,0 121.8,29.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-westafrica-china-bulk">
+      <name>West Africa to China Bauxite &amp; Crude Corridor</name>
+      <description>Heavy bulk shipping artery connecting Guinea, Nigeria, and Angola around the Cape of Good Hope across the Indian Ocean to China. | Bauxite Flow: &gt;100 million tonnes bauxite/yr | Status: operational | Source: UNCTAD / Chinese Customs Administration (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-13.3,9.4,0 4,6.4,0 13.2,-8.8,0 18.5,-34.4,0 55,-25,0 80,-10,0 101.4,2.5,0 114.2,22.4,0 120.3,36.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-blacksea-med-grain">
+      <name>Black Sea to Mediterranean Grain &amp; Crude Corridor</name>
+      <description>Crucial commodity corridor running from the Black Sea ports (Novorossiysk, Odesa, Constanta) through the Bosporus and Dardanelles into the Mediterranean basin. | Grain &amp; Petroleum Volume: &gt;60 million tonnes grain / ~1.5M bpd oil | Status: operational | Source: UN Food and Agriculture Organization (FAO) / US EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>37.8,44.7,0 30.8,46.5,0 29,41.1,0 26.2,40,0 24,36,0 32.3,31.2,0 15,36,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-transatlantic-north">
+      <name>North Atlantic Container Expressway</name>
+      <description>Direct deepwater container corridor spanning the North Atlantic Ocean between Northern Europe and North America. | Annual Volume: ~7.5 million TEU/year | Status: operational | Source: UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>4.15,51.95,0 -5,49,0 -30,45,0 -50,42,0 -65,41,0 -74.15,40.68,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-northern-sea-route">
+      <name>Northern Sea Route (NSR Arctic Corridor)</name>
+      <description>Arctic maritime corridor traversing the Russian Exclusive Economic Zone from the Barents Sea (Murmansk/Novaya Zemlya) across the Kara, Laptev, and East Siberian seas to the Bering Strait. | Cargo Volume: 36.2 million tonnes (2023) | Status: operational | Source: Rosatom Northern Sea Route Directorate (2024)</description>
+      <MultiGeometry>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>33,69,0 55,71,0 73,73,0 90,76,0 120,76.5,0 150,75,0 175,68,0 180,67.32,0</coordinates>
+        </LineString>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-180,67.32,0 -168.9,65.8,0</coordinates>
+        </LineString>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark id="lane-mediterranean-trunk">
+      <name>Mediterranean Sea East-West Trunk Corridor</name>
+      <description>Central Mediterranean shipping corridor spanning the length of the sea from Gibraltar to Egypt. | Status: operational | Source: European Maritime Safety Agency (EMSA) / UNCTAD (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-5.5,35.9,0 2,37,0 10,37.5,0 14.5,35.8,0 23.6,35.5,0 32.3,31.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="lane-south-atlantic-route">
+      <name>South Atlantic Transatlantic Corridor</name>
+      <description>South Atlantic trade lane linking Brazil and the River Plate with European ports. | Status: operational | Source: UNCTAD / ANTAQ (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-46.3,-24,0 -35,-10,0 -20,10,0 -12,30,0 -9.5,43,0 4.15,51.95,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="port-skikda">
+      <name>Port of Skikda</name>
+      <description>Algeria&apos;s principal hydrocarbon export port, serving the Skikda refinery and the GL1K liquefaction complex, with general cargo and container terminals alongside. | Annual throughput: 24.3 Mt (2024) | Status: operational | Source: Maghreb Info / EPS communiqué (2024)</description>
+      <Point>
+        <coordinates>6.9083,36.8833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-bejaia">
+      <name>Port of Béjaïa</name>
+      <description>Mixed hydrocarbon, container and bulk port at the mouth of the Soummam valley, and the maritime outlet for the Tala Hamza mining project inland. | Annual throughput: 14.3 Mt (2025) | Status: operational | Source: EPB (2025)</description>
+      <Point>
+        <coordinates>5.0833,36.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-arzew-bethioua">
+      <name>Port of Arzew &amp; Bethioua Hydrocarbon Terminal</name>
+      <description>Dedicated hydrocarbon port complex east of Oran comprising the Arzew and Bethioua terminals, serving the GL1Z, GL2Z and GL3Z liquefaction trains and the RA1Z refinery. | Function: LNG and hydrocarbon export complex | Status: operational | Source: EPAr (2026)</description>
+      <Point>
+        <coordinates>-0.3,35.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-oran">
+      <name>Port of Oran</name>
+      <description>Second city port of Algeria, handling grain and solid bulk imports, containers, and the largest passenger and vehicle ferry traffic in the country. | Annual freight: 10.11 Mt (2023, -5% y/y) | Status: operational | Source: Entreprise Portuaire d&apos;Oran (EPO) (2023)</description>
+      <Point>
+        <coordinates>-0.6417,35.7083,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-algiers">
+      <name>Port of Algiers</name>
+      <description>The capital&apos;s port, handling containers, general cargo and passenger traffic in the centre of Algiers bay. | Operator: Entreprise Portuaire d&apos;Alger (EPAL) | Status: operational | Source: Groupe Services Portuaires (SERPORT) (2026)</description>
+      <Point>
+        <coordinates>3.0667,36.7667,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-djen-djen">
+      <name>Port of Djen-Djen</name>
+      <description>Deepwater port at Jijel with the largest natural draft on the Algerian coast, positioned for container and transhipment growth. | Operator: Entreprise Portuaire de Djen-Djen (EPJ) | Status: operational | Source: Groupe Services Portuaires (SERPORT) (2026)</description>
+      <Point>
+        <coordinates>5.8833,36.8167,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-annaba">
+      <name>Port of Annaba</name>
+      <description>Eastern bulk port serving the El Hadjar steel complex and the phosphate export chain from Tébessa. | Operator: Entreprise Portuaire d&apos;Annaba (EPAN) | Status: operational | Source: Algérie Eco (2026)</description>
+      <Point>
+        <coordinates>7.7667,36.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-mostaganem">
+      <name>Port of Mostaganem</name>
+      <description>Western secondary port handling bulk, general cargo and a share of regional container traffic. | Operator: Entreprise Portuaire de Mostaganem (EPM) | Status: operational | Source: Groupe Services Portuaires (SERPORT) (2026)</description>
+      <Point>
+        <coordinates>0.0833,35.9333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-ghazaouet">
+      <name>Port of Ghazaouet</name>
+      <description>Small far-western port near the Moroccan border, handling general cargo, bulk and passenger sailings to Spain. | Operator: Entreprise Portuaire de Ghazaouet (EPG) | Status: operational | Source: Groupe Services Portuaires (SERPORT) (2026)</description>
+      <Point>
+        <coordinates>-1.8667,35.1,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

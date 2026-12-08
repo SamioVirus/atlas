@@ -1,0 +1,1079 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Global Energy Infrastructure (Oil, Gas, LNG, Nuclear, Coal, Power)</name>
+    <Placemark id="transmed-pipeline">
+      <name>TransMed Pipeline (Enrico Mattei)</name>
+      <description>Major natural gas pipeline corridor linking Hassi R&apos;Mel in Algeria through Tunisia and the Mediterranean Sea to Sicily and mainland Italy. | Commodity: Natural Gas | Capacity: 33.5 bcm/year | Capacity: 33.5 bcm/year | Status: operational | Source: Snam / Eni SpA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.25,32.93,0 5,34,0 7.5,35.5,0 10,36.5,0 11.04,37.05,0 12.58,37.65,0 14.5,38,0 15.65,38.19,0 15.5,39.5,0 14.2,41,0 12.5,42,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="medgaz-pipeline">
+      <name>Medgaz Pipeline</name>
+      <description>Deepwater subsea natural gas pipeline running directly from Beni Saf on the Algerian coast to Almería in Andalusia, Spain. | Commodity: Natural Gas | Capacity: 10.5 bcm/year | Capacity: 10.5 bcm/year | Status: operational | Source: Medgaz SA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.25,32.93,0 0.5,34.5,0 -1.38,35.3,0 -1.8,36,0 -2.46,36.83,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="maghreb-europe-pipeline">
+      <name>Maghreb-Europe Gas Pipeline (GME / Pedro Duran Farell)</name>
+      <description>Major natural gas pipeline connecting Hassi R&apos;Mel through northern Morocco, across the Strait of Gibraltar to Cordoba, Spain. | Commodity: Natural Gas | Capacity: 13.5 bcm/year (Nominal capacity) | Capacity: 13.5 bcm/year (Nominal capacity) | Status: inactive | Source: Oxford Institute for Energy Studies (OIES) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.25,32.93,0 -0.5,33.8,0 -2.1,34.4,0 -4.5,34.6,0 -5.5,35.2,0 -5.8,35.8,0 -5.6,36.1,0 -4.8,37.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="greenstream-pipeline">
+      <name>Greenstream Pipeline</name>
+      <description>Underwater natural gas pipeline connecting the Mellitah gas treatment facility in western Libya across the Mediterranean seabed to Gela in Sicily. | Commodity: Natural Gas | Capacity: 11.0 bcm/year (Nominal capacity; runs ~3-5 bcm/yr) | Capacity: 11.0 bcm/year (Nominal capacity; runs ~3-5 bcm/yr) | Status: operational | Source: Eni SpA / Snam (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>12.25,32.88,0 12.8,34,0 13.5,35.5,0 14.25,37.05,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="nord-stream-system">
+      <name>Nord Stream 1 &amp; 2 System (Sabotaged / Inactive)</name>
+      <description>Subsea Baltic gas transmission corridor running from Vyborg and Ust-Luga in Russia to Lubmin near Greifswald, Germany. | Commodity: Natural Gas | Capacity: 110 bcm/year (Designed total; 0 bcm/yr active) | Capacity: 110 bcm/year (Designed total; 0 bcm/yr active) | Status: damaged | Source: Federal Network Agency (BNetzA) / Global Energy Monitor (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>28.75,60.55,0 26,59.8,0 21,58,0 18,56,0 15.5,55.2,0 13.65,54.15,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="yamal-europe-pipeline">
+      <name>Yamal-Europe Pipeline</name>
+      <description>Trans-European natural gas transmission line connecting Russian Arctic gas fields via Belarus and Poland to eastern Germany. | Commodity: Natural Gas | Capacity: 32.9 bcm/year | Capacity: 32.9 bcm/year | Status: sanctioned | Source: Gaz-System SA / IEA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>73.5,67.5,0 65,61,0 52,56,0 37.6,55.7,0 31,54.8,0 27.5,53.9,0 23.5,52.8,0 19,52.4,0 14.6,52.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="druzhba-pipeline-system">
+      <name>Druzhba Crude Oil Pipeline Network</name>
+      <description>Massive transcontinental crude oil network starting at Almetyevsk in Tatarstan, running through Belarus and branching toward Central Europe. | Commodity: Crude Oil (Urals / KEBCO) | Capacity: 1.4 million bpd | Capacity: 1.4 million bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>52.3,54.9,0 46,53.2,0 36,52.9,0 29.2,52,0 23.5,52.8,0 19,52.4,0 14.3,53.05,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="turkstream-pipeline">
+      <name>TurkStream Gas Pipeline</name>
+      <description>Subsea natural gas pipeline from Anapa on Russia Black Sea coast across the seabed to Kıyıköy in Turkish Thrace, extending via the Balkans to Hungary. | Commodity: Natural Gas | Capacity: 31.5 bcm/year | Capacity: 31.5 bcm/year | Status: operational | Source: BOTAŞ / Gazprom (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>37.3,44.9,0 35,43.5,0 32,42.5,0 28.1,41.6,0 26,42,0 22,43.5,0 19,46,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="southern-gas-corridor-tap-tanap">
+      <name>Southern Gas Corridor (TANAP &amp; TAP)</name>
+      <description>Integrated strategic gas transmission corridor connecting the Shah Deniz offshore field in Azerbaijan through Georgia, Turkey, Greece, and Albania to southern Italy. | Commodity: Natural Gas | Capacity: 16.0 bcm/year (TANAP: 16-31 bcm; TAP: 10-20 bcm) | Capacity: 16.0 bcm/year (TANAP: 16-31 bcm; TAP: 10-20 bcm) | Status: operational | Source: Trans Adriatic Pipeline AG / European Commission (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>49.8,40.4,0 44.8,41.7,0 42,41.5,0 32.8,39.9,0 27.5,41,0 24,41,0 20.5,40.5,0 18.5,40.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="baku-tbilisi-ceyhan-pipeline">
+      <name>Baku-Tbilisi-Ceyhan (BTC) Oil Pipeline</name>
+      <description>Landmark crude pipeline pumping oil from the Caspian Sea (Sangachal) via Georgia to the Ceyhan marine terminal on the Mediterranean. | Commodity: Light Sweet Crude Oil (Azeri Light / BTC Blend) | Capacity: 1.2 million bpd | Capacity: 1.2 million bpd | Status: operational | Source: BP plc / SOCAR (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>49.47,40.18,0 45,41.4,0 44.8,41.7,0 43,41.2,0 40,39.5,0 37,38,0 35.82,36.88,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="caspian-pipeline-consortium-cpc">
+      <name>Caspian Pipeline Consortium (CPC) Blend Pipeline</name>
+      <description>Strategic export pipeline conveying crude from super-giant fields in western Kazakhstan across southern Russia to the Black Sea coast. | Commodity: CPC Blend Crude Oil | Capacity: 1.65 million bpd | Capacity: 1.65 million bpd | Status: operational | Source: Caspian Pipeline Consortium / Chevron (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>53.4,46.1,0 51.8,47.1,0 48,46.3,0 44,45.5,0 40,45.3,0 37.64,44.66,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="power-of-siberia-gas-pipeline">
+      <name>Power of Siberia 1 Gas Pipeline</name>
+      <description>Massive East Siberian natural gas pipeline running from the Chayanda and Kovykta fields through Yakutia and the Amur region to China. | Commodity: Natural Gas | Capacity: 38.0 bcm/year | Capacity: 38.0 bcm/year | Status: operational | Source: Gazprom / CNPC (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>105.5,54.5,0 114.5,60.5,0 120,58,0 125,54,0 127.5,50.3,0 126.6,45.7,0 117.2,39.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="espo-oil-pipeline">
+      <name>Eastern Siberia–Pacific Ocean (ESPO) Oil Pipeline</name>
+      <description>Transcontinental crude oil pipeline connecting Siberian oil fields across the Russian Far East to China (Daqing) and the Pacific port of Kozmino. | Commodity: ESPO Blend Crude Oil | Capacity: 1.6 million bpd (80 Mt/year) | Capacity: 1.6 million bpd (80 Mt/year) | Status: operational | Source: Transneft / EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>98,56.5,0 106,56,0 118,57.5,0 124,53.9,0 130,51.5,0 133,48,0 133,42.7,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="central-asia-china-gas-pipeline">
+      <name>Central Asia–China Gas Pipeline (Lines A/B/C)</name>
+      <description>Multi-line natural gas pipeline system running from the Galkynysh and Bagtyyarlyk gas fields in Turkmenistan through Uzbekistan and southern Kazakhstan to Khorgos, Xinjiang. | Commodity: Natural Gas | Capacity: 55.0 bcm/year | Capacity: 55.0 bcm/year | Status: operational | Source: CNPC / IEA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>63,37.5,0 64.5,39.5,0 69,41.5,0 74.5,42.8,0 77,43.5,0 80.4,44.2,0 87.6,43.8,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="petroline-east-west-pipeline">
+      <name>Petroline (East-West Crude Pipeline)</name>
+      <description>Dual crude oil pipeline extending 1,200 km across the Arabian Peninsula from Abqaiq processing hub to the Red Sea port of Yanbu. | Commodity: Arabian Light / Heavy Crude Oil | Capacity: 5.0 million bpd | Capacity: 5.0 million bpd | Status: operational | Source: Saudi Aramco / EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.2,25.9,0 46.7,24.7,0 42,24,0 38.05,24.08,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="habshan-fujairah-pipeline">
+      <name>Habshan–Fujairah Crude Pipeline (ADCOP)</name>
+      <description>Abu Dhabi Crude Oil Pipeline (ADCOP) conveying onshore Murban crude to the Port of Fujairah on the Gulf of Oman. | Commodity: Murban Crude Oil | Capacity: 1.8 million bpd | Capacity: 1.8 million bpd | Status: operational | Source: ADNOC / EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>53.7,23.7,0 54.8,24.2,0 55.8,24.8,0 56.33,25.18,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="sumed-pipeline">
+      <name>Suez-Mediterranean (SUMED) Pipeline</name>
+      <description>Crude pipeline corridor traversing Egypt from the Gulf of Suez to the Mediterranean coast west of Alexandria. | Commodity: Crude Oil | Capacity: 2.5 million bpd | Capacity: 2.5 million bpd | Status: operational | Source: SUMED / EIA (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>32.35,29.6,0 31.2,30,0 30.4,30.7,0 29.65,31.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="trans-mountain-pipeline">
+      <name>Trans Mountain Pipeline &amp; Expansion (TMX)</name>
+      <description>Trans-Rocky pipeline carrying heavy crude and refined products from Edmonton, Alberta across British Columbia to Burnaby/Vancouver. | Commodity: Western Canadian Select (WCS) / Synthetic Crude / Products | Capacity: 890,000 bpd | Capacity: 890,000 bpd | Status: operational | Source: Canada Energy Regulator (CER) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-113.5,53.53,0 -116.5,53.5,0 -118,52.87,0 -120.3,50.67,0 -121.4,49.38,0 -122.95,49.28,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="enbridge-mainline-line5">
+      <name>Enbridge Mainline &amp; Line 5</name>
+      <description>Comprehensive cross-border pipeline network linking Edmonton and Hardisty (Alberta) across the US Midwest to Sarnia and Montreal. | Commodity: Crude Oil &amp; Natural Gas Liquids (NGLs) | Capacity: 3.1 million bpd (System total; Line 5: 540k bpd) | Capacity: 3.1 million bpd (System total; Line 5: 540k bpd) | Status: operational | Source: Enbridge / Canada Energy Regulator (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-111.3,52.6,0 -104.6,50.4,0 -97.1,49.8,0 -92.1,46.8,0 -84.7,45.8,0 -82.4,42.98,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="colonial-pipeline">
+      <name>Colonial Pipeline System</name>
+      <description>Vital fuel pipeline system running from Houston and Texas Gulf Coast refineries through the American South to New York Harbor. | Commodity: Refined Products (Gasoline, Diesel, Jet Fuel A) | Capacity: 2.5 million bpd | Capacity: 2.5 million bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-95.36,29.76,0 -91.18,30.45,0 -86.8,33.5,0 -84.38,33.75,0 -80.84,35.22,0 -77.43,37.54,0 -74.17,40.73,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="viking-link-hvdc">
+      <name>Viking Link HVDC Interconnector</name>
+      <description>High-voltage direct current (HVDC) electricity link spanning the North Sea between Lincolnshire in the UK and southern Jutland in Denmark. | Commodity: High-Voltage Direct Current (HVDC) Electricity | Capacity: 1,400 MW (1.4 GW) | Capacity: 1,400 MW (1.4 GW) | Status: operational | Source: National Grid / Energinet (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-0.18,52.92,0 2.5,54.5,0 6,55.5,0 9.15,55.45,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="north-sea-link-hvdc">
+      <name>North Sea Link HVDC</name>
+      <description>Subsea direct current electricity cable crossing the North Sea between Northumberland and Suldal, Norway. | Commodity: HVDC Renewable Electricity | Capacity: 1,400 MW (1.4 GW) | Capacity: 1,400 MW (1.4 GW) | Status: operational | Source: Statnett / National Grid (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-1.52,55.13,0 1,56.5,0 4,58,0 6.22,59.48,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="itaipu-transmission-system">
+      <name>Itaipu Hydroelectric Bi-National Power Grid</name>
+      <description>High-voltage AC and HVDC transmission corridors transmitting power from the Itaipu megaproject to São Paulo and Asunción. | Commodity: Hydroelectric Power | Capacity: 14,000 MW (14 GW) | Capacity: 14,000 MW (14 GW) | Status: operational | Source: Itaipu Binacional (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-54.59,-25.41,0 -51,-24,0 -47.5,-23.5,0 -46.63,-23.55,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ras-laffan-lng">
+      <name>Ras Laffan Industrial City (QatarEnergy LNG)</name>
+      <description>Massive world-scale LNG complex in northern Qatar with 14 mega-trains processing non-associated gas from the giant North Field. | Commodity: Liquefied Natural Gas (LNG), Condensate, Helium, LPG | Capacity: 77.0 mtpa (Expanding to 142 mtpa) | Capacity: 77.0 mtpa (Expanding to 142 mtpa) | Status: operational | Source: QatarEnergy / GIIGNL (2024)</description>
+      <Point>
+        <coordinates>51.58,25.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="sabine-pass-lng">
+      <name>Sabine Pass LNG Export Terminal</name>
+      <description>Major 6-train LNG liquefaction terminal located on the Sabine Pass deepwater channel in Cameron Parish, Louisiana. | Commodity: Liquefied Natural Gas (LNG) | Capacity: 30.0 mtpa (~40 bcm/yr equivalent) | Capacity: 30.0 mtpa (~40 bcm/yr equivalent) | Status: operational | Source: Cheniere Energy / U.S. Department of Energy (2024)</description>
+      <Point>
+        <coordinates>-93.87,29.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="freeport-lng">
+      <name>Freeport LNG Export Terminal</name>
+      <description>Preeminent Texas Gulf Coast LNG export facility utilizing electric motor-driven compressors to lower carbon intensity. | Commodity: Liquefied Natural Gas (LNG) | Capacity: 15.0 mtpa | Capacity: 15.0 mtpa | Status: operational | Source: U.S. Department of Energy (DOE) (2024)</description>
+      <Point>
+        <coordinates>-95.31,28.94,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gorgon-lng">
+      <name>Gorgon LNG &amp; Carbon Capture Facility</name>
+      <description>Mega-scale offshore gas processing and LNG liquefaction complex located on Barrow Island off the Pilbara coast of Western Australia. | Commodity: Liquefied Natural Gas (LNG), Domestic Gas, Condensate | Capacity: 15.6 mtpa (plus 300 TJ/d domestic gas) | Capacity: 15.6 mtpa (plus 300 TJ/d domestic gas) | Status: operational | Source: Chevron / Australian Energy Market Operator (2024)</description>
+      <Point>
+        <coordinates>115.4,-20.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="yamal-lng">
+      <name>Yamal LNG Export Terminal (Sabetta)</name>
+      <description>Integrated gas field and Arctic liquefaction plant located at Port Sabetta on the Yamal Peninsula in northern Russia. | Commodity: Liquefied Natural Gas (LNG), Gas Condensate | Capacity: 17.5 mtpa | Capacity: 17.5 mtpa | Status: operational | Source: Novatek / TotalEnergies (2024)</description>
+      <Point>
+        <coordinates>71.85,71.27,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="wilhelmshaven-lng-fsru">
+      <name>Wilhelmshaven LNG Terminal (FSRU Höegh Esperanza)</name>
+      <description>Deepwater floating LNG regasification terminal located at the Voslapper Groden jetty in Wilhelmshaven, Germany. | Commodity: Regasified Natural Gas | Capacity: 7.5 bcm/year (5.5 mtpa) | Capacity: 7.5 bcm/year (5.5 mtpa) | Status: operational | Source: German Federal Ministry (BMWK) / Uniper (2024)</description>
+      <Point>
+        <coordinates>8.15,53.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gate-terminal-rotterdam">
+      <name>Gate Terminal (Rotterdam LNG Hub)</name>
+      <description>Major land-based LNG receiving terminal with four storage tanks and deepwater berths for Q-Max supertankers on the Maasvlakte. | Commodity: Regasified Natural Gas &amp; Small-Scale LNG | Capacity: 16.0 bcm/year (Expanding to 20 bcm/yr) | Capacity: 16.0 bcm/year (Expanding to 20 bcm/yr) | Status: operational | Source: Gate Terminal / Gasunie (2024)</description>
+      <Point>
+        <coordinates>4.07,51.96,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="incheon-lng-terminal">
+      <name>Incheon LNG Receiving Terminal (KOGAS)</name>
+      <description>Massive coastal LNG regasification terminal on Songdo Island in Incheon, providing gas to western South Korea. | Commodity: Regasified Natural Gas | Capacity: 38.0 mtpa sendout capacity | Capacity: 38.0 mtpa sendout capacity | Status: operational | Source: Korea Gas Corporation (KOGAS) (2024)</description>
+      <Point>
+        <coordinates>126.61,37.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="futtsu-lng-terminal">
+      <name>Futtsu LNG Terminal (Tokyo Bay Power Anchor)</name>
+      <description>Extensive Tokyo Bay LNG import and regasification complex feeding one of the planet largest gas-fired power stations. | Commodity: Liquefied Natural Gas &amp; Electricity | Capacity: 11.0 mtpa | Capacity: 11.0 mtpa | Status: operational | Source: JERA / METI Japan (2024)</description>
+      <Point>
+        <coordinates>139.84,35.34,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="permian-super-basin">
+      <name>Permian Basin (Delaware &amp; Midland Basins)</name>
+      <description>Vast multi-stacked hydrocarbon basin spanning western Texas and southeastern New Mexico, representing the global epicenter of hydraulic fracturing and horizontal drilling. | Commodity: Light Sweet Crude (WTI) / Associated Gas / NGLs | Capacity: 6.3 million bpd oil + 24 bcf/d gas | Capacity: 6.3 million bpd oil + 24 bcf/d gas | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-104.8,32.8,0 -103,33.2,0 -101.4,32.6,0 -101.2,31,0 -102.5,30.5,0 -104.2,30.8,0 -105,31.8,0 -104.8,32.8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="ghawar-field-complex">
+      <name>Ghawar Oil Field</name>
+      <description>Legendary super-giant carbonate anticlinal oil field in the Eastern Province of Saudi Arabia, discovered in 1948 and producing continuously since 1951. | Commodity: Arab Light Crude Oil (34° API) | Capacity: 3.8 million bpd | Capacity: 3.8 million bpd | Status: operational | Source: Saudi Aramco Base Prospectus / EIA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>49.1,26.1,0 49.6,25.8,0 49.5,24.5,0 49.1,23.9,0 48.6,24.2,0 48.7,25.4,0 49.1,26.1,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="north-field-south-pars">
+      <name>North Field / South Pars Super-Giant Gas Field</name>
+      <description>Massive Persian Gulf offshore gas reservoir discovered in 1971, bisected by the maritime boundary between Qatar and Iran. | Commodity: Non-Associated Natural Gas, Condensate, Helium, LPG | Capacity: &gt;30 bcf/day combined production | Capacity: &gt;30 bcf/day combined production | Status: operational | Source: International Energy Agency (IEA) / EIA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>51.2,26.8,0 52.5,27.2,0 52.8,26.5,0 52,25.5,0 51,25.8,0 51.2,26.8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="west-siberian-petroleum-basin">
+      <name>West Siberian Petroleum Basin (Urengoy / Yamburg / Samotlor)</name>
+      <description>Massive sedimentary basin occupying 2.2 million km² between the Ural Mountains and the Yenisey River in central-northern Russia. | Commodity: Natural Gas, Associated Gas, Siberian Light / Urals Crude | Capacity: &gt;450 bcm/year gas + 4m bpd oil | Capacity: &gt;450 bcm/year gas + 4m bpd oil | Status: operational | Source: Gazprom / U.S. Geological Survey (USGS) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>68,68,0 78,67.5,0 82,62,0 76,58,0 65,59,0 68,68,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="orinoco-heavy-oil-belt">
+      <name>Orinoco Heavy Oil Belt (Faja Petrolífera del Orinoco)</name>
+      <description>Extensive 55,000 km² strip on the northern bank of the Orinoco River containing the world largest deposits of extra-heavy bitumen and crude oil. | Commodity: Extra-Heavy Bitumen / Merey 16 Blend | Capacity: ~800k bpd current (Historical peak ~1.8m bpd) | Capacity: ~800k bpd current (Historical peak ~1.8m bpd) | Status: operational | Source: OPEC Annual Statistical Bulletin / EIA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-66.5,9.2,0 -63,9.4,0 -62.2,8.6,0 -64.5,8.1,0 -66.8,8.4,0 -66.5,9.2,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="santos-basin-presalt">
+      <name>Santos Basin Pre-Salt Deepwater Province (Búzios &amp; Tupi)</name>
+      <description>Offshore sedimentary basin located ~200 km off the coast of São Paulo and Rio de Janeiro in ultra-deep Atlantic waters. | Commodity: Medium Light Sweet Crude (28-30° API), Associated Gas | Capacity: 2.8 million bpd oil + 100 million m³/d gas | Capacity: 2.8 million bpd oil + 100 million m³/d gas | Status: operational | Source: ANP (Agência Nacional do Petróleo) / Petrobras (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-45.5,-24.5,0 -42,-23.8,0 -41.5,-25.5,0 -44,-26.8,0 -45.5,-24.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="stabroek-block-liza">
+      <name>Stabroek Block (Liza / Payara / Yellowtail Deepwater)</name>
+      <description>Deepwater offshore exploration block spanning 26,800 km² located approximately 200 km off the coast of Guyana. | Commodity: Light Sweet Crude (32° API) | Capacity: 650,000 bpd (Targeting &gt;1.2m bpd by 2027) | Capacity: 650,000 bpd (Targeting &gt;1.2m bpd by 2027) | Status: operational | Source: Guyana Ministry of Natural Resources / ExxonMobil (2024)</description>
+      <Point>
+        <coordinates>-57,7.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="leviathan-gas-field">
+      <name>Leviathan Offshore Gas Field</name>
+      <description>Deepwater natural gas field located in 1,640 meters of water roughly 130 km west of Haifa in the Mediterranean Sea. | Commodity: Natural Gas, Condensate | Capacity: 12.0 bcm/year (Expanding to 14-21 bcm/yr) | Capacity: 12.0 bcm/year (Expanding to 14-21 bcm/yr) | Status: operational | Source: Israel Ministry of Energy / Chevron (2024)</description>
+      <Point>
+        <coordinates>32.89,32.95,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="jamnagar-refinery-complex">
+      <name>Jamnagar Refinery Complex</name>
+      <description>Mega-scale petrochemical and petroleum refining city located on the Gulf of Kutch in Gujarat, India, with dedicated marine berths and captive power. | Commodity: Gasoline, Ultra-Low Sulfur Diesel, Jet Fuel, Petrochemicals | Capacity: 1,240,000 bpd (1.24m bpd) | Refining Capacity: 1.24 million bpd (World Largest) | Status: operational | Source: Reliance Industries / Ministry of Petroleum &amp; Natural Gas (India) (2024)</description>
+      <Point>
+        <coordinates>69.87,22.35,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ulsan-refinery-complex">
+      <name>Ulsan Petroleum Refinery Complex</name>
+      <description>Extensive refining and aromatics manufacturing facility in Ulsan on the southeast coast of South Korea. | Commodity: Gasoline, Diesel, Naphtha, Jet Fuel, Bunker Oil | Capacity: 840,000 bpd | Capacity: 840,000 bpd | Status: operational | Source: SK Innovation / Korea Petroleum Association (2024)</description>
+      <Point>
+        <coordinates>129.35,35.51,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="port-arthur-refinery">
+      <name>Port Arthur Refinery</name>
+      <description>Massive crude oil processing facility in Port Arthur, Texas, configured to run heavy sour crude grades with advanced coking units. | Commodity: Motor Gasoline, Ultra-Low Sulfur Diesel, Aviation Fuels | Capacity: 630,000 bpd | Capacity: 630,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) / Motiva (2024)</description>
+      <Point>
+        <coordinates>-93.97,29.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="jurong-island-refining-hub">
+      <name>Jurong Island Refining &amp; Petrochemical Hub</name>
+      <description>Artificial petrochemical island agglomerating over 100 global energy companies, world-scale cracking units, and cavern storage. | Commodity: Marine Bunker Fuel, Jet Fuel A-1, Naphtha, Petrochemicals | Capacity: 1,350,000 bpd (Combined hub capacity) | Capacity: 1,350,000 bpd (Combined hub capacity) | Status: operational | Source: Economic Development Board (EDB Singapore) / IEA (2024)</description>
+      <Point>
+        <coordinates>103.71,1.27,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="schwedt-refinery-pck">
+      <name>PCK Raffinerie Schwedt</name>
+      <description>Strategically vital inland crude oil refinery in northeast Germany near the Polish border. | Commodity: Gasoline, Diesel, Heating Oil, Kerosene for Berlin-Brandenburg Airport | Capacity: 230,000 bpd (11.5 Mt/year) | Capacity: 230,000 bpd (11.5 Mt/year) | Status: operational | Source: Federal Ministry for Economic Affairs (BMWK) / PCK (2024)</description>
+      <Point>
+        <coordinates>14.33,53.07,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="zaporizhzhia-npp">
+      <name>Zaporizhzhia Nuclear Power Plant (ZNPP)</name>
+      <description>Massive 6-reactor nuclear power complex situated on the southern bank of the Kakhovka Reservoir (Dnieper River) in Enerhodar, southeastern Ukraine. | Commodity: Nuclear Electricity (VVER-1000) | Capacity: 6,000 MWe (6 x VVER-1000/V-320) | Generation Capacity: 5,700 MWe Net (6 Reactors; Cold Shutdown) | Status: inactive | Source: International Atomic Energy Agency (IAEA) (2024)</description>
+      <Point>
+        <coordinates>34.58,47.51,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="barakah-nuclear-plant">
+      <name>Barakah Nuclear Energy Plant</name>
+      <description>Four-unit nuclear power station located in the Al Dhafra region of Abu Dhabi on the coast of the Arabian Gulf. | Commodity: Nuclear Baseload Power | Capacity: 5,600 MWe (4 x APR-1400) | Capacity: 5,600 MWe (4 x 1,400 MWe Units) | Status: operational | Source: Emirates Nuclear Energy Corporation (ENEC) / IAEA PRIS (2024)</description>
+      <Point>
+        <coordinates>52.23,23.97,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="akkuyu-nuclear-plant">
+      <name>Akkuyu Nuclear Power Plant (Under Construction)</name>
+      <description>Large four-unit nuclear generating complex under construction at Büyükeceli in Mersin Province on Turkey southern Mediterranean coast. | Commodity: Nuclear Power (VVER-1200) | Capacity: 4,800 MWe (4 x VVER-1200) | Capacity: 4,800 MWe (4 x VVER-1200) | Status: under_construction | Source: IAEA Power Reactor Information System (PRIS) / Rosatom (2024)</description>
+      <Point>
+        <coordinates>33.54,36.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bruce-nuclear-generating-station">
+      <name>Bruce Nuclear Generating Station</name>
+      <description>World-class 8-reactor nuclear generating facility situated on the eastern shore of Lake Huron in Tiverton, Ontario. | Commodity: Nuclear Baseload Power, Medical Isotopes (Co-60) | Capacity: 6,550 MWe (8 x CANDU-6) | Capacity: 6,550 MWe (8 x CANDU-6) | Status: operational | Source: Canadian Nuclear Safety Commission (CNSC) / Bruce Power (2024)</description>
+      <Point>
+        <coordinates>-81.6,44.33,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gravelines-nuclear-power-station">
+      <name>Gravelines Nuclear Power Station</name>
+      <description>Six-reactor nuclear generating complex situated in Nord department on the coast of the English Channel/North Sea. | Commodity: Nuclear Baseload Electricity | Capacity: 5,460 MWe (6 x 910 MWe PWR) | Capacity: 5,460 MWe (6 x 910 MWe PWR) | Status: operational | Source: EDF / Autorité de Sûreté Nucléaire (ASN) (2024)</description>
+      <Point>
+        <coordinates>2.13,51.01,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bowen-basin-met-coal">
+      <name>Bowen Basin Metallurgical Coal Province</name>
+      <description>Expansive 60,000 km² sedimentary coal basin in central Queensland, connected via heavy-haul rail to Hay Point and Abbot Point ports. | Commodity: Premium Hard Coking Coal, Pulverized Coal Injection (PCI), Thermal Coal | Capacity: &gt;150 million tonnes/year met coal export | Capacity: &gt;150 million tonnes/year met coal export | Status: operational | Source: Queensland Resources Council / Australian Department of Industry (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>147.5,-20.5,0 149,-21.8,0 150,-24.5,0 148.5,-25.5,0 147,-23.5,0 147.5,-20.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="richards-bay-coal-terminal">
+      <name>Richards Bay Coal Terminal (RBCT)</name>
+      <description>Deepwater coal export terminal on the Indian Ocean coast of KwaZulu-Natal, South Africa. | Commodity: Thermal Coal (RB1 / RB3 grade), Anthracite | Capacity: 91.0 million tonnes/year (Runs ~50-70 Mt/yr due to rail constraints) | Capacity: 91.0 million tonnes/year (Runs ~50-70 Mt/yr due to rail constraints) | Status: operational | Source: Richards Bay Coal Terminal / Minerals Council South Africa (2024)</description>
+      <Point>
+        <coordinates>32.04,-28.81,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="powder-river-basin-coal">
+      <name>Powder River Basin (PRB)</name>
+      <description>Massive structural coal basin located in northeastern Wyoming and southeastern Montana. | Commodity: Low-Sulfur Sub-Bituminous Coal (8,400–8,800 BTU/lb) | Capacity: &gt;250 million tonnes/year | Capacity: &gt;250 million tonnes/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-106.8,45.8,0 -104.8,45.5,0 -104.5,43.2,0 -106.2,43,0 -107,44.5,0 -106.8,45.8,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="urengoy-pomary-uzhhorod-pipeline">
+      <name>Urengoy–Pomary–Uzhhorod Pipeline (Brotherhood Transit)</name>
+      <description>Major trans-Ukrainian pipeline system linking Siberian gas fields to the Central European Gas Hub (CEGH) at Baumgarten, Austria. | Commodity: Natural Gas | Capacity: 28.0 bcm/year (Historical peak &gt;30 bcm/yr) | Capacity: 28.0 bcm/year (Historical peak &gt;30 bcm/yr) | Status: operational | Source: GTSOU / Eustream (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>76,66,0 60,58,0 48,56,0 35.3,51.2,0 30.5,50.4,0 22.3,48.6,0 17,48.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="blue-stream-pipeline">
+      <name>Blue Stream Gas Pipeline</name>
+      <description>Subsea natural gas pipeline from Izobilnoye in southern Russia across the Black Sea to Durusu near Samsun, Turkey. | Commodity: Natural Gas | Capacity: 16.0 bcm/year | Capacity: 16.0 bcm/year | Status: operational | Source: BOTAŞ / Gazprom (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>41.5,45.2,0 37.8,44.5,0 36,43,0 36.3,41.3,0 32.8,39.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="dolphin-gas-pipeline">
+      <name>Dolphin Gas Pipeline (Qatar–UAE–Oman)</name>
+      <description>Subsea natural gas pipeline connecting Ras Laffan in Qatar across the Arabian Gulf seabed to Taweelah in Abu Dhabi and onward to Fujairah and Oman. | Commodity: Dry Natural Gas | Capacity: 33.0 bcm/year (~2.0 bcf/d) | Capacity: 33.0 bcm/year (~2.0 bcf/d) | Status: operational | Source: Dolphin Energy / Mubadala (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>51.58,25.92,0 53,25.5,0 54.68,24.76,0 56.33,25.18,0 56.8,24.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="kirkuk-ceyhan-oil-pipeline">
+      <name>Kirkuk–Ceyhan (Iraq–Turkey) Crude Pipeline</name>
+      <description>Strategic crude oil transmission system running from Kirkuk in northern Iraq across the Turkish border to the Ceyhan marine oil terminal. | Commodity: Kirkuk Heavy / Kurdish Blend Crude | Capacity: 1.6 million bpd | Capacity: 1.6 million bpd | Status: suspended | Source: EIA / Iraq Ministry of Oil (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>44.38,35.47,0 43,36.8,0 41.5,37.3,0 38,37.5,0 35.82,36.88,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="kazakhstan-china-oil-pipeline">
+      <name>Kazakhstan–China Crude Oil Pipeline (Atasu–Alashankou)</name>
+      <description>Cross-border crude oil pipeline extending from Atyrau on the Caspian Sea through Atasu to the Alashankou pass on the Chinese border. | Commodity: Kazakh Export Blend Crude Oil (KEBCO) | Capacity: 400,000 bpd (20 Mt/year) | Capacity: 400,000 bpd (20 Mt/year) | Status: operational | Source: KazMunayGas / CNPC (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>51.8,47.1,0 67,47.8,0 71.5,48.7,0 78,47,0 82.57,45.18,0 84.9,44.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="myanmar-china-pipelines">
+      <name>Myanmar–China Oil &amp; Gas Pipelines (Kyaukphyu–Kunming)</name>
+      <description>Strategic energy transit corridor traversing Myanmar from the Indian Ocean deepwater port at Kyaukphyu to Yunnan Province in southwest China. | Commodity: Crude Oil &amp; Natural Gas | Capacity: 440,000 bpd crude + 12.0 bcm/yr gas | Capacity: 440,000 bpd crude + 12.0 bcm/yr gas | Status: operational | Source: CNPC / Global Energy Monitor (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>93.55,19.38,0 95,21,0 96.1,21.98,0 97.85,23.99,0 102.7,25.04,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="keystone-pipeline-system">
+      <name>Keystone Pipeline System</name>
+      <description>Major cross-border crude oil transmission system running from Alberta through the American Great Plains to Illinois, Oklahoma, and the Texas Gulf Coast. | Commodity: Western Canadian Select (WCS) / Diluted Bitumen | Capacity: 622,000 bpd | Capacity: 622,000 bpd | Status: operational | Source: TC Energy / Canada Energy Regulator (CER) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-111.3,52.6,0 -104.6,50.4,0 -99,49,0 -96.8,40.5,0 -90.1,38.8,0 -96.77,35.98,0 -93.97,29.87,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="eacop-pipeline">
+      <name>East African Crude Oil Pipeline (EACOP)</name>
+      <description>Heated crude oil pipeline running from Kabaale/Hoima in western Uganda across central Tanzania to the Chongoleani peninsula near Tanga Port. | Commodity: Waxy Sweet Crude Oil | Capacity: 216,000 bpd | Capacity: 216,000 bpd | Status: under_construction | Source: TotalEnergies / Petroleum Authority of Uganda (PAU) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>31.35,1.43,0 31.8,-0.6,0 34,-2.5,0 36.5,-4.5,0 39.1,-5.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="west-african-gas-pipeline-wagp">
+      <name>West African Gas Pipeline (WAGP)</name>
+      <description>Subsea coastal gas transmission pipeline starting in the Niger Delta and delivering gas to Cotonou, Lomé, Tema, and Takoradi. | Commodity: Natural Gas | Capacity: 5.0 bcm/year (170 MMscfd) | Capacity: 5.0 bcm/year (170 MMscfd) | Status: operational | Source: WAPCo / ECOWAS Energy Commission (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>5,5.5,0 3.4,6.4,0 2.4,6.35,0 1.2,6.15,0 -0.01,5.67,0 -1.75,4.9,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="burgan-oil-field">
+      <name>Greater Burgan Oil Field Complex</name>
+      <description>Giant sandstone oil accumulation in southern Kuwait, discovered in 1938 and historically known for exceptional reservoir productivity. | Commodity: Kuwait Export Crude (31° API) | Capacity: 1.7 million bpd | Capacity: 1.7 million bpd | Status: operational | Source: Kuwait Petroleum Corporation (KPC) / EIA (2024)</description>
+      <Point>
+        <coordinates>47.98,29.06,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="rumaila-oil-field">
+      <name>Rumaila Super-Giant Oil Field</name>
+      <description>Extensive 80 km-long anticlinal oil field in Basra Governorate, southern Iraq, producing from the Cretaceous Zubair and Mishrif formations. | Commodity: Basra Medium / Heavy Crude | Capacity: 1.5 million bpd | Capacity: 1.5 million bpd | Status: operational | Source: Iraq Ministry of Oil / BP (2024)</description>
+      <Point>
+        <coordinates>47.35,30.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kashagan-offshore-oil-field">
+      <name>Kashagan Giant Offshore Oil Field</name>
+      <description>Deep carbonate reservoir under the shallow waters of the North Caspian Sea, operated using heavy-duty ice-resistant artificial islands. | Commodity: Light Sour Crude Oil, Associated Gas, Elemental Sulfur | Capacity: 400,000 bpd (Targeting 500k bpd Phase 2) | Capacity: 400,000 bpd (Targeting 500k bpd Phase 2) | Status: operational | Source: NCOC / Ministry of Energy (Kazakhstan) (2024)</description>
+      <Point>
+        <coordinates>51.87,46.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tengiz-oil-field">
+      <name>Tengiz Super-Giant Oil Field &amp; FGP-WPMP</name>
+      <description>Vast onshore carbonate oil field discovered in 1979 in the wetlands along the northeast shores of the Caspian Sea in Atyrau Region. | Commodity: Light Sweet Crude (47° API), Dry Gas, Sulfur | Capacity: 1,000,000 bpd (Post-FGP expansion) | Capacity: 1,000,000 bpd (Post-FGP expansion) | Status: operational | Source: Tengizchevroil / Chevron (2024)</description>
+      <Point>
+        <coordinates>53.4,46.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="zohr-gas-field">
+      <name>Zohr Deepwater Giant Gas Field</name>
+      <description>Deepwater gas discovery in the Shorouk concession roughly 190 km north of Port Said in the Mediterranean Sea. | Commodity: Natural Gas, Condensate | Capacity: 28.0 bcm/year (Historical peak ~30 bcm/yr; currently ~19-21 bcm/yr) | Capacity: 28.0 bcm/year (Historical peak ~30 bcm/yr; currently ~19-21 bcm/yr) | Status: operational | Source: Eni SpA / Ministry of Petroleum and Mineral Resources (Egypt) (2024)</description>
+      <Point>
+        <coordinates>32.58,32.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="johan-sverdrup-field">
+      <name>Johan Sverdrup Giant Oil Field</name>
+      <description>Major offshore multi-platform field center located in the Utsira High area of the North Sea, 140 km west of Stavanger. | Commodity: Medium Sweet Crude (28° API), Low Carbon Intensity | Capacity: 755,000 bpd | Capacity: 755,000 bpd | Status: operational | Source: Norwegian Offshore Directorate (NOD) / Equinor (2024)</description>
+      <Point>
+        <coordinates>2.49,58.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="troll-gas-field">
+      <name>Troll Offshore Gas Field (Troll A Platform)</name>
+      <description>Massive offshore gas and oil field in the northern North Sea, 65 km west of Kollsnes near Bergen. | Commodity: Natural Gas, Light Crude Oil | Capacity: 38.0 bcm/year (120 million m³/d) | Capacity: 38.0 bcm/year (120 million m³/d) | Status: operational | Source: Norwegian Offshore Directorate (NOD) / Gassco (2024)</description>
+      <Point>
+        <coordinates>3.67,60.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="vaca-muerta-shale-basin">
+      <name>Vaca Muerta Shale Basin (Neuquén Basin)</name>
+      <description>Late Jurassic to Early Cretaceous geologic formation spanning 30,000 km² in the Neuquén Basin of northern Patagonia, Argentina. | Commodity: Medanito Light Sweet Crude, Shale Gas, NGLs | Capacity: 500,000 bpd oil + 120 million m³/d gas (Targeting &gt;1m bpd by 2030) | Capacity: 500,000 bpd oil + 120 million m³/d gas (Targeting &gt;1m bpd by 2030) | Status: operational | Source: Secretaría de Energía de la Nación (Argentina) / EIA (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-70.5,-37.5,0 -68.5,-37.2,0 -67.8,-38.8,0 -69.2,-39.4,0 -70.8,-38.6,0 -70.5,-37.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="corpus-christi-lng">
+      <name>Corpus Christi LNG Export Facility</name>
+      <description>Large LNG liquefaction and export terminal located in San Patricio County near Corpus Christi, Texas. | Commodity: Liquefied Natural Gas (LNG) | Capacity: 15.0 mtpa (Expanding to 25 mtpa) | Capacity: 15.0 mtpa (Expanding to 25 mtpa) | Status: operational | Source: Cheniere Energy / U.S. DOE (2024)</description>
+      <Point>
+        <coordinates>-97.26,27.89,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cameron-lng">
+      <name>Cameron LNG Export Facility</name>
+      <description>LNG liquefaction facility located 18 miles from the Gulf of Mexico in Hackberry, Louisiana. | Commodity: Liquefied Natural Gas (LNG) | Capacity: 12.0 mtpa | Capacity: 12.0 mtpa | Status: operational | Source: Sempra Infrastructure / Cameron LNG (2024)</description>
+      <Point>
+        <coordinates>-93.33,29.98,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bonny-island-lng">
+      <name>Nigeria LNG (NLNG Bonny Island)</name>
+      <description>Six-train world-scale liquefaction complex situated on Bonny Island in Rivers State, Niger Delta, Nigeria. | Commodity: Liquefied Natural Gas (LNG), LPG, Condensate | Capacity: 22.0 mtpa (Expanding to 30 mtpa) | Capacity: 22.0 mtpa (Expanding to 30 mtpa) | Status: operational | Source: Nigeria LNG Limited / NNPC (2024)</description>
+      <Point>
+        <coordinates>7.17,4.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bintulu-lng-complex">
+      <name>PETRONAS LNG Complex (Bintulu)</name>
+      <description>Massive 9-train coastal liquefaction plant operated by PETRONAS in Tanjung Kidurong, Bintulu, Sarawak, Malaysia. | Commodity: Liquefied Natural Gas (LNG) | Capacity: 30.0 mtpa | Capacity: 30.0 mtpa | Status: operational | Source: PETRONAS (2024)</description>
+      <Point>
+        <coordinates>113.08,3.28,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="isle-of-grain-lng">
+      <name>Isle of Grain LNG Import Terminal</name>
+      <description>Expansive LNG receiving terminal with eight cryogenic storage tanks and two marine berths on the Isle of Grain in Kent, England. | Commodity: Regasified Natural Gas | Capacity: 15.0 mtpa (~20 bcm/yr) | Capacity: 15.0 mtpa (~20 bcm/yr) | Status: operational | Source: National Grid Ventures / Ofgem (2024)</description>
+      <Point>
+        <coordinates>0.71,51.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="zeebrugge-lng-terminal">
+      <name>Zeebrugge LNG Terminal (Fluxys)</name>
+      <description>Strategic LNG terminal at the outer port of Zeebrugge, Belgium, featuring regasification, truck loading, and bunker vessel services. | Commodity: Regasified Natural Gas &amp; Transshipment Services | Capacity: 9.0 mtpa (~15 bcm/yr) | Capacity: 9.0 mtpa (~15 bcm/yr) | Status: operational | Source: Fluxys / CREG (2024)</description>
+      <Point>
+        <coordinates>3.2,51.36,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dahej-lng-terminal">
+      <name>Dahej LNG Receiving Terminal (Petronet)</name>
+      <description>Deepwater LNG import facility located on the Gulf of Khambhat in Dahej, Gujarat, India. | Commodity: Regasified Natural Gas | Capacity: 17.5 mtpa | Capacity: 17.5 mtpa | Status: operational | Source: Petronet LNG / Ministry of Petroleum and Natural Gas (India) (2024)</description>
+      <Point>
+        <coordinates>72.53,21.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="shenzhen-dapeng-lng">
+      <name>Shenzhen Dapeng LNG Terminal</name>
+      <description>First modern coastal LNG receiving terminal in mainland China, situated on the Dapeng Peninsula in Shenzhen. | Commodity: Regasified Natural Gas | Capacity: 7.7 mtpa | Capacity: 7.7 mtpa | Status: operational | Source: CNOOC / Guangdong Dapeng LNG (2024)</description>
+      <Point>
+        <coordinates>114.43,22.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kudankulam-nuclear-power-plant">
+      <name>Kudankulam Nuclear Power Plant (KKNPP)</name>
+      <description>Mega-scale nuclear power plant located in Tirunelveli district, Tamil Nadu, on the coast of the Indian Ocean. | Commodity: Nuclear Baseload Power (VVER-1000) | Capacity: 2,000 MWe operating (Expanding to 6,000 MWe) | Capacity: 2,000 MWe operating (Expanding to 6,000 MWe) | Status: operational | Source: NPCIL / Department of Atomic Energy (India) (2024)</description>
+      <Point>
+        <coordinates>77.71,8.17,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="el-dabaa-nuclear-plant">
+      <name>El Dabaa Nuclear Power Plant (Under Construction)</name>
+      <description>Four-unit Generation III+ nuclear power plant under construction at El Dabaa on Egypt Mediterranean coast, roughly 130 km west of Alexandria. | Commodity: Nuclear Power (VVER-1200/V-529) | Capacity: 4,800 MWe (4 x VVER-1200) | Capacity: 4,800 MWe (4 x VVER-1200) | Status: under_construction | Source: NPPA Egypt / IAEA PRIS (2024)</description>
+      <Point>
+        <coordinates>28.44,31.04,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="taishan-nuclear-power-plant">
+      <name>Taishan Nuclear Power Plant (EPR Flagship)</name>
+      <description>Flagship Generation III+ nuclear power station located in Chixi town, Taishan, Guangdong Province, China. | Commodity: Nuclear Baseload Electricity (EPR) | Capacity: 3,500 MWe (2 x 1,750 MWe EPR) | Capacity: 3,500 MWe (2 x 1,750 MWe EPR) | Status: operational | Source: CGN / EDF / IAEA PRIS (2024)</description>
+      <Point>
+        <coordinates>112.98,21.91,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kashiwazaki-kariwa-npp">
+      <name>Kashiwazaki-Kariwa Nuclear Power Plant</name>
+      <description>Massive seven-reactor nuclear power plant spanning 4.2 km² on the Sea of Japan coast in Niigata Prefecture. | Commodity: Nuclear Power (ABWR / BWR) | Capacity: 8,212 MWe (7 x BWR/ABWR) | Nameplate Capacity: 8,212 MWe (World Largest Station; Restart Pending) | Status: inactive | Source: TEPCO / Nuclear Regulation Authority (NRA Japan) (2024)</description>
+      <Point>
+        <coordinates>138.6,37.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="bushehr-nuclear-plant">
+      <name>Bushehr Nuclear Power Plant (BNPP)</name>
+      <description>Commercial nuclear power plant situated on the Persian Gulf coast, 17 km south of Bushehr, Iran. | Commodity: Nuclear Power (VVER-1000/V-446) | Capacity: 1,000 MWe (Expanding Unit 2 &amp; 3) | Capacity: 1,000 MWe (Expanding Unit 2 &amp; 3) | Status: operational | Source: IAEA / AEOI (2024)</description>
+      <Point>
+        <coordinates>50.88,28.83,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hinkley-point-c">
+      <name>Hinkley Point C Nuclear Power Station (Under Construction)</name>
+      <description>Two-unit Generation III+ nuclear power plant under construction on the Bristol Channel coast in Somerset, England. | Commodity: Nuclear Baseload Power (EPR) | Capacity: 3,260 MWe (2 x 1,630 MWe EPR) | Capacity: 3,260 MWe (2 x 1,630 MWe EPR) | Status: under_construction | Source: EDF Energy / Office for Nuclear Regulation (ONR UK) (2024)</description>
+      <Point>
+        <coordinates>-3.13,51.21,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="kuzbass-coal-basin">
+      <name>Kuznetsk Coal Basin (Kuzbass)</name>
+      <description>Major industrial coal basin spanning 26,700 km² in the Kuznetsk Depression between the Salair Ridge and the Kuznetsk Alatau mountains in southwestern Siberia. | Commodity: Hard Coking Coal (Met Coal), Anthracite, Thermal Coal | Capacity: &gt;220 million tonnes/year | Capacity: &gt;220 million tonnes/year | Status: operational | Source: Ministry of Energy of the Russian Federation (Minenergo) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>85.5,56.2,0 88.2,55.8,0 88.5,53.2,0 86.8,53,0 85.2,54.5,0 85.5,56.2,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="shanxi-coal-megabasin">
+      <name>Shanxi–Shaanxi–Inner Mongolia Coal Megabasin</name>
+      <description>Vast coal-rich provinces spanning northern China, feeding the country thermal power plants and blast furnaces. | Commodity: Thermal Coal, Premium Coking Coal, Anthracite | Capacity: &gt;1.5 billion tonnes/year | Capacity: &gt;1.5 billion tonnes/year | Status: operational | Source: National Energy Administration (NEA China) / National Bureau of Statistics (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>111,40.5,0 114.5,39.8,0 113.8,35.5,0 110.5,35,0 108.5,38,0 111,40.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="port-of-newcastle-coal">
+      <name>Port of Newcastle Coal Export Terminal (PWCS / NCIG)</name>
+      <description>Deepwater maritime export terminal located in the Hunter River estuary at Newcastle, New South Wales, Australia. | Commodity: High-Calorific-Value Thermal Coal (NEWC Benchmark) | Capacity: 211.0 million tonnes/year nameplate | Capacity: 211.0 million tonnes/year nameplate | Status: operational | Source: Port of Newcastle / Australian Department of Industry (2024)</description>
+      <Point>
+        <coordinates>151.78,-32.9,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="baltic-pipe">
+      <name>Baltic Pipe Gas Interconnector</name>
+      <description>Bidirectional offshore/onshore gas link connecting Norway offshore gas fields via Denmark to the Polish gas grid. | Capacity: 10.0 bcm/year | Capacity: 10.0 bcm/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>3.5,57,0 8.5,55.8,0 12,55.3,0 14.5,54.5,0 15.1,54.1,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="transalpine-pipeline-tal">
+      <name>Transalpine Oil Pipeline (TAL)</name>
+      <description>Strategic trans-Alpine crude pipeline conveying crude from tankers at Trieste to Bavarian, Austrian, and Czech refineries. | Capacity: 860,000 bpd (43 Mt/year) | Capacity: 860,000 bpd (43 Mt/year) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>13.78,45.65,0 13.3,46.5,0 12.8,47.3,0 11.5,48.76,0 12.8,49.5,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="interconnector-greece-bulgaria-igb">
+      <name>Interconnector Greece–Bulgaria (IGB)</name>
+      <description>Strategic cross-border gas pipeline bringing Southern Gas Corridor flows into the Bulgarian transmission network. | Capacity: 3.0 bcm/year (Expanding to 5 bcm/yr) | Capacity: 3.0 bcm/year (Expanding to 5 bcm/yr) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>25.4,41.1,0 25.6,42.4,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="nordlink-hvdc">
+      <name>NordLink Subsea HVDC Interconnector</name>
+      <description>Deepwater subsea electricity cable bridging the power grids of Norway and Germany. | Capacity: 1,400 MW (1.4 GW) | Capacity: 1,400 MW (1.4 GW) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>6.7,58.66,0 7.5,56.5,0 9.39,53.92,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="ifa2-interconnector">
+      <name>IFA-2 HVDC Interconnector (UK–France)</name>
+      <description>Subsea HVDC interconnector linking the French nuclear-powered transmission network with the British electrical grid. | Capacity: 1,000 MW (1.0 GW) | Capacity: 1,000 MW (1.0 GW) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-1.2,50.8,0 -0.5,50,0 -0.2,49.3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="gerd-transmission-export">
+      <name>Grand Ethiopian Renaissance Dam (GERD) Regional Power Export Lines</name>
+      <description>High-voltage cross-border transmission network exporting clean hydropower from the Grand Ethiopian Renaissance Dam across East Africa. | Capacity: 5,150 MW (5.15 GW) | Capacity: 5,150 MW (5.15 GW) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>35.15,11.21,0 38.74,9.03,0 38.5,3.5,0 36.88,-1.28,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="snohvit-lng-melkoya">
+      <name>Snøhvit LNG (Melkøya Island)</name>
+      <description>Arctic LNG export terminal on Melkøya island near Hammerfest, Norway, liquefying gas from the Barents Sea. | Capacity: 4.3 mtpa (~6.5 bcm/yr) | Capacity: 4.3 mtpa (~6.5 bcm/yr) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>23.6,70.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="plaquemines-lng">
+      <name>Plaquemines LNG Export Facility (Under Commissioning)</name>
+      <description>Modular LNG liquefaction complex located 20 miles south of New Orleans on the deepwater Mississippi River. | Capacity: 20.0 mtpa | Capacity: 20.0 mtpa | Status: under_construction | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-89.82,29.58,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tangguh-lng-expansion">
+      <name>Tangguh LNG Complex (Train 1-3)</name>
+      <description>Major offshore gas field and LNG liquefaction center located in Teluk Bintuni Regency, West Papua, Indonesia. | Capacity: 11.4 mtpa | Capacity: 11.4 mtpa | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>133.14,-2.43,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="swinoujscie-lng-terminal">
+      <name>Świnoujście LNG Terminal (President Lech Kaczyński)</name>
+      <description>Baltic Sea LNG receiving terminal featuring cryogenic storage and direct pipeline interconnectivity across Poland and the Czech border. | Capacity: 8.3 bcm/year (6.2 mtpa) | Capacity: 8.3 bcm/year (6.2 mtpa) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>14.28,53.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="alexandroupolis-fsru">
+      <name>Alexandroupolis FSRU LNG Gateway</name>
+      <description>Offshore floating storage and regasification unit moored 17.6 km southwest of Alexandroupolis port in Greece. | Capacity: 5.5 bcm/year (4.0 mtpa) | Capacity: 5.5 bcm/year (4.0 mtpa) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>25.9,40.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="safaniya-offshore-oil-field">
+      <name>Safaniya Offshore Super-Giant Oil Field</name>
+      <description>Giant shallow-water offshore oil field located roughly 200 km north of Dhahran in the Arabian Gulf. | Capacity: 1.3 million bpd | Capacity: 1.3 million bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>48.6,28.2,0 49.2,28.4,0 49.1,27.8,0 48.5,27.6,0 48.6,28.2,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="marcellus-utica-shale-basin">
+      <name>Marcellus &amp; Utica Shale Gas Basin (Appalachian Basin)</name>
+      <description>Massive Paleozoic marine shale gas formation spanning Pennsylvania, West Virginia, and eastern Ohio. | Capacity: &gt;35 bcf/day (&gt;360 bcm/year) | Capacity: &gt;35 bcf/day (&gt;360 bcm/year) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-81.5,38.5,0 -77,42,0 -75.5,41.5,0 -79.5,39.5,0 -81.5,38.5,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="athabasca-oil-sands">
+      <name>Athabasca Oil Sands (Fort McMurray Mining &amp; SAGD)</name>
+      <description>Extensive bitumen sand deposit centered on Fort McMurray in northeastern Alberta, Canada. | Capacity: 3.5 million bpd | Capacity: 3.5 million bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-112.5,58,0 -110.5,57.5,0 -110.8,55.8,0 -113,56.2,0 -112.5,58,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="hassi-rmel-gas-field">
+      <name>Hassi R&apos;Mel Giant Gas Field</name>
+      <description>Super-giant Triassic sandstone gas field located 550 km south of Algiers in the Sahara desert. | Capacity: 70.0 bcm/year | Capacity: 70.0 bcm/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>3.25,32.93,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="groningen-gas-field">
+      <name>Groningen Gas Field (Permanently Closed)</name>
+      <description>Historic giant gas reservoir in Groningen province, Netherlands, discovered in 1959. | Capacity: 0 bcm/year (Historical peak &gt;80 bcm/yr) | Capacity: 0 bcm/year (Historical peak &gt;80 bcm/yr) | Status: inactive | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>6.8,53.25,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="pernis-refinery-rotterdam">
+      <name>Shell Pernis Refinery (Port of Rotterdam)</name>
+      <description>Massive coastal refinery in the Port of Rotterdam interconnected with European pipeline networks. | Capacity: 404,000 bpd | Capacity: 404,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>4.38,51.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="dangote-refinery-lagos">
+      <name>Dangote Petroleum Refinery &amp; Petrochemicals</name>
+      <description>World-scale 650,000 bpd single-train crude oil refinery located in the Lekki Free Zone near Lagos, Nigeria. | Capacity: 650,000 bpd | Capacity: 650,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>4.03,6.45,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ruwais-refinery-complex">
+      <name>Ruwais Refining Complex (ADNOC Refining)</name>
+      <description>Massive coastal downstream complex located 240 km west of Abu Dhabi city on the Arabian Gulf. | Capacity: 837,000 bpd | Capacity: 837,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>52.73,24.11,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="palo-verde-nuclear-station">
+      <name>Palo Verde Generating Station</name>
+      <description>Three-unit nuclear power station in Wintersburg, Arizona, 50 miles west of downtown Phoenix in the Sonoran Desert. | Capacity: 3,937 MWe (3 x Combustion Engineering System 80 PWR) | Capacity: 3,937 MWe (3 x Combustion Engineering System 80 PWR) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-112.86,33.39,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cattenom-nuclear-power-plant">
+      <name>Cattenom Nuclear Power Plant</name>
+      <description>Four-reactor nuclear generating plant on the Moselle River in Cattenom, Moselle department, northeastern France. | Capacity: 5,200 MWe (4 x 1,300 MWe PWR) | Capacity: 5,200 MWe (4 x 1,300 MWe PWR) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>6.22,49.42,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="olkiluoto-nuclear-power-plant">
+      <name>Olkiluoto Nuclear Power Plant (OL3 EPR)</name>
+      <description>Three-reactor nuclear generating complex situated on Olkiluoto Island in Eurajoki, western Finland, on the Gulf of Bothnia. | Capacity: 3,380 MWe (OL1 &amp; OL2 BWR + OL3 EPR) | Capacity: 3,380 MWe (OL1 &amp; OL2 BWR + OL3 EPR) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>21.44,61.24,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="paks-nuclear-power-plant">
+      <name>Paks Nuclear Power Plant &amp; Paks II Expansion</name>
+      <description>Nuclear power plant on the Danube River near Paks in central Hungary. | Capacity: 2,000 MWe (Expanding by 2,400 MWe Paks II) | Capacity: 2,000 MWe (Expanding by 2,400 MWe Paks II) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>18.85,46.57,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="gasbol-pipeline">
+      <name>Gasbol (Bolivia–Brazil Natural Gas Pipeline)</name>
+      <description>Bi-national gas pipeline linking Bolivian gas fields across the Pantanal to the industrial capitals of Brazil. | Capacity: 11.0 bcm/year (30 million m³/d) | Capacity: 11.0 bcm/year (30 million m³/d) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-63.2,-17.8,0 -57.6,-19,0 -54.6,-20.4,0 -47.4,-23.5,0 -49.3,-25.4,0 -51.2,-30,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="trans-alaska-pipeline-taps">
+      <name>Trans-Alaska Pipeline System (TAPS)</name>
+      <description>Major Arctic pipeline carrying North Slope crude oil across Alaska to tanker terminals in Valdez. | Capacity: 2.1 million bpd (Nominal design; currently runs ~470k bpd) | Capacity: 2.1 million bpd (Nominal design; currently runs ~470k bpd) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-148.46,70.26,0 -149.5,67.5,0 -147.7,64.8,0 -145.5,62.1,0 -146.35,61.13,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="chad-cameroon-pipeline">
+      <name>Chad–Cameroon Petroleum Pipeline</name>
+      <description>Interstate export pipeline transporting Doba crude across Cameroon to offshore marine loading facilities at Kribi. | Capacity: 225,000 bpd | Capacity: 225,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>16.8,8.6,0 15.3,7.8,0 13.5,6,0 11.5,4.5,0 9.9,3,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="west-east-gas-pipeline-2">
+      <name>West–East Gas Pipeline II &amp; III (China)</name>
+      <description>Trans-China pipeline network connecting Central Asian gas imports to the industrial heartland of southern and eastern China. | Capacity: 30.0 bcm/year | Capacity: 30.0 bcm/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>80.4,44.2,0 87.6,43.8,0 94.7,40.1,0 103.8,36,0 112.9,28.2,0 113.3,23.1,0 114.17,22.28,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="goreh-jask-oil-pipeline">
+      <name>Goreh–Jask Crude Oil Pipeline</name>
+      <description>Strategic Iranian pipeline circumventing the Strait of Hormuz to load crude directly onto ocean tankers in the Gulf of Oman. | Capacity: 350,000 bpd (Designed for 1.0m bpd full buildout) | Capacity: 350,000 bpd (Designed for 1.0m bpd full buildout) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>50.5,29.8,0 53,28,0 56,27.2,0 57.77,25.65,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="prudhoe-bay-oil-field">
+      <name>Prudhoe Bay Super-Giant Oil Field</name>
+      <description>Historic Arctic oil field discovered in 1968 on Alaska North Slope bordering the Beaufort Sea. | Capacity: 280,000 bpd | Capacity: 280,000 bpd | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-148.46,70.26,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cantarell-complex-mexico">
+      <name>Cantarell Offshore Super-Complex (Akal Field)</name>
+      <description>Famous offshore carbonate oil field complex in the Gulf of Mexico, 80 km off Ciudad del Carmen. | Capacity: 160,000 bpd current (Peak 2.1m bpd) | Capacity: 160,000 bpd current (Peak 2.1m bpd) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-92.25,19.4,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="vogtle-nuclear-power-plant">
+      <name>Alvin W. Vogtle Electric Generating Plant (Units 3 &amp; 4 AP1000)</name>
+      <description>Four-unit nuclear power plant located along the Savannah River in Burke County, Georgia. | Capacity: 4,600 MWe (2 x 1,215 MWe PWR + 2 x 1,117 MWe AP1000) | Capacity: 4,600 MWe (2 x 1,215 MWe PWR + 2 x 1,117 MWe AP1000) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-81.76,33.14,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="darlington-nuclear-station">
+      <name>Darlington Nuclear Generating Station</name>
+      <description>Four-reactor CANDU nuclear power station located on the north shore of Lake Ontario in Clarington, Ontario. | Capacity: 3,512 MWe (4 x CANDU-850) | Capacity: 3,512 MWe (4 x CANDU-850) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-78.72,43.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="fuqing-nuclear-power-plant">
+      <name>Fuqing Nuclear Power Plant (Hualong One Flagship)</name>
+      <description>Six-unit coastal nuclear power plant located on the coast of Xinghua Bay in Fuqing, Fujian Province, China. | Capacity: 6,000 MWe (4 x CPR-1000 + 2 x Hualong One) | Capacity: 6,000 MWe (4 x CPR-1000 + 2 x Hualong One) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>119.44,25.44,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="koeberg-nuclear-power-station">
+      <name>Koeberg Nuclear Power Station</name>
+      <description>Two-reactor nuclear power station located on the Atlantic coast at Duynefontein, 30 km north of Cape Town, South Africa. | Capacity: 1,860 MWe (2 x 930 MWe PWR) | Capacity: 1,860 MWe (2 x 930 MWe PWR) | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>18.43,-33.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="cerrejon-coal-mine">
+      <name>Cerrejón Open-Cast Coal Complex</name>
+      <description>Integrated open-pit coal mine, heavy-haul railroad, and deepwater maritime port located in the Guajira Peninsula of northern Colombia. | Capacity: 32.0 million tonnes/year | Capacity: 32.0 million tonnes/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>-72.6,11.1,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="qinhuangdao-coal-port">
+      <name>Port of Qinhuangdao Coal Export Megahub</name>
+      <description>Massive deepwater coal handling port in Bohai Bay, Hebei Province, northern China. | Capacity: 250.0 million tonnes/year | Capacity: 250.0 million tonnes/year | Status: operational | Source: U.S. Energy Information Administration (EIA) (2024)</description>
+      <Point>
+        <coordinates>119.62,39.92,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hassi-messaoud-refinery-project">
+      <name>Hassi Messaoud New Refinery (RHMD2)</name>
+      <description>New refinery under construction at Hassi Messaoud, alongside the existing topping plant, to process crude from the surrounding field into domestic refined products. | Commodity: Refined petroleum products | Status: Realisation contracts signed (2024) | Status: under_construction | Source: SONATRACH (2024)</description>
+      <Point>
+        <coordinates>6.0667,31.68,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="arzew-bethioua-lng-complex">
+      <name>Arzew–Bethioua LNG Complex (GL1Z / GL2Z / GL3Z)</name>
+      <description>Algeria’s main LNG liquefaction cluster at Arzew–Bethioua, comprising the GL1Z, GL2Z and GL3Z trains operated by Sonatrach. | Commodity: Liquefied natural gas | Capacity: ~39.4 bcm/year combined liquefaction feed | Combined liquefaction capacity: GL1Z 17.58 + GL2Z 17.30 + GL3Z 4.50 bcm/year | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>-0.3,35.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="skikda-gl1k-lng-complex">
+      <name>Skikda GL1K LNG Complex</name>
+      <description>GL1K liquefaction train at Skikda, rebuilt and recommissioned in 2013. | Commodity: Liquefied natural gas | Capacity: 4.7 bcm/year | Liquefaction capacity: 4.7 bcm/year | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>6.91,36.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hassi-messaoud-oil-field">
+      <name>Hassi Messaoud Oil Field</name>
+      <description>Algeria’s principal producing oil field and the backbone of national crude output. | Commodity: Crude oil | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>6.05,31.67,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hassi-berkine-field-complex">
+      <name>Hassi Berkine Field Complex</name>
+      <description>Berkine basin oil complex, a core contributor to Algerian crude production. | Commodity: Crude oil | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>7.45,31.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="ourhoud-field">
+      <name>Ourhoud Field</name>
+      <description>Major Berkine-area oil field developed under an association contract. | Commodity: Crude oil | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>6.5,30.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="tin-fouye-tabankort-field">
+      <name>Tin Fouyé Tabankort (TFT) Field Complex</name>
+      <description>Gas and condensate complex in the Illizi basin. | Commodity: Natural gas and condensate | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>8.5,28.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="rhourde-nouss-field-complex">
+      <name>Rhourde Nouss Field Complex</name>
+      <description>Gas and condensate hub in eastern Algeria feeding the national gas system. | Commodity: Natural gas and condensate | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>8.8,31,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="in-salah-gas-complex">
+      <name>In Salah Gas Complex</name>
+      <description>Central Saharan dry-gas development feeding the northern trunk system. | Commodity: Natural gas and condensate | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>2.5,27.2,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="in-amenas-gas-complex">
+      <name>In Amenas Gas Complex</name>
+      <description>Wet-gas and condensate complex near the Libyan border. | Commodity: Natural gas and condensate | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>9.64,28.05,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="skikda-refinery">
+      <name>Skikda Refinery</name>
+      <description>Algeria’s largest refinery, integrated with the Skikda petrochemical and export complex. | Commodity: Refined petroleum products | Operator: Sonatrach | Status: operational | Source: Sonatrach (2022)</description>
+      <Point>
+        <coordinates>6.91,36.88,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="arzew-refinery">
+      <name>Arzew Refinery</name>
+      <description>Western refining centre integrated with the Arzew–Bethioua export complex. | Commodity: Refined petroleum products | Operator: Sonatrach | Status: operational | Source: Sonatrach (2022)</description>
+      <Point>
+        <coordinates>-0.3,35.85,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="algiers-refinery">
+      <name>Algiers Refinery</name>
+      <description>Capital-region refinery supplying the Algiers domestic market. | Commodity: Refined petroleum products | Operator: Sonatrach | Status: operational | Source: Sonatrach (2022)</description>
+      <Point>
+        <coordinates>3.05,36.75,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="hassi-messaoud-refinery">
+      <name>Hassi Messaoud Refinery (existing topping plant)</name>
+      <description>Existing topping plant at Hassi Messaoud, distinct from the RHMD2 new refinery under construction alongside it. | Commodity: Refined petroleum products | Operator: Sonatrach | Status: operational | Source: Sonatrach (2025)</description>
+      <Point>
+        <coordinates>6.05,31.67,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="adrar-refinery">
+      <name>Adrar Refinery</name>
+      <description>Southwestern refinery serving the Adrar region from local crude. | Commodity: Refined petroleum products | Operator: Sonatrach | Status: operational | Source: Sonatrach (2022)</description>
+      <Point>
+        <coordinates>-0.3,27.87,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="trans-saharan-gas-pipeline">
+      <name>Trans-Saharan Gas Pipeline (TSGP) — Algerian Segment</name>
+      <description>Trans-Saharan Gas Pipeline, Algerian segment: a generalised corridor from the Niger border via Aoulef to the Hassi R’Mel gas hub. | Commodity: Natural gas | Status: Algerian segment construction launched 2026 | Status: under_construction | Source: Sonatrach (2026)</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>5.77,19.57,0 1.08,26.97,0 3.25,32.93,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
