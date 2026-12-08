@@ -72766,5 +72766,59 @@ if (typeof ResizeObserver !== 'undefined' && document.querySelector('.topbar')) 
 }
 window.addEventListener('resize', syncTopbarHeight);
 syncTopbarHeight();
+
+// Phone map-options and contact-box popovers: a toggle button opens each one;
+// a second tap, an outside tap or Escape closes it. On desktop the toolbox
+// toggle is hidden by CSS and the contact card is always shown.
+(() => {
+  function initPopover(rootId, toggleId) {
+    const root = document.getElementById(rootId);
+    const toggle = document.getElementById(toggleId);
+    if (!root || !toggle) return null;
+
+    const setOpen = (open) => {
+      root.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+
+    toggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const next = !root.classList.contains('is-open');
+      popovers.forEach((p) => p && p.root !== root && p.setOpen(false));
+      setOpen(next);
+    });
+
+    return { root, toggle, setOpen };
+  }
+
+  const popovers = [
+    initPopover('map-left-toolbox', 'map-toolbox-toggle'),
+    initPopover('contact-box', 'contact-toggle'),
+  ].filter(Boolean);
+
+  if (!popovers.length) return;
+
+  document.addEventListener('pointerdown', (e) => {
+    popovers.forEach(({ root, setOpen }) => {
+      if (root.classList.contains('is-open') && !root.contains(e.target)) {
+        setOpen(false);
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    let handled = false;
+    popovers.forEach(({ root, toggle, setOpen }) => {
+      if (root.classList.contains('is-open')) {
+        const hadFocus = root.contains(document.activeElement);
+        setOpen(false);
+        if (hadFocus) toggle.focus();
+        handled = true;
+      }
+    });
+    if (handled) e.stopPropagation();
+  }, true);
+})();
 return { getRequiredDatasetForState, probeVersionMismatch, renderDatasetLoadErrorHtml };
 })();
