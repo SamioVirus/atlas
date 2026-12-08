@@ -5,16 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas of Relations</title>
 <meta name="description" content="Pick a country and see how the rest of the world lines up with it - alliance to hostility, trade to isolation - at any year since 1995.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230b1220' stroke='%2338bdf8' stroke-width='2'/%3E%3Cpath d='M4 16h24M16 2c5 4 5 24 0 28M16 2c-5 4-5 24 0 28' fill='none' stroke='%2338bdf8' stroke-width='1.5'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b1220">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas of Relations">
+<meta property="og:url" content="https://worldatlas.toledosamio.space/">
 <meta property="og:title" content="Atlas of Relations">
 <meta property="og:description" content="Diplomacy, trade, and migration, mapped over time.">
-<meta property="og:image" content="__SITE_ORIGIN__/og.png">
+<meta property="og:image" content="https://worldatlas.toledosamio.space/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Atlas of Relations">
 <meta name="twitter:description" content="Diplomacy, trade, and migration, mapped over time.">
-<meta name="twitter:image" content="__SITE_ORIGIN__/og.png">
+<meta name="twitter:image" content="https://worldatlas.toledosamio.space/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -77448,7 +77452,9 @@ function readUrl() {
     const modeIndex = Number(p.get('i'));
     if (Number.isInteger(modeIndex)) state.modeIndex = Math.max(0, Math.min(COINCIDENCES.length - 1, modeIndex));
   }
-  if (Number.isFinite(y) && y >= YEAR_MIN && y <= YEAR_MAX) state.year = y;
+  // An out-of-range year in a shared link (e.g. y=1990) snaps to the nearest
+  // end of the timeline instead of silently falling back to the latest year.
+  if (Number.isFinite(y) && y > 0) state.year = Math.min(YEAR_MAX, Math.max(YEAR_MIN, Math.round(y)));
 
   const activeOverlayIds = [];
   if (ovParam !== null) {
